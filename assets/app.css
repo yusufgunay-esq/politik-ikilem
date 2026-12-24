@@ -683,6 +683,12 @@ summary::-webkit-details-marker { display: none; }
 .dl-radar-svg .dl-radar-pct { font-family: var(--mono); font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
 .dl-radar-svg .dl-radar-pct.is-pos { fill: var(--seal); }
 .dl-radar-hint { margin-top: 12px; max-width: 52ch; text-align: center; font-size: 12px; line-height: 1.65; color: var(--ink-soft); }
+.dl-radar-list { display: none; width: 100%; max-width: 420px; margin: 14px 0 0; padding: 0; list-style: none; }
+.dl-radar-list-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--rule); }
+.dl-radar-list-row:last-child { border-bottom: 1px solid var(--rule); }
+.dl-radar-list-name { font-family: var(--sans); font-size: 13px; line-height: 1.45; color: var(--ink); }
+.dl-radar-list-pct { flex: none; font-family: var(--mono); font-size: 12.5px; font-weight: 500; color: var(--ink-soft); white-space: nowrap; }
+.dl-radar-list-pct.is-pos { color: var(--seal); }
 
 .dl-mirror { padding: 16px 0; border-top: 1px solid var(--rule); }
 .dl-mirror:first-child { border-top: 0; padding-top: 0; }
@@ -985,6 +991,8 @@ summary::-webkit-details-marker { display: none; }
   .dl-insight-grid { grid-template-columns: 1fr; }
   .dl-pole { padding: 8px 8px 0; }
   .dl-pole-name { font-size: 10px; }
+  .dl-radar-svg .dl-radar-name, .dl-radar-svg .dl-radar-pct { display: none; }
+  .dl-radar-list { display: block; }
 }
 
 /* ---------- Reduced motion ---------- */
