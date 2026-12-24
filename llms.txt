@@ -1,0 +1,29 @@
+# Political Dilemma Lab
+
+> Six-axis, branching, open-source political dilemma test in Turkish, English, and Spanish. The participant makes choices at concrete costs across 106 decision nodes (20 root cases, 80 branching follow-up scenes, 6 mirror pairs) and receives Socratic cross-examination, an Organon logic audit, and historical counter-examples instead of an ideology or personality label. Session data stays in the browser; anonymous aggregate telemetry is opt-in only.
+
+## Links
+
+- [Live site](https://yusufgunay-esq.github.io/politik-ikilem/)
+- [GitHub repository](https://github.com/yusufgunay-esq/politik-ikilem)
+- [Data schema: data/cases_core.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/data/cases_core.json)
+- [English locale: locales/en.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/locales/en.json)
+- [Turkish locale: locales/tr.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/locales/tr.json)
+- [Spanish locale: locales/es.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/locales/es.json)
+- [README](https://github.com/yusufgunay-esq/politik-ikilem/blob/main/README.md)
+- [Sitemap](https://yusufgunay-esq.github.io/politik-ikilem/sitemap.xml)
+
+## Six decision axes
+
+- State Capacity vs. Individual Autonomy
+- Social Protection vs. Market Dynamics
+- Rule Discipline vs. Situational Equity
+- Centralization vs. Local Autonomy
+- Social Cohesion vs. Pluralism
+- National Sovereignty vs. Global Openness
+
+## Languages
+
+- [English (default)](https://yusufgunay-esq.github.io/politik-ikilem/)
+- [Turkish](https://yusufgunay-esq.github.io/politik-ikilem/?lang=tr)
+- [Spanish](https://yusufgunay-esq.github.io/politik-ikilem/?lang=es)

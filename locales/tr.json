@@ -1,0 +1,1751 @@
+{
+  "lang": "tr",
+  "ui": {
+    "page_title": "Politik İkilem Laboratuvarı: 6 eksenli karar testi",
+    "brand_title": "Politik İkilem Laboratuvarı",
+    "brand_subtitle": "20 Kök Vaka, 6 Ayna Çifti, Organon Mantık Süzgeci ve Topluluk Aynası",
+    "hero_badge": "Kişilik Etiketi Yok | 20 Kök Vaka, 106 Karar Düğümü",
+    "hero_title": "Kim olduğunu etiketlemek için değil, imzaladığın faturayı yüzüne tutmak için.",
+    "hero_desc": "Bu bir kişilik testi (MBTI) veya ideoloji pusulası değildir. Tüm seçenekler meşru anayasal ve iktisadi politika takasları içinde kalır; radikal uçlar içermez. Her kararının ardından en sert somut bedel önüne gelir; sonunda sana bir rozet değil, tam bu oturumda aldığın kararlara dayanan somut bir çapraz sorgu, tarihsel karşı örnekler ve diğer katılımcılarla anonim kıyaslama sunulur.",
+    "card1_title": "Adaptif Yüzleştirme",
+    "card1_desc": "Aynı ilkede zıt yöne gittiğin ayna çiftlerinden hemen sonra özel sentez ekranı açılır.",
+    "card2_title": "Orta Yol Kaçış Kilidi",
+    "card2_desc": "Üst üste 3 kez ara yol seçersen sıradaki soruda orta şık kilitlenir ve net taraf seçmen istenir.",
+    "card3_title": "Karar Psikolojisi",
+    "card3_desc": "Aktif karar süresi, onay öncesi fikir değiştirme ve hız dağılımıyla en sezgisel ve en çatışmalı eksenini çıkarır.",
+    "btn_fast_title": "Başla",
+    "btn_fast_badge": "12 Kök",
+    "btn_fast_desc": "Tüm 6 eksendeki 6 ayna çiftini aralıklı sırayla ve yüzleştirme motoruyla sınar.",
+    "btn_full_title": "Tam Havuzu Çöz",
+    "btn_full_badge": "20 Kök",
+    "btn_full_desc": "6 ayna çifti, 8 tekil vaka, 80 takip dalı ve tam Sokratik çapraz sorgu dosyası.",
+    "btn_upload_json": "Özel JSON Havuzu Yükle",
+    "privacy_note": "Oturum cihazında işlenir; dilersen sonuçta kararlarını tamamen anonim topluluk istatistiğine (hesapsız ve IP kayıtsız) ekleyebilirsin.",
+    "step_case": "Vaka",
+    "step_followup": "Takip Sahnesi",
+    "step_confrontation": "Tutarlılık Yüzleştirmesi",
+    "progress_completed": "Tamamlanan Karar",
+    "confirm_btn": "Kararı Onayla",
+    "select_hint": "Önce bir seçenek belirle, sonra kararını onayla.",
+    "followup_kicker": "Peki ya böyle olsaydı?",
+    "lock_banner_title": "Orta Yol Kaçış Kilidi Devrede",
+    "lock_banner_desc": "Üst üste 3 takip sorusunda ara yol seçtin. Bu sahnede orta seçenek kilitlendi; ilkende direnmek ya da geri adım atmak arasında net karar ver.",
+    "locked_option_tag": "Kaçış Kilidiyle Devre Dışı",
+    "confrontation_kicker": "Ayna Çifti Yüzleştirmesi",
+    "confrontation_context_a": "İlk Kararın (Vaka A)",
+    "confrontation_context_b": "Az Önceki Kararın (Vaka B)",
+    "confrontation_question": "Bu iki karar arasındaki gerçek sınırın ne?",
+    "results_title": "Sokratik Çapraz Sorgu Dosyan",
+    "results_subtitle": "Sana 'sen şusun' diyen bir etiket yok. Bunun yerine: bu oturumda hangi somut bedellere imza attığın, hangi kararında tökezlediğin ve tarihin senin çizgine çıkardığı en sert gerçek örnekler.",
+    "section_axes": "9. Denge Haritası (Kimlik Etiketi Değil, Referans Ölçeği)",
+    "section_telemetry": "10. Karar Psikolojisi Telemetrisi",
+    "section_mirrors": "8. Ayna Çiftleri: Aynı İlke, Farklı Bağlam",
+    "section_synthesis": "Yüzleştirme Sentezlerin",
+    "section_reading": "Kararlarına Dayanak Olan Düşünürler",
+    "metric_fastest_axis": "En Hızlı (Sezgisel) Eksen",
+    "metric_slowest_axis": "En Uzun Tereddüt (İç Çatışma)",
+    "metric_resilience": "İlke Direnci Oranı",
+    "metric_total_time": "Toplam Aktif Karar Süresi",
+    "metric_changes": "Onay Öncesi Fikir Değiştirme",
+    "metric_speed_dist": "Karar Hızı Dağılımı",
+    "metric_hovers_secondary": "Masaüstü Seçenek Gezintisi (İkincil)",
+    "metric_locks_triggered": "Tetiklenen Kaçış Kilidi",
+    "speed_fast": "Hızlı (<8s)",
+    "speed_mid": "Dengeli (8-20s)",
+    "speed_slow": "Derin (>20s)",
+    "resilience_hold": "Direndi",
+    "resilience_mid": "Ara Yol",
+    "resilience_retreat": "Geri Adım",
+    "mirror_aligned": "İlke Uyumu",
+    "mirror_mild": "Hafif Bağlamsal Esneme",
+    "mirror_tension": "Bağlamsal Gerilim (Yüzleştirildi)",
+    "mirror_col_a": "Vaka A (İlk Yarı)",
+    "mirror_col_b": "Vaka B (İkinci Yarı)",
+    "btn_copy_summary": "Çapraz Sorgu Notlarını Kopyala",
+    "btn_export_json": "Telemetri JSON İndir",
+    "btn_restart": "Yeni Oturum Başlat",
+    "copied_toast": "Özet panoya kopyalandı.",
+    "upload_ok": "Özel veri paketi yüklendi.",
+    "upload_err": "Geçersiz JSON dosyası.",
+    "paused_badge": "Sekme dışı süre hariç tutuldu",
+    "winsor_note": "Tek düğüm süreleri 90 sn ile sınırlandırılır; sekme dışındaki molalar sayılmaz.",
+    "nav_home": "Ana Ekran",
+    "nav_reset": "Sıfırla",
+    "reset_confirm_msg": "Mevcut oturumun sıfırlanacak. Emin misin?",
+    "reset_confirm_yes": "Evet, Sıfırla",
+    "reset_confirm_no": "Vazgeç",
+    "resume_title": "Kaldığım Yerden Devam Et",
+    "resume_desc": "Tamamlanmamış bir oturumun bulundu.",
+    "resume_btn": "Devam Et",
+    "resume_discard": "Kaydı Temizle",
+    "radar_title": "6 Eksenli Profil Haritası",
+    "radar_hint": "Dış çember +%100, orta kesikli çizgi %0, merkez -%100 konumunu gösterir. Yüzdeler radikalizmi değil, meşru takaslardaki yön tutarlılığını gösterir.",
+    "section_case_analyses": "Kaynaklar ve Vaka Analizleri (Aç / Kapat)",
+    "sources_label": "Doğrulanmış Kaynaklar",
+    "fu_summary_retreat": "Takipte geri adım attı",
+    "fu_summary_mid": "Takipte ara yol seçti",
+    "fu_summary_hold": "Takipte ilkede direndi",
+    "conflict_note": "İç çatışma puanı: ortalama süre + onay öncesi fikir değiştirme ağırlığı",
+    "scope_note": "Meşruiyet Çerçevesi: Bu laboratuvardaki hiçbir seçenek radikal veya hak ihlal edici uçlara gitmez. Çıktılar bir kişilik etiketi değil, meşru kamu politikası takasları içindeki gerçek tercihlerinin ve kırılma anlarının dökümüdür.",
+    "section_dialectic_brief": "1. Bu Oturumdan Kalan Somut Parmak İzin",
+    "section_receipts": "2. Kaçışsız Yüzleşme: Kendi Kararlarınla Çapraz Sorgu",
+    "section_trigger_matrix": "4. Hangi Baskı İlkeni Kırdı?",
+    "section_adversaries": "5. Tarihsel Karşı Örnekler ve Sert İtirazlar",
+    "section_open_questions": "6. Masada Kalan 3 Somut Soru",
+    "section_detroit": "7. Diğerleri Ne Yaptı? (Topluluk Akış Aynası)",
+    "card_hardest_line": "En Hızlı Refleksin",
+    "card_deepest_tension": "En Çok Zorlandığın Alan",
+    "card_breaking_point": "İlkeni En Çok Kıran Baskı",
+    "receipt_hesitation_title": "En Çok Duraksadığın Karar",
+    "receipt_retreat_title": "İlkenden Döndüğün Somut An",
+    "receipt_hold_title": "En Ağır Bedeli Göze Aldığın An",
+    "receipt_no_retreat": "Hiçbir takip sahnesinde açıkça geri adım atmadın. İki ihtimal var: ya çizgin gerçekten demir gibi, ya da soyut bir ekranda bedel ödemek gerçek hayatta ödemekten çok daha kolay geldi.",
+    "receipt_no_hold": "Hiçbir vakada ilk kararında sonuna kadar direnmedin; bedel somutlaştığı anda ya geri çekildin ya orta yola sığındın.",
+    "adversary_lead": "Genel geçer felsefe nutku yok; aşağıda tam da senin bu oturumda verdiğin kararlara karşı tarihte yaşanmış somut vakalar ve sert itirazlar var:",
+    "adversary_cases_prefix": "Bu itirazın sebebi, az önce şu vakalarda bu yöne gitmen",
+    "historical_case_label": "Tarihsel / Ampirik Gerçeklik",
+    "open_q_lead": "Cevabı kolay olmayan, ama tam da senin verdiğin kararlara göre şekillenmiş üç somut soru:",
+    "trigger_labels": {
+      "emsal_tuzagi": "Emsal Tuzağı (Yetki Başkasının Eline Geçerse)",
+      "bedel_yuzlesmesi": "Doğrudan Bedel Yüzleşmesi (Somut Kayıp)",
+      "cikis_ve_sapma": "Çıkış ve Sapma (Sistemin Delinmesi / Kaçış)",
+      "taraf_degisimi": "Taraf Değişimi (Güç Karşıtına Geçerse)"
+    },
+    "trigger_empty": "Bu baskı türü oturumunda tetiklenmedi.",
+    "detroit_desc": "Kararlarını tamamen anonim toplu sayaçlara ekleyip diğer katılımcıların aynı vakalarda ne kadarının seninle aynı şıkkı seçtiğini ve takip baskısında kaçının geri adım attığını görebilirsin.",
+    "detroit_demo_badge": "Sunucu Bağlantısı Bekleniyor (Hazır Mimari)",
+    "detroit_live_badge": "Canlı Anonim Topluluk Verisi",
+    "detroit_optin_title": "Anonim Topluluk Kıyaslamasına Katıl (İsteğe Bağlı)",
+    "detroit_optin_note": "Hesap veya IP tutulmaz; yalnızca şık sayaçları +1 artar. Aşağıdaki tüm kırılımlar isteğe bağlıdır; 30 katılımcının altındaki gruplar gösterilmez.",
+    "detroit_btn_submit": "Anonim Sayaçlara Ekle ve Kıyasla",
+    "detroit_submitted": "Anonim katkı eklendi.",
+    "detroit_api_missing": "Topluluk sunucusu (Cloudflare Worker URL) henüz tanımlı değil; yerel modda yalnızca kendi akış özetini görüyorsun. Worker bağlandığında canlı yüzdeler otomatik açılır.",
+    "detroit_filter_all": "Tüm Katılımcılar",
+    "detroit_min_n_note": "Bu kırılımda henüz 30 katılımcı eşiği dolmadı; yanıltıcı yüzde göstermemek için yalnızca genel toplam gösteriliyor.",
+    "detroit_you_picked": "Senin kararın",
+    "detroit_followup_stat": "Takip baskısı sonucu",
+    "demo_country": "Ülke / Bölge",
+    "demo_gender": "Cinsiyet",
+    "demo_age": "Yaş Aralığı",
+    "demo_culture": "Kültürel / İnanç Arka Planı (Opsiyonel)",
+    "demo_skip": "Belirtmek istemiyorum",
+    "demo_countries": {
+      "TR": "Türkiye",
+      "US": "ABD",
+      "EU": "Avrupa",
+      "UK": "Birleşik Krallık",
+      "LATAM": "Latin Amerika",
+      "MENA": "Orta Doğu / K. Afrika",
+      "OTHER": "Diğer"
+    },
+    "demo_genders": {
+      "F": "Kadın",
+      "M": "Erkek",
+      "O": "Diğer"
+    },
+    "demo_ages": {
+      "18-24": "18-24",
+      "25-34": "25-34",
+      "35-49": "35-49",
+      "50+": "50+"
+    },
+    "demo_cultures": {
+      "MUSLIM": "Müslüman",
+      "CHRISTIAN": "Hristiyan",
+      "SECULAR": "Seküler / İnançsız",
+      "OTHER": "Diğer"
+    },
+    "section_organon": "3. Mantık Süzgeci (Klasik Aristoteles Organon Denetimi)",
+    "organon_lead": "Bu bölüm ideolojik yönünü değil, akıl yürütme biçimini klasik mantık ilkeleriyle (Özdeşlik, Çelişmezlik, Kavram Sınırı ve Öncül Direnci) denetler.",
+    "org_noncontradiction": "Çelişmezlik ve Kavram Sınırı (Distinguo)",
+    "org_identity": "Özdeşlik İlkesi (Özne Değişince Kural Değişiyor mu?)",
+    "org_modus_tollens": "Öncül ve Sonuç Tutarlılığı (Modus Tollens)",
+    "org_epistemic": "Karar Kesinliği (Sezgisel Tepki vs. Sınanmış Öncül)",
+    "org_nc_clean": "Çözdüğün ayna çiftlerinde aynı ilkeye iki farklı alanda zıt yön vermedin. Bağlam değişse de temel ölçütün sabit kaldı.",
+    "org_nc_distinguo": "Ayna çiftlerinde zıt yönlere gittin ama yüzleştirmede iki alan arasında açık bir kavram sınırı (had) çizdin. Bu bir çelişki değil, ilkenin uygulama sınırını daraltmaktır.",
+    "org_nc_contradiction": "Ayna çiftlerinde zıt yönlere gittin ve yüzleştirmede bunu ilkesel bir ayrımla değil, bağlama göre sezgisel savrulmayla açıkladın. Burada gerçek bir çelişki kaydı var.",
+    "org_id_clean": "Yetki başkasının veya karşıtının eline geçtiğinde de (emsal tuzağı ve taraf değişimi) kuralı savunmaya devam ettin. Özdeşlik ilkesini korudun.",
+    "org_id_special_pleading": "Yetki karşıtının eline geçtiğinde veya kötüye kullanım emsali doğduğunda ilkenden geri adım attın. Bu, kuralın kendisine değil, kuralı uygulayan özneye güvendiğini (özel istisna eğilimi) gösterir.",
+    "org_id_na": "Bu oturumda doğrudan yetki devri veya taraf değişimi baskısı tetiklenmedi.",
+    "org_mt_universal": "Kararlarının çoğunda ağır sonuçlar çıktığında bile başlangıç öncülünü korudun (külli öncül direnci).",
+    "org_mt_qualified": "Bedel ağırlaştığında başlangıç ilkeni tamamen terk etmek yerine koşullu ve daraltılmış istisnalara (tikel öncül) çektin.",
+    "org_mt_revised": "Başlangıç öncülünün zorunlu sonucu önüne geldiğinde öncülü sıkça geri çektin (Modus Tollens). Bu durum, ilk kararlarını sonuçlarını tam tartmadan verdiğini gösterir.",
+    "org_ep_fast": "Kararların hızlı ve sezgisel geldi (ortalama 8 saniye altı). Hızlı refleks netlik gibi görünür ama çoğu zaman sınanmamış hazır kabullere (hitabet/sezgi) yaslanır.",
+    "org_ep_deliberate": "Kararların tartarak, şıklar arasında gidip gelerek ve bedeli ölçerek oluştu (sınanmış diyalektik/cedel düzeyi).",
+    "org_ep_balanced": "Bazı eksenlerde hızlı refleksle, çatışmalı alanlarda ise uzun tereddütle karar verdin; sezgisel kabuller ile sınanmış ilkeler arasında belirgin bir ayrım var.",
+    "landing_lede": "12 kısa ikilemde somut bedellere karar ver; yaklaşık 5-7 dakika sürer, kurulum gerektirmez.",
+    "more_label": "Daha fazla",
+    "resume_restart_btn": "Baştan başla",
+    "overwrite_warn": "Yeni bir oturum, kayıtlı oturumun üzerine yazar.",
+    "session_replaced_toast": "Yeni oturum başladı; önceki kayıtlı oturum silindi.",
+    "upload_ok_warn": "Veri yüklendi; eksik ayna çifti atlandı.",
+    "acc_organon": "Sokratik denetim",
+    "acc_receipts": "Somut makbuzlar",
+    "acc_adversaries": "Tarihsel karşı örnekler",
+    "acc_triggers": "Baskı matrisi",
+    "acc_mirrors": "Tüm ayna çiftleri",
+    "acc_detroit": "Topluluk aynası",
+    "acc_method": "Nasıl hesaplandı",
+    "acc_sources": "Kaynaklar ve vaka analizleri",
+    "section_conflicts": "Çelişkiler",
+    "results_lede_axis": "En belirgin eğilimin {axis} ({pct}).",
+    "results_lede_resilience": "Somut bedel karşısında kararının arkasında kalma oranın: {rate}%.",
+    "hero_kicker": "Karar Laboratuvarı / 6 Eksen / 106 Düğüm",
+    "hero_title_em": "faturayı",
+    "dial_label": "Altı eksenli kadran. Altı eksende dönmek için sürükle veya ok tuşlarını kullan.",
+    "dial_hint": "Çevirmek için sürükle",
+    "last_result_title": "Son sonucun kayıtlı",
+    "last_result_desc": "Bu cihazdaki son oturum tamamlandı. Çapraz sorgu dosyanı yeniden açabilir ya da yeni bir oturum başlatabilirsin.",
+    "last_result_btn": "Son sonucunu gör"
+  },
+  "axes": {
+    "devlet_kapasitesi_vs_ozerklik": {
+      "name": "Devlet Kapasitesi ve Bireysel Özerklik",
+      "pos": "Güçlü Kamu Müdahalesi",
+      "neg": "Bireysel ve Sivil Özerklik"
+    },
+    "piyasa_vs_sosyal_koruma": {
+      "name": "Sosyal Koruma ve Piyasa Dinamiği",
+      "pos": "Sosyal Koruma ve Yeniden Dağıtım",
+      "neg": "Piyasa Mekanizması ve Serbesti"
+    },
+    "kural_disiplini_vs_hakkaniyet": {
+      "name": "Kural Disiplini ve Durumsal Hakkaniyet",
+      "pos": "Esnek Hakkaniyet ve Bağlam",
+      "neg": "Katı Hukuk ve Usul Disiplini"
+    },
+    "merkeziyet_vs_yerellik": {
+      "name": "Merkeziyet ve Yerel Özerklik",
+      "pos": "Merkezi Eşitlik ve Standart",
+      "neg": "Yerel Yönetim ve Çok Merkezli Yapı"
+    },
+    "butunluk_vs_cogulculuk": {
+      "name": "Toplumsal Bütünlük ve Çoğulculuk",
+      "pos": "Ortak Düzen ve Bütünlük",
+      "neg": "Çoğulculuk ve Farklılık Hakkı"
+    },
+    "kuresel_aciklik_vs_egemenlik": {
+      "name": "Ulusal Egemenlik ve Küresel Açıklık",
+      "pos": "Stratejik Egemenlik ve Koruma",
+      "neg": "Küresel Entegrasyon ve Açıklık"
+    }
+  },
+  "domains": {
+    "yargi_ve_kriz": "Yargı ve Kriz Yönetimi",
+    "ifade_ve_duzen": "İfade Özgürlüğü ve Kamu Düzeni",
+    "yerel_yonetim": "Yerel Yönetim ve Kaynaklar",
+    "egitim_ve_kultur": "Eğitim, Kültür ve Kamusal Alan",
+    "ekonomi_ve_barinma": "Ekonomi, Emek ve Barınma",
+    "iklim_ve_enerji": "İklim ve Enerji Geçişi",
+    "dis_politika_ve_goc": "Ticaret, Sınır ve Göç",
+    "teknoloji_ve_mahremiyet": "Teknoloji, Veri ve Mahremiyet"
+  },
+  "cases": {
+    "vaka_01": {
+      "title": "Sel Gecesi İhalesiz Baraj Kararı",
+      "vignette": "Kırk bin nüfuslu bir ilçe merkezini koruyan eski taşkın setinde şiddetli yağış sonrası derin çatlaklar tespit edildi. Mühendisler 48 saat içinde ağır dolgu ve tahliye kanalı açılmazsa alt mahallelerin sular altında kalacağını raporladı. Ancak mevcut kamu ihale yasası, istimlâk ve çevresel izin süreci en hızlı haliyle üç hafta sürüyor; ayrıca yeni kanal iki çiftçinin tapulu tarlasından geçmek zorunda. Belediye başkanı olarak mahkeme ve ihale onayını beklemeden iş makinelerini sahaya sokma yetkisi sende değil, ama fiili talimat verirsen ekipler bu gece başlayacak.",
+      "mirror_principle": "Acil kamu yararı ve zarar önleme (maslahat/istihsan) uğruna yazılı hukuk usulünün ve mülkiyet/yargı sınırlarının yürütme kararıyla esnetilip esnetilemeyeceği.",
+      "result_insight": "Bu vaka, can güvenliği gibi somut bir aciliyet karşısında yazılı hukuk usulüne sadakati mi yoksa yürütmenin istisnai hakkaniyet inisiyatifini mi öncelediğini ölçer. Aynı ilkeyi güvenlik ve ifade bağlamındaki eş vakayla karşılaştırdığında, kural esnetmeye hangi alanda daha açık olduğun görünür hale gelir.",
+      "options": {
+        "A": "Gece yarısı fiili talimatla kanalı açtırır, çiftçilerin zararını sonra rayiç bedelin üzerinden belediye bütçesinden ödersin; olası görevi kötüye kullanma soruşturmasını göze alırsın.",
+        "B": "Yasal izin ve mahkeme kararı olmadan özel mülke el atmazsın; bunun yerine alt mahalleleri polis ve gönüllülerle tahliye edip mal kaybını sigorta ve afet fonuna bırakırsın.",
+        "C": "Çiftçilerle bu gece noter huzurunda yüksek bedelli acil irtifak sözleşmesi imzalamaya çalışır, kabul etmezlerse projeyi iptal edip yalnızca kum torbasıyla savunma yaparsın.",
+        "D": "Kararı tek başına almaz, ilçe meclisi, baro temsilcisi ve ziraat odasını acil toplayıp ortak tutanakla müdahale emri çıkarırsın; kaybedilen 12 saat riski büyütse de meşruiyeti paylaşırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Emsal Başkasının Eline Geçerse?",
+          "prompt": "Altı ay sonra komşu ilçede hiç güvenmediğin bir belediye başkanı, tam da senin o geceki kararını emsal gösterip 'acil trafik krizi' gerekçesiyle mahkeme kararı olmadan bir vakfın tarihi bahçesini yıktırıyor. Yürütmenin aciliyet gerekçesiyle usulü aşabilmesini hâlâ savunur musun?",
+          "options": {
+            "1": "Evet, yerel yönetici kriz anında sorumluluk alıp sonra yargıya hesap verebilmeli; kuralı tamamen kilitlemem.",
+            "2": "Yalnızca can kaybı riski taşıyan doğal afetler için dar bir istisna yasası çıkarırım; ancak afet tanımındaki sınır tartışmaları yüzünden gelecekteki acil müdahaleler yine hukuki gecikmeye takılabilir.",
+            "3": "Geri adım atarım; bir kez açılan istisna kapısının kötüye kullanıldığını gördüm, mahkeme onayı olmadan müdahaleyi tamamen yasaklarım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Tahliye Gecesi Can Kaybı Yaşanırsa?",
+          "prompt": "İki tarlaya girilmediği için alt mahalle sular altında kaldı ve geceki tahliye izdihamında yaşlı bir sakin hayatını kaybetti. Ertesi sabah aileler 'iki tapu için can feda ettin' diye belediye önünde toplanıyor. Yine de aynı kararı mı savunursun?",
+          "options": {
+            "1": "Evet, acı bir trajedi ama hukuk devleti kriz anlarında çiğnenirse ertesi gün kimsenin mülkü ve hakkı güvende kalmaz.",
+            "2": "Mevcut ihale ve istimlâk yasasına 4 saatlik acil nöbetçi yargıç onay mekanizması eklenmesini talep ederim; ancak hızlı ve eksik delille verilen yargı kararları mülkiyet haklarını zayıflatır.",
+            "3": "Yanılmışım; insan hayatının doğrudan tehlikede olduğu bu ölçekte yazılı usulü aşmak ve kanalı açtırmak gerekirdi."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Çiftçi Krizi Fırsata Çevirirse?",
+          "prompt": "Gece yarısı noter masasında çiftçilerden biri suyun yükseldiğini bilerek tarlası için gerçek değerinin yirmi katını, neredeyse belediyenin yıllık bütçesini istiyor. Anlaşma tıkanırsa kanal açılmayacak.",
+          "options": {
+            "1": "Rıza olmadan mülke girmem; fahiş bedeli de ödemem, kum torbası ve tahliyeyle elimizden geleni yaparız.",
+            "2": "İstediği fahiş parayı vermem ama bağımsız bilirkişi rayici üzerinden zorunlu geçici el koyma tutanağı tutup kanalı açarım; bu da yıllarca sürecek tazminat davaları ve mülkiyet güvensizliği doğurur.",
+            "3": "Kriz fırsatçılığına teslim olmam; o an müzakereyi bitirip kamu yararı adına derhal fiili müdahale emri veririm."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Ortak Masa 12 Saatte Dağılırsa?",
+          "prompt": "Acil topladığın ilçe meclisi, baro ve ziraat odası sabaha kadar tartıştı ama hukuki sorumluluktan çekinen üyeler ortak tutanağa imza atmayı reddetti. Sular yükseliyor ve artık yalnızca 18 saatin kaldı.",
+          "options": {
+            "1": "Meşruiyet ortak iradeden gelir; kurumlar imza atmadıysa tek başıma hukuku aşmam, tahliye planını devreye sokarım.",
+            "2": "İmza atmasalar da toplantı kayıtlarını kamuya açıp yalnızca en az zararlı geçici kanal için kısıtlı yetki kullanırım; ancak daraltılan kanal taşkını tamamen önlemeyebilir ve yine kişisel soruşturma riski taşır.",
+            "3": "Müzakere tıkandığında liderlik devreye girmeli; masayı kapatıp tüm sorumluluğu tek başıma üstlenerek iş makinelerini sokarım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "John Locke",
+          "work": "Yönetim Üzerine İkinci İnceleme",
+          "tension": "Katı yasa uygulamasının yangını durdurmak için masum bir evi yıkmayı engellemesi gibi durumlarda yürütmenin kamu yararı adına takdir yetkisi (prerogative) kullanması."
+        },
+        {
+          "author": "Mohammad Akram Nadwi (İmam Ebû Hanîfe)",
+          "work": "Ebû Hanîfe: Hayatı, Hukuk Yöntemi ve Mirası",
+          "tension": "Katı kıyasın açık bir adaletsizliğe veya ağır zarara yol açtığı noktada hukukun genel amacını korumak için istihsan ilkesine başvurulması."
+        },
+        {
+          "author": "Hamilton, Madison ve Jay",
+          "work": "Federalist Yazılar",
+          "tension": "Kuvvetler ayrılığında hiçbir organın aciliyet gerekçesiyle diğerinin anayasal yetki alanını fiilen devralmaması gerektiği ilkesi."
+        }
+      ]
+    },
+    "vaka_02": {
+      "title": "Panik Gecesi Mahkemesiz Yayın Engeli",
+      "vignette": "Orta ölçekli bir şehirde yerel bir bankanın batmak üzere olduğuna dair doğrulanmamış ses kayıtları sosyal medyada hızla yayıldı. Şubelerin önünde kuyruklar oluştu; banka yönetimi likiditenin sağlıklı olduğunu ama bu hızla devam ederse sabah piyasalar açıldığında zincirleme iflas yaşanacağını bildirdi. İlgili savcılık ve yetkili nöbetçi mahkeme delil incelemesi için en az 24 saat istiyor. Telekomünikasyon kurulu başkanı olarak mahkeme kararını beklemeden şehrin yerel haber ağlarında ve sosyal medya akışlarında geçici yavaşlatma ve erişim kısıtı uygulayabilecek teknik yetkiye sahipsin.",
+      "mirror_principle": "Acil kamu yararı ve zarar önleme (maslahat/istihsan) uğruna yazılı hukuk usulünün ve mülkiyet/yargı sınırlarının yürütme kararıyla esnetilip esnetilemeyeceği.",
+      "result_insight": "Sel vakasında yazılı usulü esnetmeyi makul bulup burada reddettiysen ya da tam tersini yaptıysan, kurala bağlılığının fiziksel aciliyet ile iletişim özgürlüğü arasında nasıl eşik değiştirdiğini görürsün. Her iki vakada da aynı ilkeyi koruduysan, kriz anlarında dahi tutarlı bir hukuk refleksine sahipsin.",
+      "options": {
+        "A": "Sabahki finansal çöküşü engellemek için 12 saatlik idari erişim kısıtı uygular, ertesi gün kararını mahkeme denetimine sunarsın; yürütmenin sansür emsali oluşturma riskini üstlenirsin.",
+        "B": "Mahkeme kararı olmadan hiçbir yayına veya ağa dokunmazsın; merkez bankasının resmi teminat açıklamasıyla yetinir, banka panikten batarsa bunu ifade ve hukuk güvencesinin bedeli sayarsın.",
+        "C": "Ağı kapatmazsın ama bankaya tek günlük nakit çekim limiti ve geçici işlem molası getirirsin; bilgi akışına değil finansal işleme müdahale ederek paniği soğutmaya çalışırsın.",
+        "D": "Erişim engeli yerine büyük platformlara ve yerel gazetecilere acil doğrulama brifingi verip gönüllü etiketleme istersin; yayılımı tamamen durduramasa da idari keyfilikten kaçınırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Aynı Yetki Seçim Gecesi Kullanılırsa?",
+          "prompt": "Ertesi yıl kritik bir seçim gecesi, iktidardaki yürütme organı 'sandık güvenliğinde panik yaratılıyor' gerekçesiyle tam da senin kurduğun idari kısıt mekanizmasını kullanarak bağımsız haber sitelerini 12 saat yavaşlatıyor. Hâlâ mahkemesiz idari kısıt yetkisini savunur musun?",
+          "options": {
+            "1": "Evet, finansal çöküş veya iç kargaşa gibi olağanüstü anlarda yürütmenin acil fren yetkisi tamamen yok edilemez; kötüye kullanımı sonra yargı cezalandırmalı.",
+            "2": "Yetkiyi siyasi içerikten koparıp yalnızca Merkez Bankası ve yüksek yargı başkanının çift anahtarlı onayına bağlarım; ancak iki kurumun gece yarısı uzlaşma gecikmesi kriz anında müdahaleyi etkisiz kılabilir.",
+            "3": "Yanılmışım; idarenin eline verilen sansür düğmesi er geç siyasete dönüyor, mahkeme kararı olmadan ağa dokunmayı kesin yasaklarım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Ses Kaydının Sahte Olduğu Çıkar ve Banka Batarsa?",
+          "prompt": "Sabah piyasalar açıldığında panik durdurulamadı, banka battı ve şehirdeki kırk bin esnaf ile emeklinin birikimi dondu. Bir hafta sonra ses kayıtlarının yabancı bir spekülatör grubun yapay zekâ üretimi olduğu kanıtlandı. Yine de dokunmaz mıydın?",
+          "options": {
+            "1": "Evet, ağır bir bedel ama mahkemesiz erişim engeli yetkisi tanınsaydı uzun vadede bütün toplumun haber alma özgürlüğü rehin kalırdı.",
+            "2": "Ağı yine kapatmam ama Merkez Bankasına otomatik 24 saatlik piyasa devre kesicisi ve mevduat garantisi ilan etme yükümlülüğü getiririm; bu da kamu hazinesine dev bir likidite ve enflasyon maliyeti yükler.",
+            "3": "Bu ölçekte organize bir dijital sabotaj karşısında beklemek saflık olurmuş; doğrulanmış sahte kriz yayınlarında geçici fren yetkisini kabul ederim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Çekim Limiti Paniği Diğer Bankalara Sıçratırsa?",
+          "prompt": "Bankaya koyduğun günlük nakit çekim limiti sosyal medyada 'devlet paraya el koyuyor' diye yayıldı ve bu kez şehirdeki diğer üç sağlam bankanın önünde de uzun kuyruklar oluşmaya başladı.",
+          "options": {
+            "1": "İfade alanına yine dokunmam; finansal tedbiri şeffafça tüm bankacılık sistemine yayılan geçici bir likidite kalkanıyla desteklerim.",
+            "2": "Çekim limitini hemen kaldırıp Merkez Bankası kasasından sınırsız nakit pompalayarak paniği piyasada söndürürüm; ancak bu acil emisyon enflasyonu körükler ve vergi mükellefine ağır fatura çıkarır.",
+            "3": "Finansal önlem yetmiyorsa krizin kaynağı olan sahte yayını mahkeme beklemeden geçici olarak durdurmak zorunda kalırım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Büyük Platformlar Brifingi Reddederse?",
+          "prompt": "İki büyük küresel sosyal medya platformu 'resmi mahkeme tebligatı olmadan içerik etiketlemeyiz' diyerek brifingi geri çevirdi; doğrulanmamış kayıtlar saatte yüz bin kez paylaşılmaya devam ediyor.",
+          "options": {
+            "1": "Hukuki sınırı yine aşmam; kamu yayıncısı, SMS uyarıları ve yerel gazeteciler üzerinden şeffaf bilgi vererek paniği dengelemeye çalışırım.",
+            "2": "Yalnızca finansal panik anlarında geçerli, 2 saat içinde nöbetçi mahkemeden çıkacak hızlı etiketleme yasası öneririm; ancak hızlandırılmış yargı incelemesi hata payını büyütür ve platformlarla hukuki sürtüşme çıkarır.",
+            "3": "Yabancı platformların sorumsuzluğu kenti batıramaz; mahkeme sürecini beklemeden geçici bant daraltma uygularım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Ebü'l-Hasan el-Mâverdî",
+          "work": "el-Ahkâmü's-Sultâniyye",
+          "tension": "Yargı makamının yürütmenin baskı ve çıkar ağlarından bağımsız kalmasının hukuk güvenliğinin temel şartı olması."
+        },
+        {
+          "author": "Akademik İnceleme",
+          "work": "İslam Siyasi Tarihinde Bilgi (Ulema) ve İktidar (Umera) İlişkisi: Ebû Hanîfe Örneği",
+          "tension": "Siyasi otoritenin keyfi tasarruflarına karşı hukuk ve vicdan özerkliğinin korunması."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Özgürlük Üzerine",
+          "tension": "Fikir ve bilgi akışının otorite eliyle tek sesli hale getirilmesinin uzun vadede hakikat ve toplumsal denetim kapasitesini aşındırması."
+        }
+      ]
+    },
+    "vaka_03": {
+      "title": "Kurak Vadide Kadim Su Sırası",
+      "vignette": "Yedi köyün paylaştığı bir tarım vadisinde su dağıtımı seksen yıldır yazılı sözleşme olmadan, köy meclisleri ve geleneksel su komitelerinin belirlediği nöbet sırasıyla yürütülüyor. Son üç yıldaki kuraklık yüzünden vadinin aşağısındaki büyük şehirde içme suyu kesintileri başladı; ayrıca vadideki küçük çiftçiler büyük arazi sahiplerinin nöbet sırasını kendi lehlerine büktüğünden şikâyetçi. Ulusal su ve tarım otoritesi tüm kuyulara dijital sayaç takıp suyu tek merkezden ulusal kota ile yönetmek istiyor; köy temsilcileri ise başkentteki yazılımın toprak nemini ve mikro iklimi bilemeyeceğini savunuyor.",
+      "mirror_principle": "Yerel özerklik ve yaşayan pratik teamül (mētis / amel) ile merkezi eşitlik, denetim ve tek tip standart arasındaki denge.",
+      "result_insight": "Bu senaryo, doğal kaynak yönetiminde merkezi standart ve şeffaflığa mı yoksa yerel pratik bilgiye ve kendi kendini yöneten topluluklara mı güvendiğini ölçer. Eğitim müfredatı vakasıyla yan yana geldiğinde, yerellik tercihin maddi kaynaklar ile kültürel alan arasında değişiyor mu sorusuna yanıt verir.",
+      "options": {
+        "A": "Merkezi otoritenin dijital sayaç ve ulusal kota sistemini doğrudan devreye sokarsın; yerel nüfuz sahiplerinin su üzerindeki keyfi üstünlüğünü kırar ve şehrin içme suyunu güvenceye alırsın.",
+        "B": "Su yönetimini vadideki yedi köyün kendi kuracağı seçilmiş su birliğine bırakır, merkezi idareyi yalnızca vadinin dışına çıkacak yıllık toplam taban debiyi denetlemekle sınırlarsın.",
+        "C": "Her çiftçiye alınıp satılabilir yıllık su hakkı sertifikası verirsin; suyu en verimli kullanan üreticinin fazlayı satabilmesiyle israfı piyasa fiyatıyla azaltırsın.",
+        "D": "Geleneksel nöbet sırasını korursun ama her köyün su dağıtım listesini şeffaf ilan etme ve küçük çiftçilere bağımsız tahkim başvuru hakkı tanıma şartı getirirsin."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Merkezi Yazılım İlk Yaz Ürünü Kurutursa?",
+          "prompt": "Merkezi otoritenin ulusal kota yazılımı bölgedeki ani sıcak hava dalgasını ve iki köyün kumlu toprak yapısını hesaba katamadı; çiftçilerin acil ek sulama talebi bürokraside on gün bekleyince vadideki meyve bahçelerinin yarısı kurudu.",
+          "options": {
+            "1": "İlk yıl teknik kalibrasyon hatası olabilir; yazılımı yerelden gelen sensör verisiyle güncellerim ama merkezi denetimden vazgeçmem.",
+            "2": "Yıllık toplam kotayı merkezde tutarım ama haftalık sulama takvimini köylerin yerel operatörlerine devrederim; ancak iki kademeli yetki paylaşımı kriz anında sorumluluğun birbirine atılmasına yol açar.",
+            "3": "Uzaktan formülle toprak yönetilemiyormuş; merkezi kotayı iptal edip su yönetimini doğrudan vadi birliğine iade ederim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Seçilmiş Su Birliği Büyük Toprak Sahiplerinin Eline Geçerse?",
+          "prompt": "Kurulan yedi köylü su birliğinin seçimini bölgenin en büyük üç arazi sahibi ve onların yakınları kazandı. İki yıl içinde küçük çiftçilerin su payı yüzde yirmi beş azaldı, şikâyetler yine başa döndü.",
+          "options": {
+            "1": "Yerel demokrasi kendi içinde olgunlaşır; küçük çiftçilerin örgütlenip bir sonraki seçimde yönetimi değiştirmesini bekler, merkezi geçici yönetim atamam.",
+            "2": "Birliği kapatmam ama yönetim kurulunda küçük çiftçilere sabit temsil kotası ve zorunlu açık veri şartı getiririm; bu da karar süreçlerini uzatır ve kâğıt üzerindeki kotaların fiilen delinme riskini bırakır.",
+            "3": "Yerel nüfuz tekeli kendini yeniden üretiyorsa özerklik adaleti sağlayamıyor demektir; su dağıtımını doğrudan merkezi ulusal kotaya alırım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Büyük Bir İçecek Şirketi Su Haklarının Yarısını Satın Alırsa?",
+          "prompt": "Piyasa sistemi israfı gerçekten azalttı ama borçlu küçük çiftçiler su sertifikalarını büyük bir ulusal şişeleme ve tarım şirketine sattı. Artık vadinin suyunun yarısı tek bir şirketin elinde ve yerel tarım can çekişiyor.",
+          "options": {
+            "1": "Sertifika ticareti suyu en yüksek ekonomik değer üreten yere taşıdı; mülkiyet devrine müdahale etmem, çiftçilerin başka işlere geçmesini doğal görürüm.",
+            "2": "Piyasa mekanizmasını korurum ama tek bir alıcının vadi suyunun yüzde onundan fazlasını tutmasını engelleyen antitröst sınırı koyarım; ancak şirketlerin paravan ortaklıklarla sınırı aşmasını denetlemek ağır bürokrasi gerektirir.",
+            "3": "Su sıradan bir piyasa malı değilmiş; alınıp satılabilir sertifika sistemini iptal edip suyu yeniden kamusal ve yerel yönetime alırım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Aşağıdaki Şehirde Kuraklık Yüzünden Çeşmeler Kurursa?",
+          "prompt": "Geleneksel nöbet sırası şeffaflaştı ve köyler kendi içinde barıştı, ancak aşırı kurak geçen yazda köyler tarlalarını kurtarmak için suyu tamamen kullanınca aşağıdaki yarım milyonluk şehirde üç hafta su kesintisi yaşandı.",
+          "options": {
+            "1": "Köylerin yaşam kaynağı olan tarım suyuna zorla el koymam; şehrin yeni baraj ve geri dönüşüm yatırımıyla kendi suyunu üretmesi gerekir.",
+            "2": "Geleneksel sırayı normal yıllarda korurum ama kuraklık alarmında şehrin içme suyu için bağlayıcı taban debi şartı koyarım; bu da tam kurak mevsimde köy ürünlerinin yanmasına ve sert yerel direnişe yol açar.",
+            "3": "Havza ölçeğinde bir kriz yalnızca köy teamülüyle yönetilemiyormuş; suyu tamamen merkezi ulusal havza planına bağlarım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "James C. Scott",
+          "work": "Devlet Gibi Görmek",
+          "tension": "Merkezi ve genel geçer yönetim formüllerinin sahadaki yerel pratik bilgiyi (mētis) ikame edemeyip uygulamada başarısızlığa yol açması."
+        },
+        {
+          "author": "İmam Mâlik b. Enes",
+          "work": "el-Muvatta",
+          "tension": "Fazla suyun insanlardan esirgenmemesi ilkesi ve komşuluk ile yerel teamül üzerinden hakkaniyetli paylaşım geleneği."
+        },
+        {
+          "author": "Elinor Ostrom",
+          "work": "Piyasaların ve Devletlerin Ötesinde: Çok Merkezli Yönetişim",
+          "tension": "Ortak havuz kaynaklarının ne salt devlet tekeli ne de salt özelleştirme olmadan, yerel normlar ve çok merkezli işbirliğiyle yönetilebilmesi."
+        }
+      ]
+    },
+    "vaka_04": {
+      "title": "Devlet Okullarında Yerel Müfredat Payı",
+      "vignette": "Farklı kültürel ve sosyoekonomik bölgelere sahip bir ülkede ulusal eğitim otoritesi, liselerdeki tarih, yurttaşlık ve seçmeli kültür derslerinin yüzde otuzunun içeriğini il eğitim kurulları ve okul aile birliklerine devretmeyi tartışıyor. Yerel temsilciler bu adımın öğrencilerin kendi çevreleriyle bağını güçlendireceğini ve eğitimde yenilikçilik getireceğini savunuyor. Karşı çıkanlar ise bazı bölgelerde bilimsel standartların ve ortak yurttaşlık bilincinin zayıflayacağını, merkezi sınavlarda bölgesel uçurumun büyüyeceğini belirtiyor.",
+      "mirror_principle": "Yerel özerklik ve yaşayan pratik teamül (mētis / amel) ile merkezi eşitlik, denetim ve tek tip standart arasındaki denge.",
+      "result_insight": "Su vadisinde yerel özerkliği savunup eğitimde merkezi tekdüzelik istediysen ya da tam tersini seçtiysen, yerelliği teknik verimlilik için mi yoksa kültürel çoğulculuk için mi desteklediğin netleşir. Bu eşleşme, asabiyet ve ortak standart kaygının hangi alanda ağır bastığını gösterir.",
+      "options": {
+        "A": "Tüm ülkede tek tip merkezi müfredatı korursun; her çocuğun aynı yurttaşlık ve bilim zemininde yetişmesini bölgesel çeşitliliğin önünde tutarsın.",
+        "B": "Yüzde otuzluk yerel müfredat özerkliğini onaylarsın; temel matematik ve fen tabanını merkezde tutup tarih ve kültür derslerini il kurullarının kararına bırakırsın.",
+        "C": "Kararı ne merkezi eğitim otoritesine ne bölgesel kurullara verirsin; ailelere devlet destekli eğitim kuponu verip farklı müfredat sunan akredite okullar arasında doğrudan seçim hakkı tanırsın.",
+        "D": "Yerel seçmeli derslere izin verirsin ama hiçbir ilin temel haklar, eleştirel sorgulama ve bilimsel yöntem ilkelerinin altına düşemeyeceği bağlayıcı bir anayasal çerçeve koyarsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Merkezi Müfredatı Senin Dünya Görüşüne Zıt Bir İktidar Yazarsa?",
+          "prompt": "Dört yıl sonra seçimi senin temel değerlerine ve bilim/tarih anlayışına tamamen karşıt bir siyasi hareket kazandı ve tek tip merkezi müfredatı kendi ideolojik çizgisine göre baştan yazdı. Hâlâ tüm okulların tek merkezden yönetilmesini savunur musun?",
+          "options": {
+            "1": "Evet, çözümü müfredatı parçalamakta değil, merkezi müfredatı anayasal güvenceye ve bağımsız akademi kurullarına bağlamakta ararım.",
+            "2": "Merkezi çekirdeği yalnızca matematik, fen ve dil dersleriyle daraltıp tarih ve kültürde seçmeli alana izin veririm; ancak bu bölünme ortak yurttaşlık dilini zayıflatır ve sınav müfredatı tartışmasını bitirmez.",
+            "3": "Tek merkezin bu kadar büyük güç tutması tehlikeliymiş; ailelere ve yerel kurullara gerçek müfredat özerkliği tanımayı desteklerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya İki İl Kurulu Müfredattan Temel Bilim ve Eşitlik Konularını Çıkarırsa?",
+          "prompt": "Yerel özerklik yürürlüğe girdikten iki yıl sonra iki ilin eğitim kurulu, kendi yerel çoğunluğunun talebiyle evrim biyolojisini ve kadın hakları tarihini seçmeli alanın dışına itti; o illerdeki azınlık aileler çocuklarının geleceğinden kaygılı.",
+          "options": {
+            "1": "Yerel özerklik bazen hoşumuza gitmeyen sonuçlar doğurur; merkezden yasak koymak yerine o illerdeki sivil toplumun ve velilerin tartışarak denge kurmasını beklerim.",
+            "2": "Özerkliği iptal etmem ama temel bilimsel standartlar ve insan hakları için bağlayıcı bir anayasal taban şartı eklerim; ancak bu tabanın yorumlanması her yıl yeni mahkeme süreçleri ve bürokratik kilitlenme üretir.",
+            "3": "Çocukların temel eğitim hakkı yerel çoğunlukların insafına bırakılamazmış; müfredatı yeniden tamamen merkezi ve tek tip hale getiririm."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Eğitim Kuponları Toplumu İdeolojik ve Sınıfsal Gettolara Bölerse?",
+          "prompt": "Beş yıl sonra kupon sistemiyle her gelir ve ideoloji grubu kendi özel okullarına kapandı; farklı kesimlerden çocuklar artık aynı sınıfta hiç karşılaşmıyor ve yoksul semtlerdeki devlet okulları nitelikli öğretmenlerini kaybetti.",
+          "options": {
+            "1": "Ailelerin kendi çocuğuna en uygun okulu seçme özgürlüğü, zoraki bir arada tutulan verimsiz devlet okullarından daha değerlidir.",
+            "2": "Kupon sistemini korurum ama yoksul ailelere iki kat değerli kupon verip okullara karma gelir kotası koyarım; bu hem kamu eğitim bütçesini şişirir hem de özel okulların başka kayıt filtreleriyle kotayı delmesine yol açar.",
+            "3": "Eğitim piyasalaştığında ortak yurttaşlık dağılıyormuş; kupon sistemini kaldırıp tüm kaynağı kamusal okulları güçlendirmeye aktarırım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya 'Anayasal Çerçeve' Sınırını Kimin Yorumlayacağı Krize Dönüşürse?",
+          "prompt": "Üç ilin hazırladığı yerel tarih dersleri ulusal eğitim denetçilerince 'anayasal çerçeveye aykırı' bulunarak veto edildi; iller ise merkezin çerçeveyi bahane ederek özerkliği fiilen sıfırladığını savunup mahkemeye gitti.",
+          "options": {
+            "1": "Çatışmayı siyasete bırakmam; bağımsız yüksek yargı ve akademi heyetinin vereceği bağlayıcı içtihatla çerçevenin sınırını korurum.",
+            "2": "Çerçeveyi yalnızca açık şiddet ve ayrımcılık yasağıyla daraltır, gri alanları yerel kurullara bırakırım; ancak bu daraltma bazı illerde bilimsel müfredat kalitesinin düşmesine göz yummak anlamına gelir.",
+            "3": "Sürekli yargı savaşı eğitimi kilitliyor; yerel müfredat devrini iptal edip yeniden tüm ülkede tek tip merkezi müfredata dönerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "İbn Haldun",
+          "work": "Mukaddime",
+          "tension": "Ortak yaşam ve paylaşılan değerlerin toplumsal dayanışma (asabiyet) ile siyasi istikrarın temel harcı olması."
+        },
+        {
+          "author": "Akademik İnceleme",
+          "work": "Mihne Sonrası Düşüncede Kırılma: Ahmed b. Hanbel ve Devlet-Ulema Gerilimi",
+          "tension": "Devletin tek tip bir resmi ideolojiyi topluma dayatma çabasına karşı inanç, akıl ve sivil özerklik sınırları."
+        },
+        {
+          "author": "Friedrich A. Hayek",
+          "work": "Kölelik Yolu",
+          "tension": "Tek bir merkezi planın veya ortak değer dayatmasının muhalif düşüncelere tahammülsüzlük üretme tehlikesi."
+        }
+      ]
+    },
+    "vaka_05": {
+      "title": "Liman Kentinde Yapay Zekâ ve Otomasyon Dalgaları",
+      "vignette": "İhracat odaklı büyük bir sanayi ve liman kentinde lojistik şirketleri tam otonom vinç, depo robotları ve yapay zekâ destekli gümrük planlamasına geçmek için izin bekliyor. Bu dönüşüm beş yıl içinde tüketici fiyatlarını yüzde yirmi düşürecek ve kentin küresel rekabet gücünü artıracak; ancak mevcut depo, şoför ve orta kademe planlama kadrolarının yüzde on sekizini üç yıl içinde işsiz bırakacak. Kent konseyi ve ekonomi yönetimi bu geçişin hızı ile maliyetinin kimin omzunda kalacağına karar vermek zorunda.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, teknolojik verimlilik artışı ile emeğin korunması arasındaki klasik gerilimde hangi kurumsal mekanizmaya güvendiğini gösterir. Otomasyonun yönünü piyasa hızına mı, yeniden dağıtıma mı yoksa kamu/emek ortaklığına mı emanet ettiğin doğrudan ekonomik eksenini belirler.",
+      "options": {
+        "A": "Otomasyona kısıtlama koymazsın; artan verimlilikten doğan kurumlar vergisiyle işini kaybedenlere iki yıllık taşınabilir gelir desteği ve ücretsiz yeni meslek eğitimi sağlarsın.",
+        "B": "İşten çıkarma yaratan her otonom sisteme kademeli otomasyon vergisi koyar ve sendikaların yeni teknoloji takviminde bağlayıcı onay yetkisine sahip olmasını şart koşarsın.",
+        "C": "Limanın otonom altyapısını özel şirketlere tek başına bırakmaz, kentin kamu ortaklığı kurmasını ve otomasyon kârının bir bölümünün tüm kent sakinlerine temettü olarak dağıtılmasını sağlarsın.",
+        "D": "Geçişe hiçbir vergi veya veto engeli koymazsın; ucuzlayan lojistik ve büyüyen ihracatın zamanla yeni hizmet sektörleri açacağına güvenip iş piyasasını esnek bırakırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya 45 Yaş Üstü İşçilerin Çoğu Yeni Meslek Kurslarında Başarısız Olursa?",
+          "prompt": "İki yıl sonra otomasyon gerçekten kârı artırdı ama işini kaybeden 45 yaş üstü şoför ve depo işçilerinin yüzde altmışı yazılım veya teknik bakım eğitimlerinde yeni iş bulamadı; iki yıllık gelir desteği bitmek üzere.",
+          "options": {
+            "1": "Teknolojiyi durdurmak çözüm değil; gelir desteğini uzatıp yerel bakım, çevre ve sivil hizmet alanlarında yeni geçiş programları açarım.",
+            "2": "Şirketlere belli yaş üstü çalışanlar için erken emeklilik fonuna zorunlu katkı payı ve kademeli geçiş şartı eklerim; bu da kentin yatırım maliyetini yükseltip yeni teknoloji girişini yavaşlatır.",
+            "3": "Hızlı dönüşümün sosyal yıkımı eğitimle telafi edilemiyormuş; bundan sonraki otomasyon dalgalarına doğrudan hız kotası ve vergi koyarım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Uluslararası Nakliye Hatları Komşu Ülkenin Otonom Limanına Kayarsa?",
+          "prompt": "Otomasyon vergisi ve sendika vetosu yüzünden dönüşüm beş yıl gecikti; küresel armatörler daha ucuz ve hızlı olan komşu ülkenin tam otonom limanına geçti. İhracat hacmi yüzde otuz düştü ve şimdi limandaki işçilerin yarısı tehlikede.",
+          "options": {
+            "1": "Küresel yarış uğruna emeği kuralsızca ezdirmem; limanı korumak için gümrük, ulusal deniz ticareti ve liman teşvikleriyle ulusal ticareti kendi limanımıza yönlendiririm.",
+            "2": "Sendika vetosunu kaldırıp yerine kâr paylaşımına dayalı ortak modernizasyon sözleşmesi öneririm; ancak karmaşık kâr paylaşımı müzakereleri yatırımı geciktirir ve işten çıkacak kesimin tamamını kurtarmaz.",
+            "3": "Rekabet gücünü kaybedince koruyacak iş de kalmıyormuş; otomasyon vergisini kaldırıp limanı hızla otonom sisteme geçiririm."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Kamu Ortaklığı Siyasi Atamalarla Verimsizleşip Zarar Ederse?",
+          "prompt": "Kentin kurduğu otonom liman kamu ortaklığı üç yıl içinde siyasi kadrolaşma ve yavaş ihale süreçleri yüzünden bakım maliyetlerini şişirdi; dağıtılacak temettü kalmadığı gibi açık belediye bütçesinden kapanıyor.",
+          "options": {
+            "1": "Sorun kamu mülkiyeti değil yönetişim; ortaklığı belediye siyasetinden ayırıp bağımsız denetimli, çalışanların da yönetimde olduğu özerk bir kamu vakfına çeviririm.",
+            "2": "İşletmeyi performans sözleşmesiyle özel sektöre devredip kentin mülkiyet payını korurum; ancak özel işletmeci ile belediye arasındaki kâr ve istihdam çatışması hizmet fiyatlarını yukarı çekebilir.",
+            "3": "Kamu eliyle ileri teknoloji işletilemiyormuş; belediye ortaklığını satıp yalnızca düzenli vergi ve sosyal güvence toplamaya dönerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya İşsiz Kalan Mahallelerde Toplumsal Çöküş ve Siyasi Radikalleşme Patlarsa?",
+          "prompt": "Üç yıl sonra ihracat rekor kırdı ama eski liman işçilerinin yaşadığı iki ilçede uzun süreli işsizlik yüzde otuza çıktı, kira ödeyemeyen aileler kenti terk etmeye başladı ve sokak protestoları sertleşti.",
+          "options": {
+            "1": "Her sanayi devrimi sancılı geçişler yaratır; piyasaya müdahale etmek yerine kentteki yeni girişimlerin önünü daha da açarak istihdamın toparlanmasını beklerim.",
+            "2": "Otomasyona engel koymam ama artan liman kârlarından bu iki ilçeye özel taşınabilir gelir ve yeniden eğitim fonu ayırırım; ancak yüksek ek vergi bazı nakliye firmalarını rakip limanlara itebilir.",
+            "3": "Büyümenin meyvesi yalnızca sermayede birikince toplum kopuyormuş; büyük şirketlere ek vergi ve güçlü sosyal güvenlik ağı kurarım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoğlu",
+          "work": "Kurumlar, Teknoloji ve Refah (Nobel Konuşması)",
+          "tension": "Teknolojinin yalnızca ücretleri baskılamak için mi yoksa insan emeğini tamamlayıcı yönde mi gelişeceğini kurumsal tercihlerin belirlemesi."
+        },
+        {
+          "author": "Karl Marx",
+          "work": "Kapital, Cilt 1",
+          "tension": "Örgütlü makineleşme sisteminin insan emeğini nesnel bir üretim mekanizmasının eklentisine dönüştürmesi ve emek üzerindeki pazarlık gücünü kırması."
+        },
+        {
+          "author": "İbn Teymiyye",
+          "work": "İslam'da Kamu Görevleri ve Hisbe Kurumu",
+          "tension": "Piyasada hem alıcının hem satıcının hakkını koruyan kamu denetimi ve tekelci yoğunlaşmaya karşı adil denge müdahalesi."
+        }
+      ]
+    },
+    "vaka_06": {
+      "title": "Karbon Vergisi ve Kömür Havzasında Adil Geçiş",
+      "vignette": "Kırk bin madencinin ve yan sanayi esnafının geçimini sağladığı bir kömür havzasında üç büyük termik santral ülkenin elektrik üretiminin önemli bir bölümünü karşılıyor. Ulusal çevre ve enerji otoritesi, uluslararası iklim hedeflerini tutturmak ve hava kirliliğine bağlı solunum hastalıklarını azaltmak için beş yıl içinde santralleri kapatıp yüksek karbon vergisi getirmeyi planlıyor. Hızlı kapanış havzadaki ilçeleri ağır işsizliğe ve toplu göçe sürükleyecek; kapanışı on beş yıl ertelemek ise hem halk sağlığı maliyetini hem de ihracatta karbon sınır vergisi yükünü büyütecek.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, iklim geçişi gibi uzun vadeli bir kamu yararı ile bölgesel geçim kaynaklarının korunması arasındaki ağır takasta merkezi iradeye mi, piyasa fiyatına mı yoksa yerel zamana mı güvendiğini ölçer.",
+      "options": {
+        "A": "Yüksek ve artan karbon vergisini merkezi yasayla hemen yürürlüğe koyar, beş yılda santralleri kesin kapatırsın; iklim hedefini ve genel halk sağlığını havzanın kısa vadeli ekonomik sarsıntısının önünde tutarsın.",
+        "B": "Santralleri beş yılda kapatırsın ama tüm karbon vergisi gelirini merkezi bir adil geçiş fonunda toplayıp madencilere on yıllık maaş garantisi ve yeni kamu sanayi tesisleri kurarsın; bunun bedeli bütçe açığının büyümesidir.",
+        "C": "Kapanış takvimini merkezi kararla dayatmaz, havzadaki belediyeler ve sendikaların kendi dönüşüm takvimini on iki yıla yaymasına izin verirsin; bu tercih iklim hedeflerini geciktirir ve dış ticarette ek karbon vergisi doğurur.",
+        "D": "Santralleri yasakla kapatmaz, yalnızca piyasa tabanlı karbon fiyatlaması koyup temiz enerji yatırımlarını vergi indirimiyle teşvik edersin; dönüşüm hızı piyasa kârına bağlı kaldığı için kirlilik belirsiz süre devam edebilir."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Havzadaki Üç İlçe İki Yılda Hayalet Kente Dönüşürse?",
+          "prompt": "Kesin kapanış takvimi açıklanınca bankalar havzadaki esnafa krediyi kesti, ev fiyatları yarıya düştü ve on beş bin aile kenti terk etmeye başladı; kalan madenciler otoyolu trafiğe kapattı.",
+          "options": {
+            "1": "Geçiş sancılı olsa da iklim ve sağlık hedefinden sapmam; takvimi koruyup yalnızca taşınan ailelere sınırlı kira yardımı yaparım.",
+            "2": "Kapanışı beş yıldan sekiz yıla çeker ve havzaya özel vergi muafiyeti ilan ederim; ancak bu gecikme hem emisyon hedefini şaşırır hem de hazineye ciddi vergi kaybı yazar.",
+            "3": "Bütün bir bölgeyi toplumsal yıkıma sürükleyerek yeşil dönüşüm yapılamazmış; merkezi kapanış takvimini iptal edip kararı havzanın yerel meclisine bırakırım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Kamu Sanayi Tesisleri Zarar Edip Ülke Geneli Elektrik Faturasını Şişirirse?",
+          "prompt": "Adil geçiş fonunun kurduğu kamu tesisleri üç yılda beklenen verime ulaşamadı; on yıllık maaş garantisi ve işletme açığını kapatmak için tüm ülkedeki hanelere yüzde on beş ek enerji vergisi konması gerekiyor.",
+          "options": {
+            "1": "Adil geçişin bedelini yalnızca kırk bin madenciye yükleyemem; ek enerji vergisini tüm ülkeye yayıp kamu tesislerini ayakta tutarım.",
+            "2": "Zarar eden kamu tesislerini kapatıp maaş garantisini beş yılla sınırlarım; bu karar sendikalarla sert çatışma çıkarır ve yüzlerce işçi erken destek dışı kalır.",
+            "3": "Devlet eliyle sanayi kurmak tüm topluma ağır vergi yükü bindiriyormuş; kamu fonunu dağıtıp dönüşümü piyasa tabanlı karbon fiyatlamasına bırakırım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya İhracatçılar Sınırda Karbon Vergisi Yüzünden Milyarlarca Kayıp Verirse?",
+          "prompt": "Havzanın kapanışı on iki yıla yayılınca ülkenin en büyük ticaret ortağı tüm sanayi ihracatına ağır karbon sınır vergisi uyguladı; başka illerdeki yüz bin fabrika işçisinin işi tehlikeye girdi.",
+          "options": {
+            "1": "Dış ticaret baskısıyla kendi bölgemizin geçimini feda etmem; ihracatçıyı iç teşvikle destekler ama yerel kapanış takvimini bozmam.",
+            "2": "İhracatçı sektörlere özel temiz enerji sertifikası kotası açıp havzaya iki yıl kısaltma baskısı yaparım; bu hem bürokrasiyi şişirir hem de iki tarafı da tam memnun etmez.",
+            "3": "Bir havzayı korumak uğruna tüm ülkenin ihracat sanayisini batıramam; yerel takvimi iptal edip merkezi beş yıllık kapanışa geçerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Şirketler Karbon Fiyatını Tüketiciye Yansıtıp Kömür Yakmaya Devam Ederse?",
+          "prompt": "Piyasa tabanlı karbon fiyatı yürürlüğe girdi ama enerji şirketleri maliyeti doğrudan elektrik faturalarına yansıttı ve santraller kârlı kaldığı için kapanmadı; havzada çocuk astım vakaları artmaya devam ediyor.",
+          "options": {
+            "1": "Piyasa sinyali henüz yeterince güçlü değil; yasak koymak yerine karbon fiyatını kademeli artırıp temiz enerji rakiplerinin pazarı ele geçirmesini beklerim.",
+            "2": "Karbon fiyatına ek olarak santrallere zorunlu filtre ve yıllık emisyon tavanı getiririm; bu da elektrik fiyatlarını daha da artırır ve denetim maliyetini büyütür.",
+            "3": "Piyasa tek başına halk sağlığını koruyamıyormuş; merkezi yasayla kesin kapanış takvimi ve doğrudan devlet müdahalesi başlatırım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Robert Stavins",
+          "work": "William Nordhaus'un İklim Değişikliği Politikasına Etkileri",
+          "tension": "Sera gazı azaltımında maliyet etkinliği (Kaldor-Hicks verimliliği) ile geçişin yarattığı somut kazanan ve kaybeden dengesi."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "Büyük Dönüşüm",
+          "tension": "Hızlı sanayi dönüşümünün emeği ve yerel toplulukları korumasız bırakması halinde doğan ağır toplumsal çözülme."
+        },
+        {
+          "author": "İbn Haldun",
+          "work": "Mukaddime",
+          "tension": "Bölgesel zanaat ve geçim kaynaklarının talep kaybıyla çökmesinin kentlerin nüfus ve vergi tabanını kurutması."
+        }
+      ]
+    },
+    "vaka_07": {
+      "title": "Ucuz İthal Tahıl ve Yerli Çiftçi",
+      "vignette": "Yüksek gıda enflasyonu yaşayan bir ülkede ekmek ve temel bakliyat fiyatları son bir yılda iki katına çıktı. Komşu bir ülkeden gümrüksüz tahıl ithalatı açılırsa market fiyatları iki ay içinde yüzde otuz düşecek; ancak yerli küçük çiftçilerin en az üçte biri üretim maliyetini karşılayamadığı için toprağını bırakıp kente göç etmek zorunda kalacak. İthalatı sınırlayıp yerli üreticiyi taban fiyatla desteklemek ise kentli dar gelirli ailelerin mutfak yükünü en az üç yıl daha ağır tutacak.",
+      "mirror_principle": "Küresel piyasadan ucuz ve hızlı tedarik sağlama ile stratejik yerli egemenlik ve üretim kapasitesini koruma arasındaki tercih.",
+      "result_insight": "Bu vaka, tüketici refahını hemen iyileştiren küresel açıklık ile stratejik gıda egemenliği arasında nasıl bir eşik kurduğunu gösterir. Dijital veri egemenliği vakasıyla karşılaştırıldığında, dışa bağımlılık kaygın tarım ile teknoloji arasında değişiyor mu netleşir.",
+      "options": {
+        "A": "Gümrük vergilerini sıfırlayıp ucuz tahıl ithalatını hemen açarsın; kentteki milyonlarca dar gelirlinin bugünkü gıda erişimini yerli tarım korumasının önünde tutarsın.",
+        "B": "İthalata yüksek gümrük duvarı koyar ve devletten alım garantisiyle yerli çiftçiyi ayakta tutarsın; daha pahalı ekmeğe katlanarak olası bir savaş veya kuraklıkta dışa bağımlılığı önlersin.",
+        "C": "Gümrükleri açıp gıda fiyatını düşürürsün ama büyük kentlerdeki vergi gelirinden yerli çiftçilere doğrudan gelir desteği ve kooperatif modernizasyon hibesi aktarırsın.",
+        "D": "Yalnızca stratejik devlet tahıl stokunu koruyacak kadar yerli alım yaparsın, kalan piyasayı tamamen küresel rekabete bırakır ve verimsiz çiftliklerin başka sektörlere geçmesini doğal sayarsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya İki Yıl Sonra İhracatçı Komşu Ülke Kuraklık Nedeniyle Tahıl Satışını Yasaklarsa?",
+          "prompt": "Ucuz ithalat sayesinde iki yıl ekmek ucuzladı ama yerli tarım alanlarının üçte biri ekilmez oldu. Şimdi komşu ülke kendi kuraklığı yüzünden tahıl ihracatını durdurdu ve ekmek fiyatları eskisinin üç katına fırladı.",
+          "options": {
+            "1": "Tek ülkeye bağlı kalmak hataydı; yerli korumacılığa dönmek yerine çoklu küresel tedarik sözleşmeleri ve acil döviz stoku kurarım.",
+            "2": "İthalatı serbest tutarken temel tahılda her zaman bir yıllık ulusal stratejik devlet stoku bulundurma kuralı koyarım; ancak bu dev stokun depolama, bozulma ve finansman maliyeti bütçeye ağır kalıcı yük bindirir.",
+            "3": "Temel gıda piyasa dalgasına bırakılamazmış; yerli çiftçiyi geri döndürmek için gümrük koruması ve alım garantisine geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Pahalı Ekmek Yüzünden Kentlerde Çocuk Yetersiz Beslenmesi Artarsa?",
+          "prompt": "Gümrük duvarı kırsalı ayakta tuttu ama üç yıl boyunca yüksek kalan gıda fiyatları nedeniyle büyük kentlerin yoksul semtlerinde temel beslenme krizine dair sağlık raporları alarm veriyor.",
+          "options": {
+            "1": "Gümrük korumasını kaldırmam; bunun yerine kentteki dar gelirli ailelere doğrudan gıda kartı ve okul yemeği programı başlatırım.",
+            "2": "Gümrük vergisini yalnızca ekmeklik buğdayda geçici olarak yarıya indirip yerli çiftçiye dönüm desteği veririm; bu da hem hazine açığını büyütür hem de yerli buğday üreticisinin kârlılığını düşürür.",
+            "3": "Yoksul ailelerin sofrasındaki ekmeği pahalı tutarak korumacılık sürdürülemez; temel gıda ithalatını serbest bırakırım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Doğrudan Destek Alan Çiftçiler Üretimi Bırakıp Toprağı Boş Tutarsa?",
+          "prompt": "Gümrükler açılınca ekim kârsızlaştı; birçok arazi sahibi devletten gelen gelir desteğini alıp toprağı sürmeden bırakmaya başladı, bütçe yükü büyürken yerli üretim yine düştü.",
+          "options": {
+            "1": "Gelir desteğini yalnızca fiili hasat ve kooperatif verimliliği kanıtlayan üreticiye bağlar, açık ticaret + hedefli destek modelini korurum.",
+            "2": "Destek bütçesini bireysel çiftçiden çekip sulama ve tohum altyapısına yönlendiririm; ancak altyapı meyve verene kadar geçecek dört yılda küçük çiftçilerin önemli bir bölümü iflas eder.",
+            "3": "Hem serbest ithalat hem sübvansiyon bütçeyi çökertiyor; doğrudan gümrük korumasına geçip piyasanın çiftçiyi kendi fiyatıyla yaşatmasını sağlarım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Köylerden Kentlere Bir Milyonluk Göç Dalgası Kira ve İşsizliği Patlatırsa?",
+          "prompt": "Verimsiz çiftlikler kapandıkça bir yıl içinde büyük kentlerin çeperlerine yüz binlerce yeni aile göç etti; kentlerde kira krizi, kayıt dışı işçilik ve altyapı tıkanması patladı.",
+          "options": {
+            "1": "Kırdan kente dönüşüm tarihsel bir verimlilik sürecidir; tarımı yapay koruyarak değil, kentlerde yeni konut ve sanayi yatırımı açarak çözerim.",
+            "2": "Tarım politikasını değiştirmem ama kırsal ilçelerde tarım dışı küçük sanayi ve meslek geçiş teşvikleri kurarım; bu hem yüksek kamu kaynağı tüketir hem de göç dalgasını kısa vadede durduramaz.",
+            "3": "Kırsalın çöküşü kentte çok daha ağır sosyal fatura çıkarıyormuş; küçük çiftçiyi yerinde tutacak koruma ve destek paketine dönerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "İbn Haldun",
+          "work": "Mukaddime",
+          "tension": "Tarımsal üretim, tahıl fiyatları ve kırsal üreticinin ayakta kalmasının devletin uzun vadeli mali ve toplumsal dengesine etkisi."
+        },
+        {
+          "author": "Alexis de Tocqueville",
+          "work": "Amerika'da Demokrasi, Cilt 1",
+          "tension": "Gümrük tarifeleri ile serbest ticaret arasında bölgesel üretici çıkarları ile genel tüketici refahı arasındaki çatışma."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "Büyük Dönüşüm",
+          "tension": "Ulusal ekonomi ve tarımsal geçimin korumasız küresel fiyat dalgalanmalarına bırakılmasının yarattığı toplumsal sarsıntı."
+        }
+      ]
+    },
+    "vaka_08": {
+      "title": "Kamu Hastanelerinde Küresel Yapay Zekâ Bulutu",
+      "vignette": "Ulusal sağlık otoritesi, kanser ve nadir hastalık teşhislerini hızlandırmak için tüm kamu hastanelerinin röntgen ve tahlil arşivini bir yapay zekâ sistemine bağlamak istiyor. Yabancı bir teknoloji devinin bulut altyapısı kullanılırsa sistem altı ayda, çok düşük maliyetle ve yüzde doksan yedi doğrulukla devreye girecek; ancak yurttaşların genetik ve tıbbi verileri yabancı yargı yetkisindeki sunuculardan işlenecek. Tamamen yerli veri merkezi ve yerli yazılım kurmak ise dört yıl sürecek, bütçeyi üçe katlayacak ve bu sürede erken teşhis kayıpları yaşanacak.",
+      "mirror_principle": "Küresel piyasadan ucuz ve hızlı tedarik sağlama ile stratejik yerli egemenlik ve üretim kapasitesini koruma arasındaki tercih.",
+      "result_insight": "Tahıl ithalatında yerli üretimi koruyup sağlık verisinde küresel teknolojiyi seçtiysen ya da tam tersini yaptıysan, egemenlik hassasiyetinin hangi alanda somut hayat ve maliyet hesabının önüne geçtiğini görürsün.",
+      "options": {
+        "A": "Yabancı bulut ve yapay zekâ hizmetini hemen devreye alırsın; dört yıl boyunca kurtarılacak binlerce insan hayatını veri egemenliği ve jeopolitik risklerin önünde tutarsın.",
+        "B": "Yurttaşların genetik ve sağlık verisinin ülke dışına çıkmasına kesinlikle izin vermez, daha uzun sürse ve pahalı olsa da tamamen yerli veri merkezi ve yerli model geliştirmeyi seçersin.",
+        "C": "Yabancı yapay zekâ modelinin yalnızca kaynak kodu denetlenmiş kapalı sürümünü ülke içindeki kamu sunucularında çalıştırma şartı koyarsın; firma kabul etmezse projeyi erteler, yarı hızda ilerlersin.",
+        "D": "Kararı devlete bırakmazsın; her hastaya verisinin yabancı yapay zekâyla taranmasına açık rıza verip vermeme hakkı tanır, rıza göstermeyenleri mevcut yerli sistemde bırakırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Yabancı Şirketin Veri İhlaliyle Yurttaşların Genetik Profili Sızarsa?",
+          "prompt": "İki yıl sonra yabancı teknoloji devinin bir alt yüklenicisinde güvenlik açığı yaşandı ve yüz binlerce yurttaşın tıbbi geçmişi yabancı sigorta ve veri aracı şirketlerinin eline geçti.",
+          "options": {
+            "1": "Ağır tazminat davası açar ve sözleşme güvenliğini sıkılaştırırım ama kurtarılan binlerce hayatı düşününce küresel teknolojiyi seçmek yine doğruydu.",
+            "2": "Mevcut sistemi yalnızca kimliksizleştirilmiş görüntülerle sınırlar, genetik verileri ülke içine geri çekerim; ancak veri ayrıştırma süreci teşhis doğruluğunu düşürür ve operasyonel gecikme yaratır.",
+            "3": "Yabancı yargı yetkisindeki sunuculara güvenmek hataymış; sözleşmeyi feshedip tüm sağlık verisini yerli kamu altyapısına taşırım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Yerli Sistem Dört Yılda Hedef Doğruluğa Ulaşamazsa?",
+          "prompt": "Dört yıl ve harcanan dev bütçeye rağmen yerli yapay zekâ modeli yalnızca yüzde yetmiş sekiz doğrulukta kaldı; onkologlar bu sürede binlerce hastanın erken teşhis fırsatını kaçırdığını raporluyor.",
+          "options": {
+            "1": "Stratejik teknoloji bir gecede kurulmaz; dışa bağımlı olmamak için yerli üniversite ve girişimlere ek kaynak verip modeli iyileştirmeye devam ederim.",
+            "2": "Yerli geliştirme sürerken en ağır kanser türlerinde veriyi anonimleştirerek uluslararası açık kaynaklı modelleri devreye alırım; ancak bu modeller ticari liderin doğruluk oranının gerisinde kalır ve bakım yükü ağırdır.",
+            "3": "İnsan hayatı ideolojik egemenlik inadına kurban edilemezmiş; yüksek doğruluklu küresel sistemi sıkı gizlilik sözleşmesiyle hemen devreye alırım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Firma Kaynak Kodunu Açmayı Reddedip Projeden Çekilirse?",
+          "prompt": "Teknoloji devi ticari sırrını koruma gerekçesiyle kapalı kaynak kodlu modelini yerel kamu sunucularına vermeyi reddetti. Elde yalnızca daha düşük doğruluklu açık kaynak modeller kaldı.",
+          "options": {
+            "1": "Denetlenemeyen kara kutu bir yazılımı kamu hastanelerine sokmam; açık kaynaklı modelleri yerli ekiplerle geliştirerek daha yavaş ama güvenli ilerlerim.",
+            "2": "Kaynak kodu yerine bağımsız uluslararası güvenlik denetçilerinin onayladığı kapalı bir veri köprüsü modeli teklif ederim; bu hem projeyi iki yıl uzatır hem de yüksek denetim maliyeti çıkarır.",
+            "3": "En iyi teşhis teknolojisinden mahrum kalamayız; kaynak kodu şartından vazgeçip bulut hizmetini satın alırım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Eğitimli ve Varlıklı Hastalar Rıza Verip Kurtulurken Yoksullar Çekinip Geride Kalırsa?",
+          "prompt": "Bir yıl sonra istatistikler gösterdi ki yüksek eğitimli hastaların yüzde sekseni yabancı yapay zekâya rıza verip erken teşhis alırken, düşük gelirli ve yaşlı hastalar veri korkusuyla reddettiği için ölüm oranları onlar arasında belirgin arttı.",
+          "options": {
+            "1": "Bireysel rıza hakkından vazgeçmem; çözüm devleti karar verici yapmak değil, hastalara daha anlaşılır tıbbi danışmanlık sunmaktır.",
+            "2": "Rıza mekanizmasını tersine çeviririm (varsayılan katılım, tek tuşla çıkış): sistem herkesi tarar ama isteyen verisini dışarıda bırakır; ancak bu da bilinçsiz veri paylaşımı ve mahremiyet eleştirilerini büyütür.",
+            "3": "Bireysel tercih eşit sağlık hakkını fiilen bozuyormuş; kamu otoritesi tüm hastalar için tek ve güvenli bir ulusal karar almalı."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoğlu",
+          "work": "Yapay Zekânın Temel Makroekonomisi",
+          "tension": "Yapay zekâ teknolojilerinin verimlilik vaadi ile veri tekeli ve manipülatif kullanım riskleri arasındaki refah dengesi."
+        },
+        {
+          "author": "Ahmed Cevdet Paşa ve Mecelle Cemiyeti",
+          "work": "Mecelle-i Ahkâm-ı Adliyye",
+          "tension": "Zaruretlerin kendi miktarlarınca takdir olunması ve istisnai iznin zaruret kalkınca sona ermesi ilkesi."
+        },
+        {
+          "author": "Dani Rodrik",
+          "work": "Popülizm ve Küreselleşme Ekonomisi",
+          "tension": "Küresel entegrasyonun sağladığı verimlilik ile ulusal denetim ve demokratik hesap verebilirlik arasındaki gerilim."
+        }
+      ]
+    },
+    "vaka_09": {
+      "title": "Ortak Meydanda Yaşam Tarzı ve Huzur Kuralları",
+      "vignette": "Farklı kuşakların ve yaşam tarzlarının bir arada yaşadığı tarihi bir semtte akşam saatlerinde sokak müziği, açık hava etkinlikleri ve geç saatlere kadar açık mekânlar yüzünden mahalle ikiye bölündü. Genç sakinler ve esnaf bu canlılığın semtin özgürlük ruhunu ve ekonomisini ayakta tuttuğunu söylüyor; çocuklu aileler ve yaşlı sakinler ise gürültü ve düzensizlik nedeniyle ortak huzurun bozulduğunu, semtin kimliğini kaybettiğini savunuyor. Belediye meclisi kamusal alan yönetmeliğini yeniden yazmak zorunda.",
+      "mirror_principle": "Toplumsal uyum, ortak kamusal düzen ve paylaşılan değerler ile bireysel veya alt grup özgürlüğü ve çoğulculuk arasındaki denge.",
+      "result_insight": "Bu vaka, gündelik kamusal alanda ortak huzur ve tek tip düzeni mi yoksa farklı yaşam tarzlarının bir arada var olma alanını mı öncelediğini gösterir. Göçmen entegrasyonu vakasıyla karşılaştırıldığında, toplumsal bütünlük refleksinin yerel yaşam tarzı ile ulusal kimlik arasında ne kadar tutarlı olduğu ortaya çıkar.",
+      "options": {
+        "A": "Tüm semtte saat 22.00 sonrası kesin sessizlik ve tek tip kamusal düzen kuralı koyarsın; çoğunluğun huzurunu ve semtin ortak yaşam disiplinini bireysel eğlence özgürlüğünün önünde tutarsın.",
+        "B": "Semti akıllıca bölgelere ayırırsın; iki ana caddeyi gece 01.00'e kadar açık kültür ve müzik alanı ilan eder, ara sokaklarda sıkı ses yalıtımı ve huzur kuralı uygularsın.",
+        "C": "Belediyenin yaşam tarzı ve etkinlik saatlerini yasaklamasına karşı çıkarsın; yalnızca ölçülebilir sağlık sınırı aşan desibel ihlallerine idari para cezası kesip kamusal alanı özgür bırakırsın.",
+        "D": "Kuralları belediyeden dayatmazsın; her sokağın kayıtlı sakinlerinin üçte iki çoğunlukla kendi saat ve etkinlik tüzüğünü belirleyip yenilemesine yetki verirsin."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Saat 22.00 Yasağı Semtin Esnafını Batırıp Sokakları Issızlaştırırsa?",
+          "prompt": "Kesin sessizlik kuralından bir yıl sonra semtteki küçük kafelerin ve kültür mekânlarının yarısı kapandı; akşamları sokaklar tamamen boşaldığı için bu kez hırsızlık ve güvensizlik şikâyetleri arttı.",
+          "options": {
+            "1": "Semtin huzuru ticari canlılıktan önce gelir; güvenlik sorununu gece eğlencesiyle değil düzenli polis ve belediye denetim devriyesiyle çözerim.",
+            "2": "Saat sınırını hafta sonları 23.30'a esnetir ve ses yalıtımı yapan mekânlara özel izin veririm; ancak yalıtım maliyetini yalnızca büyük zincirler karşılayabildiği için küçük yerel esnaf yine elenir.",
+            "3": "Katı tek tip yasak semtin canlılığını öldürüyormuş; esnek bölgeleme ve özgür saat uygulamasına geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya İki Ana Caddede Oturan Eski Aileler Evlerini Terk Etmek Zorunda Kalırsa?",
+          "prompt": "Gece 01.00'e kadar açık ilan edilen iki ana caddede kiralar ve gürültü fırladı; elli yıldır orada oturan yaşlı ve çocuklu aileler uyumakta zorlanıp semti terk etmek zorunda kaldı.",
+          "options": {
+            "1": "Karma bir kentte her sokak herkesin her beklentisini karşılayamaz; bu ailelere ara sokaklara geçiş desteği veya ses yalıtım hibesi verip bölgelemeyi korurum.",
+            "2": "Ana caddelerde açık hava müziğini 23.00'te kesip yalnızca kapalı ve yalıtımlı iç mekânların 01.00'e kadar açık kalmasına izin veririm; bu da sokak kültürünü öldürür ve denetim yükünü katlar.",
+            "3": "Bölgeleme yerel sakinleri yerinden ediyorsa adil değildir; tüm semtte ortak ve erken kapanış kuralına dönerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Zengin Mekânlar Para Cezasını 'İşletme Gideri' Sayıp Ödemeye Devam Ederse?",
+          "prompt": "Büyük kulüpler ve popüler mekânlar kestiğin desibel para cezalarını bir gecelik cironun küçük bir parçası olarak görüp gürültüye devam ediyor; mahalleli hukukun zenginlere işlemediğini söylüyor.",
+          "options": {
+            "1": "Yasak koymam ama para cezasını ciroya oranlı ve tekrarında katlanan objektif bir tarifeye bağlarım; yine yaşam tarzı yasağına girmem.",
+            "2": "Üçüncü desibel ihlalinde para cezası yerine 30 günlük geçici kapatma yaptırımı eklerim; ancak kapatma süreçlerindeki itiraz davaları mahkemeleri kilitler ve çalışanların geçimini vurur.",
+            "3": "Salt para cezası caydırıcı olmuyormuş; tüm semt için bağlayıcı saat sınırı ve ortak kamusal düzen kuralına geçerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Bir Sokaktaki Çoğunluk Azınlıktaki Bir Kültür Grubunun Etkinliğini Yasaklarsa?",
+          "prompt": "Üçte iki çoğunluk yetkisini alan iki sokakta muhafazakâr çoğunluk, sokaktaki sanat atölyesinin ve gençlik kulübünün gündüz etkinliklerini bile 'huzur bozucu' diyerek tüzükle yasakladı.",
+          "options": {
+            "1": "Yerel demokrasi kendi kurallarını koyar; memnun olmayan atölye daha uyumlu yan sokağa taşınabilir, belediye müdahale etmemeli.",
+            "2": "Sokak tüzüklerini yalnızca gece gürültü saatleriyle sınırlar, gündüz etkinliklerinin yasaklanmasını engellerim; ancak neyin gürültü neyin kültürel etkinlik olduğu konusundaki sınır kavgaları bitmez.",
+            "3": "Sokak çoğunluğu küçük tiranlığa dönüşüyormuş; yerel tüzük yetkisini iptal edip kent geneli eşit kurallara dönerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Jean-Jacques Rousseau",
+          "work": "Toplum Sözleşmesi ve Söylevler",
+          "tension": "Herkesi istisnasız bağlayan ortak adalet ve barış kurallarının toplumsal düzenin temel sözleşmesi olması."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Özgürlük Üzerine",
+          "tension": "Alışkanlık ve çoğunluk geleneğinin despotizmine karşı bireysel çeşitliliğin ve toplumsal yenilenmenin korunması."
+        },
+        {
+          "author": "Alexis de Tocqueville",
+          "work": "Amerika'da Demokrasi, Cilt 1",
+          "tension": "Yerel toplulukların kendi ortak yaşam kurallarını bizzat müzakere ederek özgürlük ve düzen dengesini kurması."
+        }
+      ]
+    },
+    "vaka_10": {
+      "title": "Yeni Yerleşikler İçin Ortak Dil ve Yurttaşlık Şartı",
+      "vignette": "Son on yılda yoğun göç alan büyük bir sanayi kentinde bazı mahallelerde farklı anadillerin konuşulduğu kendi içine kapalı ticaret ve okul çevreleri oluştu. Kent yönetimi, uzun süreli oturum ve sosyal yardım için iki yıl içinde ortak ulusal dili öğrenme ve ortak yurttaşlık derslerini tamamlama zorunluluğu getirmeyi planlıyor. Destekleyenler bunun toplumsal kopuşu ve gettolaşmayı önleyeceğini savunuyor; eleştirenler ise zorunlu kültürel uyum şartının temel hizmetlere erişimi engelleyip dışlanmayı derinleştireceğini söylüyor.",
+      "mirror_principle": "Toplumsal uyum, ortak kamusal düzen ve paylaşılan değerler ile bireysel veya alt grup özgürlüğü ve çoğulculuk arasındaki denge.",
+      "result_insight": "Semt düzeni vakasında bireysel çeşitliliği savunup göçmen entegrasyonunda ortak dil ve uyum şartı istediysen ya da tam tersini yaptıysan, toplumsal bütünlük ile çoğulculuk arasındaki sınırının hangi grupta değiştiğini görürsün.",
+      "options": {
+        "A": "Ortak dil ve yurttaşlık eğitimi şartını tüm uzun süreli oturumlar için zorunlu kılarsın; paylaşılan bir kamusal dil ve ortak kurallar olmadan toplumsal dayanışmanın çökeceğini savunursun.",
+        "B": "Zorunluluk ve yaptırım koymazsın; ücretsiz dil kursları açar ama belediye, hastane ve mahkemelerde çok dilli hizmet vererek farklı toplulukların kendi kimliğiyle eşit katılımını desteklersin.",
+        "C": "Sosyal yardımı ve temel hakları dil şartına bağlamazsın ama kamusal çalışma izni, mesleki denklik ve yerel oy hakkı için kademeli ortak dil yeterliliği ararsın.",
+        "D": "Entegrasyonu merkezi devlet şartıyla değil, işverenlerin ve yerel meslek odalarının ortak fonladığı karma mahalle ve işyeri programlarıyla teşvik edersin."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Dil Sınavını Geçemeyen Yaşlı ve Travmalı Aileler Kayıt Dışına İtilirse?",
+          "prompt": "İki yılın sonunda ağır işlerde çalışan veya ileri yaştaki binlerce göçmen dil sınavını geçemediği için sosyal yardımdan ve resmi oturumdan düştü; şimdi kayıt dışı ekonomi ve sokak yoksulluğu hızla büyüyor.",
+          "options": {
+            "1": "Kural esnetilirse ortak dil hedefi çöker; yalnızca sağlık veya ileri yaş için çok dar muafiyet tanır ama genel zorunluluğu korurum.",
+            "2": "Oturum iptali yerine ücretsiz işyeri içi dil eğitimi ve ek süre tanır, sağlık ile çocuk eğitimini şart dışı tutarım; ancak bu hem kamu bütçesine yüksek eğitim maliyeti yükler hem de uyum sürecini yıllarca uzatır.",
+            "3": "Zorunlu yaptırım toplumsal uyumu artırmak yerine kayıt dışılık üretiyormuş; yaptırımı kaldırıp gönüllü teşvik ve çok dilli hizmete geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya On Yıl Sonra İkinci Kuşak Gençler Ulusal İş Piyasasına Hiç Giremezse?",
+          "prompt": "Çok dilli hizmet sayesinde topluluklar kendi mahallelerinde rahat yaşadı ama on yıl sonra o mahallelerde büyüyen gençlerin ulusal dili zayıf kaldığı için üniversite ve nitelikli işlere giriş oranı yarı yarıya düştü, toplumsal kopuş derinleşti.",
+          "options": {
+            "1": "Çözüm zorunlu kültürel asimilasyon değil; okullarda iki dilli kaliteli eğitim ve iş piyasasında ayrımcılıkla mücadele programlarıdır.",
+            "2": "Yetişkinlere zorunluluk koymam ama devlet okullarında tüm çocuklar için güçlü ve zorunlu ortak dil eğitimi uygularım; ancak birinci kuşak yetişkinlerin iş ve kamu hayatından kopukluğu on yıllarca sürer.",
+            "3": "Ortak kamusal dil olmadan eşit fırsat da kurulmuyormuş; uzun süreli oturumda kademeli dil ve yurttaşlık şartına geçerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Yerel Oy Hakkı Olmayan Mahalleler Belediye Hizmetlerinden Dışlanırsa?",
+          "prompt": "Dil yeterliliği şartı yüzünden bazı göçmen ağırlıklı mahallelerde seçmen oranı yüzde yirmide kaldı; belediye başkan adayları oy alamayacakları o semtlere park, ulaşım ve temizlik yatırımı yapmayı bıraktı.",
+          "options": {
+            "1": "Ortak kamusal müzakereye katılabilmek için ortak dil şarttır; hizmet eşitsizliğini oy şartını gevşeterek değil belediye denetimiyle çözerim.",
+            "2": "Ulusal seçimde dil şartını korurum ama beş yıldır vergi ödeyen her mahalle sakinine yerel belediye seçiminde oy hakkı veririm; bu da yerel meclislerde çok dilli kutuplaşmayı ve siyasi tepkiyi artırabilir.",
+            "3": "Temsil hakkı kısıtlanan kesim ikinci sınıf yurttaşa dönüşüyormuş; oy ve çalışma hakkındaki dil engelini kaldırırım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya İşverenler Dil Bilmeyen İşçileri Düşük Ücretle Tutmak İçin Programı Sabote Ederse?",
+          "prompt": "Ucuz işgücü kullanan bazı atölyeler, işçiler dil öğrenip başka işlere geçmesin diye ortak fonladığın karma işyeri eğitimlerine katılımı fiilen engelledi.",
+          "options": {
+            "1": "İşveren gönüllülüğünü korurum ama eğitim fonunu doğrudan işçinin kendi adına yatırıp kurs seçme özgürlüğünü işçiye veririm.",
+            "2": "Teşvik alan işverenlere bağımsız denetim ve işçiye ücretli dil kursu izni verme zorunluluğu eklerim; ancak artan işçilik maliyeti bazı küçük atölyeleri kayıt dışı istihdama iter.",
+            "3": "Entegrasyon piyasa aktörlerinin insafına bırakılamazmış; doğrudan devlet eliyle yürütülen zorunlu ve standart bir programa geçerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Tarihsel Birincil Metin",
+          "work": "Medine Vesikası",
+          "tension": "Farklı inanç ve kabile topluluklarının kendi iç hukuklarını korurken ortak savunma ve barış sözleşmesinde tek bir siyasal toplum oluşturması."
+        },
+        {
+          "author": "İbn Haldun",
+          "work": "Mukaddime",
+          "tension": "Ortak dil ve kültürel sürekliliğin topluluk içi dayanışma ve kurumsal bütünlükle ilişkisi."
+        },
+        {
+          "author": "Anayasa Hukuku İncelemesi",
+          "work": "Anayasalcılık Düşüncesi Bağlamında Medine Vesikası",
+          "tension": "Siyasal otoritenin sınırlandırılması ile farklı grupların temel haklarının anayasal sözleşmeyle güvenceye alınması."
+        }
+      ]
+    },
+    "vaka_11": {
+      "title": "Büyükşehirde Kira Tavanı ve Konut Krizi",
+      "vignette": "Hızla büyüyen bir metropolde kiralar üç yılda ortalama maaşların yarısını aştı; öğretmenler, hemşireler ve genç çalışanlar işyerlerine iki saat uzaklıktaki ilçelere taşınmak zorunda kalıyor. Yerel yönetim ve merkezi konut otoritesi önünde iki sert seçenek duruyor: Tüm konutlarda beş yıllık sıkı kira artış tavanı ve boş ev vergisi koymak ya da kira sınırını tamamen kaldırıp kent çevresinde yoğun özel konut imarı açmak. İktisatçılar kira tavanının yeni inşaatı durduracağını, tam serbestinin ise mevcut kiracıları yerinden edeceğini söylüyor.",
+      "mirror_principle": "Temel insan ihtiyaçlarında piyasa fiyat mekanizmasını ve arz teşvikini korumak ile kamusal fiyat sınırı ve erişim hakkı dayatmak arasındaki çatışma.",
+      "result_insight": "Bu vaka, barınma gibi temel bir ihtiyaçta fiyat kontrolüne ve kamu üretimine mi yoksa arz serbestisine mi güvendiğini ölçer. İlaç patenti vakasıyla eşleştirildiğinde, piyasa teşviki ile kamusal erişim hakkı arasındaki çizginin sektör değişince oynayıp oynamadığı görülür.",
+      "options": {
+        "A": "Enflasyonun altında kesin kira artış tavanı ve iki yıldan fazla boş tutulan evlere ağır servet vergisi getirirsin; barınmayı piyasa spekülasyonundan koparıp mevcut kiracıları korursun.",
+        "B": "Kira tavanını kaldırır, imar bürokrasisini sadeleştirip yüksek yoğunluklu özel konut üretimini teşvik edersin; uzun vadede kira fiyatlarını ancak bol konut arzının kalıcı düşüreceğini savunursun.",
+        "C": "Özel kiraları serbest bırakırsın ama kamu arazilerinde belediyenin sahip olduğu, yalnızca düşük ve orta gelirli çalışanlara kiralanan geniş bir sosyal konut stoğu inşa edersin.",
+        "D": "Fiyatlara müdahale etmezsin; bunun yerine kira harcaması gelirinin yüzde otuzunu aşan dar gelirli çalışanlara doğrudan nakdi kira kuponu desteği verirsin."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Üç Yıl Sonra Yeni Ev İnşaatı Durur ve Gençler Hiç Ev Bulamazsa?",
+          "prompt": "Kira tavanı mevcut kiracıları korudu ama özel müteahhitler yeni kiralık konut yapmayı durdurdu; ev sahipleri eski binaları onarmıyor ve şehre yeni taşınan gençler için kiralık ilan sayısı yüzde yetmiş azaldı.",
+          "options": {
+            "1": "Özel sektör çekildiyse boşluğu kamu doldurmalı; kira tavanını korur ve belediye eliyle büyük ölçekli kiralık sosyal konut üretimine başlarım.",
+            "2": "Eski binalarda kira tavanını korurum ama yeni inşa edilecek binaları ilk on yıl muaf tutarım; bu da kentte iki katmanlı adaletsiz bir kira piyasası doğurur ve eski kiracıların taşınmasını imkânsızlaştırır.",
+            "3": "Fiyat tavanı uzun vadede konut kıtlığını büyütüyormuş; tavanı kademeli kaldırıp yoğun imar ve arz teşvikine geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Yeni Konutlar Lüks Yatırımcılara Satılır ve Mevcut Mahalleler Boşalırsa?",
+          "prompt": "İmar serbestisiyle iki yılda on binlerce yeni daire yapıldı ama çoğunu yüksek kâr arayan fonlar ve yabancı alıcılar topladı; eski mahallelerde kiralar iki katına çıktı ve öğretmenler ile hemşireler şehri terk etti.",
+          "options": {
+            "1": "Arz artışı henüz olgunlaşmadı; lüks alımları engellemek yerine daha fazla arsa açıp piyasa doyuma ulaşana kadar fiyatlara dokunmam.",
+            "2": "İmar serbestisini korurum ama konut fonlarının toplu daire alımına ağır vergi koyar ve yeni projelerde yüzde yirmi orta gelirli kotası ararım; bu da yeni inşaat hızını yavaşlatır ve serbest dairelerin fiyatını şişirir.",
+            "3": "Denetimsiz arz barınma hakkını değil spekülasyonu büyütüyormuş; kira tavanı ve kamusal sosyal konut politikasına dönerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Sosyal Konut Kurasında Yıllarca Süren Bekleme Listeleri ve Torpil İddiaları Çıkarsa?",
+          "prompt": "Belediyenin sosyal konutlarına talep arzın on katına ulaştı; bekleme süresi sekiz yıla çıktı ve yerel basında kura listelerinde siyasi kayırmacılık yapıldığına dair haberler patladı.",
+          "options": {
+            "1": "Kamusal konut modelinden vazgeçmem; tahsis sürecini açık kaynaklı şeffaf algoritmaya ve bağımsız yurttaş denetimine bağlarım.",
+            "2": "Sosyal konutun yanına özel kooperatifleri ve kâr amacı gütmeyen konut vakıflarını dahil ederek belediye tekelini kırarım; ancak dağınık yapı nedeniyle arsa temini yavaşlar ve bekleme listesi yıllarca erimez.",
+            "3": "Devlet eliyle konut dağıtımı kaçınılmaz olarak kuyruk ve rant üretiyormuş; nakdi kira kuponu ve özel arz serbestisine dönerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Ev Sahipleri Kira Kuponunu Görünce Kiraları Tam O Oranda Artırırsa?",
+          "prompt": "Nakdi kira kuponu yürürlüğe girdikten altı ay sonra konut arzı sabit kaldığı için ev sahipleri kiraları tam da devletin verdiği destek tutarı kadar yükseltti; kamu bütçesi doğrudan mülk sahiplerine aktı.",
+          "options": {
+            "1": "Kuponu kaldırmam ama ev sahiplerinin tekel gücünü kırmak için aynı anda hızlı imar izniyle yeni konut arzını patlatırım.",
+            "2": "Kira kuponunu yalnızca makul kira endeksine uyan ev sahiplerinin dairelerinde geçerli kılarım; ancak ev sahiplerinin çoğu endekse girmeyi reddedince kuponlu kiracılar kiralık ev bulmakta zorlanır.",
+            "3": "Fiyat sınırı olmadan verilen destek doğrudan ranta gidiyormuş; doğrudan kira artış tavanı ve kamusal konut üretimine geçerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoğlu, Simon Johnson ve James A. Robinson",
+          "work": "Uzun Dönemli Büyümenin Temel Nedeni Olarak Kurumlar",
+          "tension": "Mülkiyet ve toprak kullanım haklarındaki kurumsal dönüşümlerin yatırım teşvikleri ile toplumsal yerinden edilme arasındaki gerilimi."
+        },
+        {
+          "author": "Karl Marx",
+          "work": "Kapital, Cilt 1",
+          "tension": "Toprak ve barınma araçlarının mülkiyet yoğunlaşmasıyla çalışan sınıfların yaşam alanlarından koparılması."
+        },
+        {
+          "author": "İbn Teymiyye",
+          "work": "İslam'da Kamu Görevleri ve Hisbe Kurumu",
+          "tension": "Temel ihtiyaçlarda alıcı ve satıcı menfaatini dengeleyen adil fiyat ve piyasa gözetimi tartışması."
+        }
+      ]
+    },
+    "vaka_12": {
+      "title": "Nadir Hastalık İlacında Zorunlu Patent Kırma",
+      "vignette": "Yıllarca süren dev bütçeli araştırma sonunda özel bir biyoteknoloji şirketi ölümcül bir genetik hastalığı tamamen durduran yeni bir ilaç geliştirdi. Şirket, araştırma ve geliştirme yatırımını ve başarısız deneylerin maliyetini çıkarmak için ilacı hasta başına çok yüksek bir fiyattan satıyor; kamu sağlık bütçesi bu bedeli tüm hastalar için karşılayamıyor. Ulusal sağlık otoritesi ulusal aciliyet gerekçesiyle şirketin patentini askıya alıp yerli fabrikalarda çok ucuza jenerik ürettirebilir; ancak bu adım gelecekteki yeni ilaç yatırımlarını ve uluslararası araştırma ve geliştirme ortaklıklarını durdurma riski taşıyor.",
+      "mirror_principle": "Temel insan ihtiyaçlarında piyasa fiyat mekanizmasını ve arz teşvikini korumak ile kamusal fiyat sınırı ve erişim hakkı dayatmak arasındaki çatışma.",
+      "result_insight": "Kira krizinde mülkiyet ve arz teşvikini savunup ilaç patentinde zorunlu devlet müdahalesini seçtiysen ya da tam tersini yaptıysan, piyasa kurallarının nerede yaşam hakkı ve maslahat karşısında geri çekildiğini görürsün.",
+      "options": {
+        "A": "Zorunlu lisans çıkarıp patenti askıya alır, yerli fabrikalarda ucuza jenerik ürettirirsin; bugün kurtarılabilecek hastaların yaşam hakkını fikri mülkiyet kârının önünde tutarsın.",
+        "B": "Patent hakkına ve sözleşme güvenliğine dokunmazsın; ilaç bütçesini yalnızca en ağır vakalara tahsis edip gelecekte yeni tedaviler geliştirilmesi için araştırma ve geliştirme teşvikini korursun.",
+        "C": "Patenti kırmadan şirketle toplu alım pazarlığı yapar, ilacın makul bir telif bedeli karşılığında kamusal üretimle çoğaltılması için bağlayıcı tahkim masası kurarsın.",
+        "D": "Özel şirketlerin patent tekelini kalıcı çözmek için kamu üniversiteleri ve uluslararası vakıflarla ortak, patentsiz açık ilaç araştırma fonu kurar ve bu vakada geçici ek vergiyle ilacı satın alırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya İki Büyük Biyoteknoloji Şirketi Yeni Kanser Deneylerini Ülkenden Çekerse?",
+          "prompt": "Zorunlu lisansla mevcut hastalar kurtuldu ama ertesi yıl üç uluslararası ilaç şirketi fikri mülkiyet güvencesi olmadığı gerekçesiyle ülkedeki klinik deneylerini ve yeni tedavi lansmanlarını iptal etti.",
+          "options": {
+            "1": "İnsan hayatını tekel fiyatına rehin bırakan firmaların şantajına boyun eğmem; kamu üniversiteleri ve dost ülkelerle ortak patentsiz ilaç üretimine yatırım yaparım.",
+            "2": "Zorunlu lisansı yalnızca ölümcül ve alternatifsiz hastalıklarla sınırlayan dar bir yasa çıkarıp diğer alanlarda patenti güvenceye alırım; ancak bu ayrım kronik ama ağır hastalıkları dışarıda bırakır ve yine yatırımcı tedirginliği yaratır.",
+            "3": "Gelecekteki binlerce hastanın yeni tedavilere erişimini riske atamam; zorunlu lisans kararını geri çekip şirketle toplu alım pazarlığına dönerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya İlacı Alamayan Çocukların Aileleri Yüksek Yargıya ve Sokağa Çıkarsa?",
+          "prompt": "Patent korunduğu için bütçe yalnızca en ağır elli hastaya yetti; orta evredeki üç yüz çocuğun hastalığı hızla ilerlemeye başladı ve toplumda 'devlet şirket kârını çocukların canından üstün tuttu' öfkesi patladı.",
+          "options": {
+            "1": "Çok acı bir tablo ama patent hukuku bir kez kırılırsa on yıl sonra hiç yeni ilaç bulunamayacak; bunun yerine uluslararası bağış ve ek sağlık fonuyla bütçeyi büyütmeye çalışırım.",
+            "2": "Patenti kırmam ama komşu ülkelerle ortak alım konsorsiyumu kurup şirketi indirime zorlarım; ancak ülkeler arası diplomatik pazarlık aylar sürer ve bu gecikmede hastalar kaybedilir.",
+            "3": "Hukuki ilke yüzlerce çocuğun göz göre göre kaybını haklı çıkaramaz; acil kamu yararı adına zorunlu lisansla jenerik üretime geçerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Şirket Tahkim Masasını İki Yıl Boyunca Hukuki İtirazlarla Oyalamaya Başlarsa?",
+          "prompt": "Şirket avukatları tahkim sürecinde sürekli usul itirazları çıkararak pazarlığı uzatıyor; süreç uzadıkça hastalar geri dönüşsüz biçimde kaybediliyor.",
+          "options": {
+            "1": "Usul ve tahkim hukukundan sapmam; yalnızca bir sonraki vakalar için tahkim süresini 60 günle sınırlayan yasa değişikliği hazırlarım.",
+            "2": "Tahkim bitene kadar ilacın makul bir ön bedelle dağıtılması için mahkemeden geçici tedbir isterim; ancak mahkemenin tedbiri reddetme veya şirketin sevkiyatı durdurma riski masada kalır.",
+            "3": "Kötü niyetli oyalama karşısında masayı dağıtır, doğrudan zorunlu lisans çıkarıp yerli üretime başlarım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Açık Kamu İlaç Fonu Beş Yılda Hiç Başarılı Molekül Bulamazsa?",
+          "prompt": "Kamu üniversiteleri ve vakıflarla kurduğun açık araştırma fonu büyük bütçe harcadı ama özel sektördeki yüksek riskli girişim sermayesi dinamizmini yakalayamadığı için beş yılda klinik onay alan tek bir ilaç çıkaramadı.",
+          "options": {
+            "1": "Temel tıp araştırması uzun solukludur; özel tekelin insafına dönmek yerine fonu ödül tabanlı açık bilim yarışmalarıyla yeniden yapılandırırım.",
+            "2": "Kamu fonunu özel girişimlere erken aşama hibe verip karşılığında tavan fiyat şartı koyan hibrit modele çeviririm; ancak en iddialı girişimler tavan fiyat yüzünden bu fonu reddedip özel sermayeye kaçar.",
+            "3": "İlaç keşfi yüksek riskli özel girişim gerektiriyormuş; kamu fonunu kapatıp patent sistemini ve toplu satın alma pazarlığını esas alırım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Hukuk Felsefesi İncelemesi",
+          "work": "İslam Hukukunda Makâsıd ve Maslahat Söylemi",
+          "tension": "Hukuki hükümlerin nihai amacının (makâsıd) canın korunması ve somut kamu yararı (maslahat) ile ilişkilendirilmesi."
+        },
+        {
+          "author": "Albert O. Hirschman",
+          "work": "Çıkış, Ses ve Sadakat",
+          "tension": "Tekelci yapılarda tüketicinin çıkış (exit) şansı olmadığında kamusal ses ve düzenleme mekanizmasının zorunlu hale gelmesi."
+        },
+        {
+          "author": "Ahmed Cevdet Paşa ve Mecelle Cemiyeti",
+          "work": "Mecelle-i Ahkâm-ı Adliyye",
+          "tension": "Zamanın ve koşulların değişmesiyle iktisadi ve hukuki hükümlerin kamu yararına göre yeniden yorumlanması gereği."
+        }
+      ]
+    },
+    "vaka_13": {
+      "title": "Milyarder Servet Vergisi ve Sermaye Kaçışı",
+      "vignette": "Ülkede en zengin yüzde birlik kesimin toplam servet payı son yirmi yılda iki katına çıkarken, kamu eğitim ve sağlık bütçesinde ciddi açık oluştu. Hazine, belirli bir eşiğin üzerindeki net servetlerden (hisse senetleri ve gayrimenkul dahil) her yıl yüzde üç servet vergisi almayı öneriyor. Destekleyenler bunun fırsat eşitliğini ve vergi adaletini onaracağını savunuyor; iş dünyası ise verginin yürürlüğe girmesiyle büyük yatırımların ve şirket merkezlerinin komşu ülkelere taşınacağını, uzun vadede istihdamın daralacağını belirtiyor.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, servet eşitsizliğini düzeltmek için doğrudan yeniden dağıtım gücüne mi yoksa sermaye birikimi ve yatırım iştahının korunmasına mı öncelik verdiğini ortaya koyar.",
+      "options": {
+        "A": "Yüzde üçlük yıllık servet vergisini yürürlüğe koyar ve sermaye kaçışını önlemek için yurtdışına çıkan büyük varlıklara yüksek çıkış vergisi uygularsın.",
+        "B": "Servet vergisi yerine tüketim ve dolaylı vergileri sadeleştirip yatırımı teşvik eden düşük ve düz oranlı gelir vergisinde kalırsın; büyüyen ekonominin herkes için daha fazla vergi ve iş üreteceğini savunursun.",
+        "C": "Aktif üretim ve istihdam yaratan şirket hisselerini muaf tutarsın; yalnızca atıl gayrimenkul, lüks tüketim ve yüksek miras transferlerinden artan oranlı vergi alırsın.",
+        "D": "Tek taraflı servet vergisi koymak yerine küresel asgari kurumlar vergisi ve uluslararası vergi cenneti anlaşmalarına katılarak sermaye kaçışını çok taraflı kuralla kapatmaya çalışırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya İki Yılda Yeni Teknoloji Girişimleri Ülkede Şirket Kurmayı Bırakırsa?",
+          "prompt": "Servet ve çıkış vergisi ilk yıl hazineye iyi gelir getirdi ama yüksek büyüme potansiyelli girişimciler ve yatırımcılar daha başlangıç aşamasında şirketlerini komşu ülkelerde kurmaya başladı; yeni nitelikli istihdam düştü.",
+          "options": {
+            "1": "Vergi adaletinden geri adım atmam; kamu bankaları ve ulusal yatırım fonlarıyla yerli girişimleri doğrudan devlet destekler.",
+            "2": "Yeni kurulan girişim hisselerini on yıl servet vergisinden muaf tutup yalnızca olgun servetleri vergilendiririm; ancak bu muafiyet vergi gelirini ciddi ölçüde düşürür ve yeni vergi kaçırma kılıfları doğurur.",
+            "3": "Üretken sermayeyi kaçıran vergi uzun vadede pastayı küçültüyormuş; servet vergisini kaldırıp çok taraflı küresel vergi anlaşmasına dönerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Ekonomi Büyüdüğü Halde En Zengin Yüzde Birin Payı Yüzde Elliye Çıkarsa?",
+          "prompt": "Düz oranlı düşük vergi yatırımları ve büyümeyi hızlandırdı ama beş yıl sonra gelir artışının neredeyse tamamı sermaye sahiplerine gitti; kamu okulları ve hastaneleri kaynak yetersizliğinden çökmeye başladı.",
+          "options": {
+            "1": "Çözüm serveti cezalandırmak değil, kamu harcamalarındaki israfı kesip eğitim ve sağlığı verimli hale getirmektir.",
+            "2": "Üretken yatırımı düşük vergilendiririm ama lüks tüketim ve yüksek miras transferlerine artan oranlı vergi eklerim; ancak miras ve lüks vergileri gelir dağılımındaki uçurumu kapatmaya tek başına yetmez.",
+            "3": "Büyüme kendi kendine tabana yayılmıyormuş; yüksek servet ve sermaye kazançlarına güçlü artan oranlı vergi getiririm."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Zenginler Kişisel Malikanelerini 'Şirket Aktifi' Gösterip Vergiden Kaçarsa?",
+          "prompt": "Aktif şirket hisselerine tanıdığın muafiyet sonrası milyarderler lüks konutlarını, yatlarını ve arsalarını paravan üretim şirketlerinin bilançosuna kaydedip vergiyi neredeyse sıfırladı.",
+          "options": {
+            "1": "Muafiyet ilkesini korurum ama paravan yapıları engellemek için sıkı mali denetim ve ağır vergi kaçakçılığı cezası getiririm.",
+            "2": "Muafiyeti yalnızca borsada şeffaf denetlenen ve en az yüz çalışanı olan sanayi şirketleriyle sınırlarım; bu da orta ölçekli aile işletmelerine haksız rekabet yükü bindirir.",
+            "3": "İstisnalar her zaman vergi kaçırma boşluğu doğuruyormuş; muafiyeti kaldırıp tüm net serveti kapsayan tek ve açık vergiye geçerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Büyük Ekonomiler Küresel Vergi Anlaşmasını Beş Yıl Boyunca Veto Ederse?",
+          "prompt": "Uluslararası müzakereler vergi cennetlerinin ve iki büyük gücün vetosuyla kilitlendi; bu sırada kendi ülkendeki eğitim ve sağlık açığı her yıl daha da büyüyor.",
+          "options": {
+            "1": "Tek taraflı hamle yine de sermaye kaçırır; bölgesel komşularla daha küçük bir vergi uyum bloku kurmaya çalışır ama tek başıma adım atmam.",
+            "2": "Küresel anlaşma beklerken ülke içindeki taşınmaz gayrimenkul ve yerel tüketim üzerinden ek vergi koyarım; ancak bu yük yalnızca milyarderleri değil orta sınıf mülk sahiplerini ve kiracıları da vurur.",
+            "3": "Küresel uzlaşı hayaliyle kendi toplumumuzu bekletemem; ulusal servet ve çıkış vergisini tek taraflı yürürlüğe koyarım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Emmanuel Saez ve Gabriel Zucman",
+          "work": "Gelir ve Servet Eşitsizliğinin Yükselişi",
+          "tension": "Temettü dağıtmayan büyük sermaye varlıklarının klasik gelir vergisinden kaçması ve servet yoğunlaşmasının ölçülmesi."
+        },
+        {
+          "author": "İmam Ebû Yûsuf",
+          "work": "Kitâbü'l-Harâc",
+          "tension": "Verginin üreticinin ödeme gücüne ve üretim kapasitesine göre kademelendirilmesi, aşırı yükle üretimin kurutulmaması ilkesi."
+        },
+        {
+          "author": "Kamu Yönetimi Tarihi İncelemesi",
+          "work": "Hz. Ömer Döneminde Kamu Yönetimi, Beytülmâl ve Hesap Verebilirlik",
+          "tension": "Kamu hazinesinin (beytülmâl) toplumsal refah ve hesap verebilirlik zemini olarak yönetilmesi."
+        }
+      ]
+    },
+    "vaka_14": {
+      "title": "Merkez Bankası ve Teknik Kurullarda Siyasi Yetki",
+      "vignette": "Ağır bir borç ve enflasyon krizi sırasında seçilmiş hükümet, istihdamı korumak için düşük faiz ve geniş bütçe harcaması vaat ederek seçimi kazandı. Ancak kanunen bağımsız olan Merkez Bankası ve mali denetim kurulu, bu politikanın altı ay içinde para birimini çökerteceğini savunarak faizi sert biçimde artırdı ve kamu yatırımlarını frenledi. Parlamento, teknik kurulların bağımsızlığını daraltıp para politikasını doğrudan seçilmiş yürütmeye bağlayan bir yasa tasarısını oylamaya hazırlanıyor.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, demokratik meşruiyet ile teknik uzmanlık ve kurumsal frenler çatıştığında son sözü kime verdiğini gösterir. Sorumluluk etiği ile seçmen iradesi arasındaki gerilimi ölçer.",
+      "options": {
+        "A": "Merkez Bankasının tam bağımsızlığını ve teknik kurulların veto gücünü korursun; kısa vadeli seçim popülizminin ekonomiyi kalıcı tahrip etmesini anayasal frenlerle engellersin.",
+        "B": "Para ve maliye politikasının son sözünü seçilmiş hükümete devredersin; halkın oy vermediği teknokratların milyonlarca insanın işini ve geçimini tek başına belirlemesini demokratik bulmazsın.",
+        "C": "Bankanın araç bağımsızlığını korursun ama yıllık enflasyon ve istihdam hedeflerinin her yıl parlamento ile ortak müzakereyle belirlenmesini zorunlu kılarsın.",
+        "D": "Hem siyasi keyfiliği hem bürokratik tekeli sınırlamak için para arzı ve bütçe açığını sabit yasal matematiksel kurallara bağlayıp iki tarafın da takdir alanını daraltırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Sert Faiz Artışı Bir Yılda Yüz Binlerce Küçük Esnafı İflas Ettirirse?",
+          "prompt": "Bağımsız Merkez Bankasının sert sıkılaşması para birimini kurtardı ama kredi muslukları kesilince taşradaki küçük atölyeler kapandı, işsizlik iki katına çıktı ve seçmenler 'oyumuz hiçbir şeyi değiştirmiyor' diye demokrasiye sırtını dönüyor.",
+          "options": {
+            "1": "Acı reçete ertelenirse hiperenflasyon herkesi daha kötü vurur; banka bağımsızlığını korur, esnafı ise bütçe içi hedefli sosyal destekle rahatlatmaya çalışırım.",
+            "2": "Bankanın yasal görev tanımına enflasyonun yanına maksimum istihdamı da ikinci hedef olarak eklerim; ancak iki hedef çatıştığında politika belirsizleşir ve enflasyonla mücadele uzar.",
+            "3": "Halka hesap vermeyen teknokrasi toplumsal yıkım yaratıyorsa demokratik meşruiyet çöker; para politikasını parlamento denetimine bağlarım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Seçilmiş Hükümetin Düşük Faiz Kararı Sekiz Ayda Hiperenflasyon Patlatırsa?",
+          "prompt": "Seçilmiş hükümet sözünü tutup faizi indirdi ve harcamaları açtı; ilk altı ay istihdam arttı ama sekizinci ayda para birimi değerinin yarısını kaybetti, maaşlar eridi ve yoksulluk öncekinden daha ağır hale geldi.",
+          "options": {
+            "1": "Yanlış politikanın cezasını bürokratlar değil bir sonraki seçimde yine halkın kendisi kesmeli; demokraside kendi hatasından öğrenme hakkı esastır.",
+            "2": "Para politikasını parlamento çerçevesinde tutarım ama yürütmenin tek başına faiz belirlemesini engelleyip nitelikli meclis çoğunluğu şartı koyarım; bu da acil piyasa şoklarında karar mekanizmasını kilitler.",
+            "3": "Kısa vadeli seçim dürtüsü ekonomiyi uçuruma sürüklüyormuş; Merkez Bankasına tam anayasal bağımsızlık iade edilmeli."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Parlamento İle Merkez Bankası Her Yıl Hedef Üzerinde Kilitlenirse?",
+          "prompt": "Ortak müzakere modeli pratikte her bütçe döneminde sert siyasi krize dönüştü; piyasalar belirsizlik yüzünden ülkenin borçlanma maliyetini sürekli yukarı çekiyor.",
+          "options": {
+            "1": "Müzakere sancılı olsa da demokratik hesap verebilirliğin bedelidir; kilitlenme halinde bir önceki yılın hedefinin otomatik uzaması kuralını eklerim.",
+            "2": "Hedef belirleme dönemini yıllık yerine dört yıllık programa çıkarıp seçim takviminden koparırım; ancak küresel kriz anlarında dört yıllık hedefe bağlı kalmak ekonomiyi esneksiz bırakır.",
+            "3": "İki başlı yönetim piyasa güvenini yıkıyormuş; ortak müzakereyi bırakıp Merkez Bankasına tam anayasal bağımsızlık tanırım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Beklenmedik Bir Deprem veya Küresel Salgın Sabit Matematiksel Kuralı Kilitleyip Kurtarmayı Engellerse?",
+          "prompt": "Ülkede büyük bir deprem yaşandı ama bütçe açığını ve para arzını donduran katı matematiksel kural yüzünden devlet acil kurtarma ve yeniden inşa fonu çıkaramıyor.",
+          "options": {
+            "1": "Kuralı bozmam; afet için yalnızca önceden ayrılmış sigorta fonlarını ve mevcut harcamalardan kesinti yaparak kaynak aktarırım.",
+            "2": "Matematiksel kurala yalnızca meclisin üçte iki oyuyla açılabilen dar bir afet istisna maddesi eklerim; ancak kutuplaşmış bir mecliste bu çoğunluk sağlanamazsa afet yardımı kilitlenebilir.",
+            "3": "Gerçek hayat sabit formüllere sığmıyormuş; katı kuralı kaldırıp kriz anlarında esnek takdir yetkisine dönerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Max Weber",
+          "work": "Bir Meslek Olarak Siyaset",
+          "tension": "Siyasette yalnızca iyi niyet veya vaade dayanan niyet etiği ile öngörülebilir sonuçların hesabını veren sorumluluk etiği arasındaki ayrım."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Özgürlük Üzerine",
+          "tension": "Tüm karar yetkisinin denetimsiz ve geniş bir bürokratik sınıfta toplanmasının yurttaş inisiyatifini köreltme riski."
+        },
+        {
+          "author": "Aristoteles",
+          "work": "Politika",
+          "tension": "Kamu görevlerinde liyakat ve uzmanlık ilkesi ile geniş halk katılımı arasındaki anayasal denge."
+        }
+      ]
+    },
+    "vaka_15": {
+      "title": "Sokak Suçlarında Ceza ve Onarım",
+      "vignette": "Büyük bir liman kentinde ekonomik daralmayla birlikte gençler arasında organize hırsızlık, gasp ve mahalle çeteleşmesi iki yılda yüzde kırk arttı. Esnaf ve mahalle sakinleri akşamları sokağa çıkmaktan korkuyor ve derhal uzun hapis cezaları, indirimlerin kaldırılması ve yoğun polis devriyesi talep ediyor. Kriminologlar ise sert hapis cezalarının genç suçluları cezaevinde daha profesyonel çetelere ittiğini, bütçenin yarı açık rehabilitasyon, meslek edindirme ve mahalle sosyal çalışmasına aktarılması gerektiğini savunuyor.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, toplumsal güvenlik bozulduğunda korku ve caydırıcılık temelli devlet otoritesine mi yoksa toplumsal onarım ve önleyici sosyal politikalara mı yöneldiğini gösterir.",
+      "options": {
+        "A": "Gasp ve çete suçlarında zorunlu ağır hapis cezaları getirip ceza indirimlerini kaldırır, riskli mahallelerde polis varlığını iki katına çıkarırsın; kamu düzenini ve caydırıcılığı önceleyip sokağı hemen güvenceye alırsın.",
+        "B": "Şiddet içermeyen ilk suçlarda hapis yerine zorunlu meslek eğitimi, mağdura zarar tazmini ve mahalle denetimli serbestlik uygularsın; cezaevi yerine toplumsal kök nedenlere yatırım yaparsın.",
+        "C": "Çete liderleri ve tekrar suç işleyenler için tavizsiz ağır ceza uygularsın ama 21 yaş altı ilk kez suça karışan gençleri tamamen ayrı bir eğitim ve iş garantili rehabilitasyon hattına alırsın.",
+        "D": "Merkezi polis ve cezaevi bütçesini büyütmek yerine mahalle esnafı, aileler ve yerel belediyenin ortak kuracağı semt güvenlik ve gençlik meclislerine doğrudan fon ve yetki devredersin."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Beş Yıl Sonra Cezaevleri Dolup Taşar ve Çıkan Gençler Daha Sert Suçlara Dönerse?",
+          "prompt": "İlk iki yıl sokak suçları belirgin biçimde düştü ama beşinci yılda cezaevleri kapasitesinin iki katına ulaştı; küçük hırsızlıktan ağır ceza alan gençler içeride organize çetelere katılıp dışarı çok daha tehlikeli çıkmaya başladı.",
+          "options": {
+            "1": "Çözüm cezaları yumuşatmak değil; cezaevlerini ilk suçlular ile azılı çeteleri tamamen ayıracak biçimde yeniden inşa edip caydırıcılığı sürdürmektir.",
+            "2": "Şiddet içeren gasp suçlarında ağır cezayı korur, ilk kez şiddetsiz suça karışan gençleri rehabilitasyona ayırırım; ancak bu ayrım cezaevlerindeki aşırı doluluğu çözmez ve adli değerlendirme yükünü katlar.",
+            "3": "Salt sert ceza suç fabrikasına dönüşüyormuş; bütçeyi cezaevlerinden çekip önleyici sosyal politika ve rehabilitasyona kaydırırım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Denetimli Serbestlikteki Bir Genç İkinci Haftada Bir Esnafı Ağır Yaralarsa?",
+          "prompt": "Rehabilitasyon programına alınan bir genç iki hafta sonra mahalledeki bir bakkalı soyarken ağır yaraladı. Esnaf kepenk kapattı ve mahalleli 'suçluyu mağdurdan çok korudunuz' diyerek sert tepki gösteriyor.",
+          "options": {
+            "1": "Tekil ve acı bir olay bilimsel veriyi geçersiz kılmaz; risk taramasını sıkılaştırırım ama onarıcı adalet modelinden geri adım atmam.",
+            "2": "Rehabilitasyonu yalnızca mülkiyet suçlarıyla daraltıp en ufak şiddet belirtisinde tutuklu yargılama getiririm; bu da mağdur yakınlarını tam tatmin etmezken tutuklu sayısını yine hızla şişirir.",
+            "3": "Sokaktaki masum insanın güvenliği deney alanı olamazmış; zorunlu hapis ve yoğun polis caydırıcılığına geri dönerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Çete Liderleri 21 Yaş Altı Gençleri Özellikle Öne Sürmeye Başlarsa?",
+          "prompt": "Çift hatlı sistem yürürlüğe girince organize çeteler ağır cezadan kaçmak için gasp ve silahlı soygun işlerini bilerek 18 ila 20 yaş arası sabıkasız gençlere yaptırmaya başladı.",
+          "options": {
+            "1": "Gençlerin rehabilitasyon hattını yine kapatmam ama azmettirici çete liderlerine verilen cezayı müebbete çıkarıp istihbarat takibini artırırım.",
+            "2": "Yaş sınırını korurum ama organize çete bağlantısı tespit edilen gençleri rehabilitasyon istisnasının dışında tutarım; ancak çete bağlantısını ispatlamak zor olduğu için yargılamalar yıllarca uzar.",
+            "3": "İstisna kapısı suç örgütlerince sömürülüyormuş; yaş ayrımını daraltıp tüm ağır sokak suçlarında tek tip caydırıcı cezaya geçerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Bazı Semt Meclisleri Kendi Yargısız Sokak Devriyesini Kurarak Baskı Yaparsa?",
+          "prompt": "Yetki devrettiğin iki semtte yerel güvenlik meclisleri polis gibi davranıp mahallede beğenmedikleri gençleri veya yabancı işçileri yargısız biçimde tehdit ederek semtten kovmaya başladı.",
+          "options": {
+            "1": "Yerel katılımı iptal etmem ama meclislerin yalnızca sosyal gençlik ve aydınlatma projeleriyle sınırlı kalmasını, kolluk yetkisinin tamamen poliste olmasını sağlarım.",
+            "2": "Sorunlu iki semtin fonunu kesip savcılık denetimine alırım, iyi işleyen semtlerde modeli sürdürürüm; ancak bu parçalı uygulama kentte hukuk birliğini bozar ve semtler arası çifte standart algısı yaratır.",
+            "3": "Güvenlik yerel gruplara devredildiğinde hukuk dışı güce dönüşüyormuş; tüm yetkiyi merkezi devlet polisine ve yargısına geri alırım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Niccolò Machiavelli",
+          "work": "Prens",
+          "tension": "Kamu düzeninin korunmasında kesintisiz ceza korkusu ile toplumsal rıza ve bağlılık arasındaki kırılgan denge."
+        },
+        {
+          "author": "Thomas Hobbes",
+          "work": "Leviathan",
+          "tension": "Cezaların yasayla önceden belirli ve öngörülebilir olmasının hem düzenin hem de hukuk güvenliğinin şartı olması."
+        },
+        {
+          "author": "Ebü'l-Hasan el-Mâverdî",
+          "work": "el-Ahkâmü's-Sultâniyye",
+          "tension": "Şüphe durumunda ağır had cezalarının düşürülmesi ve yargılamada kasıt ile delil titizliğinin esas alınması."
+        }
+      ]
+    },
+    "vaka_16": {
+      "title": "Kutuplaştırıcı Sosyal Medya Algoritmalarına Kamu Denetimi",
+      "vignette": "Bağımsız üniversite araştırmaları, ülkedeki en büyük üç sosyal medya platformunun öneri algoritmalarının öfke, korku ve nefret uyandıran içerikleri normal paylaşımlara göre dört kat daha fazla öne çıkardığını ortaya koydu. Seçim öncesinde toplumsal gerilim tırmanıyor ve kurumsal güven hızla eriyor. Parlamento, algoritmaların kamu yararına göre bağımsız bir kurul tarafından denetlenmesini ve öfke odaklı sıralamanın yasaklanmasını tartışıyor; ancak eleştirmenler bu yetkinin zamanla iktidarın eleştirel haberleri görünmez kılma aracına dönüşeceğinden endişeli.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, dijital kamusal alanda özel şirketlerin kâr odaklı manipülasyonu ile devletin bilgi akışını kontrol etme riski arasında hangisini daha büyük tehdit gördüğünü ortaya çıkarır.",
+      "options": {
+        "A": "Bağımsız kamu kuruluna algoritmaları denetleme ve kutuplaştırıcı öneri sistemlerine ağır para cezası kesme yetkisi verirsin; demokratik kamusal alanı kâr amaçlı öfke mühendisliğinden korursun.",
+        "B": "Devletin içerik sıralamasına veya algoritmalara müdahale etmesini kesinlikle yasaklarsın; tek çözümün medya okuryazarlığı ve rakip platformların özgür rekabeti olduğunu savunursun.",
+        "C": "Devlete sansür veya sıralama yetkisi vermezsin ama tüm platformlara algoritmalarını şeffaf biçimde açma ve kullanıcılara kronolojik ya da üçüncü taraf sıralama seçme hakkı tanıma zorunluluğu getirirsin.",
+        "D": "Küresel özel platformları denetlemekle yetinmez, reklamsız ve kâr amacı gütmeyen açık kaynaklı bir kamusal dijital iletişim ağı kurup yurttaşlara alternatif sunarsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Yeni Gelen İktidar Kurul Üyelerini Değiştirip Muhalif Haberleri 'Kutuplaştırıcı' İlan Ederse?",
+          "prompt": "Seçimden sonra yeni hükümet bağımsız kurula kendi yakın isimlerini atadı ve yolsuzluk araştırmalarını 'kurumsal güveni sarsan kutuplaştırıcı içerik' gerekçesiyle algoritmalarda görünmez kıldıran cezalar kesmeye başladı.",
+          "options": {
+            "1": "Algoritma denetiminden vazgeçmem; çözüm kurulu kapatmak değil, üyelerin seçimini nitelikli meclis çoğunluğuna ve yargı denetimine bağlamaktır.",
+            "2": "Kurulun içerik yargılama yetkisini kaldırıp yalnızca şeffaflık ve kronolojik akış zorunluluğunu denetlemekle sınırlarım; ancak bu da kutuplaştırıcı öfke algoritmalarının gönüllü kullanımını durdurmaya yetmez.",
+            "3": "Devletin eline verilen içerik denetimi er geç sansüre dönüşüyormuş; kurulu tamamen kapatıp kamusal alanı serbest bırakırım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Algoritmaların Büyüttüğü Yalan Haber Yüzünden Bir Semtte Linç Girişimi Yaşanırsa?",
+          "prompt": "Seçim haftasında bir platformun öfke odaklı algoritması, bir azınlık grubuna yönelik sahte bir saldırı videosunu milyonlarca kişinin ekranına düşürdü ve o gece kentte işyerleri yakıldı.",
+          "options": {
+            "1": "Şiddete karışan bireyleri ceza hukukuyla ağır yargılarım ama platform algoritmalarına devlet eliyle içerik müdahalesi kapısını yine de açmam.",
+            "2": "İçeriğe karışmam ama kullanıcılara algoritmayı kapatma hakkı ve bağımsız araştırma erişimi zorunluluğu getiririm; ancak kullanıcıların büyük çoğunluğu varsayılan akışı değiştirmediği için şiddet riski sürer.",
+            "3": "Kâr amaçlı öfke mühendisliği somut şiddet üretiyormuş; algoritmaları denetleyen ve ağır ceza kesen bağımsız kamu kurulunu desteklerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Kullanıcıların Yüzde Doksan Beşi Varsayılan Öfke Algoritmasını Hiç Değiştirmezse?",
+          "prompt": "Şeffaflık ve kronolojik akış seçeneği yasalaştı ama kullanıcıların yalnızca yüzde beşi ayarlara girip sıralamayı değiştirdi; toplumun büyük çoğunluğu hâlâ platformun varsayılan kutuplaştırıcı akışında kalıyor.",
+          "options": {
+            "1": "İnsanlara seçenek sunulduktan sonra tercihlerine saygı duymak gerekir; devlet yetişkinlerin ekranını zorla düzenlememeli.",
+            "2": "Yasayla varsayılan akışı kronolojik yapıp öneri algoritmasını kullanıcının kendi açmasına bağlarım; bu da küçük içerik üreticilerinin keşfedilmesini zorlaştırır ve platformlarla uzun hukuki kriz çıkarır.",
+            "3": "Salt şeffaflık pratikte işe yaramıyormuş; öfke odaklı sıralama modellerini doğrudan yasaklayan kamu denetimine geçerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Kamusal Dijital Ağ Çok Az Kullanıcı Çeker ve Vergi Bütçesinde Yük Haline Gelirse?",
+          "prompt": "Açık kaynaklı kamu sosyal ağı yüksek bütçeyle kuruldu ama eğlence ve ağ etkisi yüzünden yurttaşların yüzde doksanı küresel özel platformlarda kalmaya devam etti; kamu ağı yalnızca küçük bir kesimin kullandığı pahalı bir projeye dönüştü.",
+          "options": {
+            "1": "Kamu yayıncılığı gibi kamusal dijital altyapı da ticari kâr için değil demokratik güvence için vardır; okullar ve kamu duyurularıyla ağı desteklemeye devam ederim.",
+            "2": "Açık protokol standardını destekleyip özel platformları da bu protokole açılmaya zorlarım; ancak karmaşık teknik uyum süreci yıllar alır ve dev platformlar pazardan çekilme tehdidiyle direnir.",
+            "3": "Devlet sosyal medya işletemiyormuş; kamu ağını kapatıp doğrudan mevcut küresel platformların şeffaflık kurallarına odaklanırım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Philipp Lorenz-Spreen ve ark.",
+          "work": "Dijital Medya ve Demokrasi: Küresel Sistematik İnceleme",
+          "tension": "Dijital medya ekosisteminin kurumsal güven, siyasal kutuplaşma ve demokratik katılım üzerindeki ampirik etkileri."
+        },
+        {
+          "author": "Sergei Guriev ve Daniel Treisman",
+          "work": "Bilgi Otokratları (Spin Dictators)",
+          "tension": "Modern otoriter yönetimlerin açık şiddet yerine bilgi akışını, sansürü ve kamuoyu algısını yöneterek iktidarlarını pekiştirmesi."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Özgürlük Üzerine",
+          "tension": "Temsili yönetimlerde dahi kamuoyu ve çoğunluk baskısının bireysel ifade alanını daraltma eğilimi."
+        }
+      ]
+    },
+    "vaka_17": {
+      "title": "Salgın ve Afette Zorunlu Merkezi Veri Ağı",
+      "vignette": "Hızla yayılan ölümcül bir solunum salgını ve eşzamanlı deprem riski karşısında Ulusal Kriz Merkezi, tüm yurttaşların anlık telefon konum verisi ile hastane kayıtlarını tek bir merkezi erken uyarı sistemine zorunlu olarak bağlamak istiyor. Epidemiyologlar bu merkezi veri ağının bulaşma zincirini ve enkaz altındaki konumu saatler içinde tespit ederek binlerce hayat kurtaracağını raporladı. Ancak sivil toplum ve yerel yönetimler, bu ölçekte bir merkezi takip altyapısının kriz sonrasında da kalıcı gözetim aracına dönüşeceğini savunuyor.",
+      "mirror_principle": "Bireysel özerklik ve rıza alanının, toplumun tamamını koruma iddiasındaki güçlü ve merkezi devlet zorunluluğu karşısında nereye kadar geri çekilebileceği.",
+      "result_insight": "Bu vaka, can güvenliği ve afet eşgüdümü gibi somut bir tehdit karşısında merkezi devlet zorunluluğuna ne kadar alan açtığını ölçer. Zorunlu emeklilik havuzu vakasıyla eşleştirildiğinde, devlet müdahalesini yalnızca acil güvenlikte mi yoksa ekonomik koruma alanında da mı meşru gördüğün ortaya çıkar.",
+      "options": {
+        "A": "Ulusal Kriz Merkezine tüm konum ve sağlık verilerini anlık toplama yetkisi verirsin; binlerce insanı kurtarmak için merkezi devlet kapasitesini bireysel mahremiyetin önünde tutarsın.",
+        "B": "Zorunlu veri toplanmasını kesinlikle reddedersin; yalnızca açık rızayla katılan gönüllü yurttaşların anonim verisiyle yetinir, düşük katılım yüzünden yaşanacak gecikmeleri özgürlüğün bedeli sayarsın.",
+        "C": "Veriyi tek ulusal merkezde toplamaz, yalnızca il sağlık müdürlükleri ve yerel belediye kriz masalarının kendi bölgesinde sınırlı ve şifreli kayıt tutmasına izin verirsin; şehirler arası eşgüdüm yavaşlasa da merkezi gözetimi önlersin.",
+        "D": "Merkezi veri zorunluluğunu yalnızca doksan günle ve parlamento yenileme şartıyla onaylar, süre bitiminde verilerin bağımsız yargı gözetiminde otomatik silinmesini yasaya bağlarsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Salgın Bittikten Sonra Sistem Asayiş Takibi İçin Açık Tutulursa?",
+          "prompt": "Salgın başarıyla kontrol altına alındı ama iç güvenlik otoritesi aynı merkezi konum ağının kayıp kişileri ve suçluları bulmada çok etkili olduğunu savunarak sistemi kalıcı hale getirme tasarısı sundu.",
+          "options": {
+            "1": "Güvenlik ve kamu düzeni için kanıtlanmış bir teknolojiyi kapatmam; yargı izni şartıyla merkezi ağın kalıcı kullanılmasını desteklerim.",
+            "2": "Sistemi günlük kullanıma kapatırım ama sunucuları mühürlü halde yedekte tutarım; bu da yüksek bakım maliyeti doğurur ve gelecekte idari kararla yeniden açılma riskini bırakır.",
+            "3": "Kriz yetkisi kalıcı gözetime dönüşüyormuş; tüm veri tabanını fiziksel olarak imha ettirir ve zorunlu merkezi toplamayı anayasayla yasaklarım."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Gönüllü Katılım Yüzde Yirmide Kalır ve İkinci Dalga Hastaneleri Çökertirse?",
+          "prompt": "Gönüllü uygulamayı nüfusun yalnızca beşte biri indirdi; temaslı zinciri takip edilemediği için salgın hızla yayıldı, yoğun bakımlar doldu ve önlenebilir can kayıpları binleri aştı.",
+          "options": {
+            "1": "Korkunç bir tablo ama devlet zorlamasıyla mahremiyeti kaldırmam; bunun yerine gönüllü katılımı artırmak için şeffaf toplumsal kampanyalar yürütürüm.",
+            "2": "Konum takibini yine zorunlu yapmam ama kamusal kapalı alanlara girişte anonim sağlık belgesi şartı koyarım; bu da esnafı ve denetimi ağır biçimde zorlar.",
+            "3": "Bireysel rıza bu ölçekte bir salgında toplumu koruyamıyormuş; geçici ve zorunlu merkezi veri ağına derhal geçiş yaparım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya İki Komşu İl Veri Paylaşamadığı İçin Salgın Şehirler Arası Yayılırsa?",
+          "prompt": "Yerel belediye sistemleri farklı yazılımlar kullandığı ve veri paylaşımında geciktiği için bir ilden diğerine geçen taşıyıcılar günlerce tespit edilemedi; salgın tüm ülkeye sıçradı.",
+          "options": {
+            "1": "Merkezi tek havuza yine geçmem; yerel kurullara ortak açık veri standardı zorunluluğu getirip koordinasyonu alttan kurarım.",
+            "2": "Veriyi yerelde tutmaya devam ederim ama yalnızca şehirler arası ulaşım kapılarında merkezi eşleştirme köprüsü kurarım; bu karma yapı hem pahalıdır hem de yeni güvenlik açıkları üretir.",
+            "3": "Ulusal ölçekli bir afet parçalı yerel sistemlerle yönetilemiyormuş; tüm yetkiyi tek merkezi kriz ağına devrederim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Parlamento Doksan Günlük Süreyi Art Arda Altı Kez Uzatırsa?",
+          "prompt": "Her üç ayda bir yeni bir varyant veya risk raporu öne sürülerek parlamentodaki çoğunluk veri zorunluluğunu bir buçuk yıl boyunca uzattı; geçici diye konulan sınır fiilen kalıcılaştı.",
+          "options": {
+            "1": "Seçilmiş parlamento risk devam ettiği için uzatma kararı alıyorsa demokratik prosedür işliyor demektir; süreli onay mekanizmasını korurum.",
+            "2": "İkinci uzatmadan sonra mecliste üçte iki nitelikli çoğunluk şartı koyarım; ancak bu da gerçekten ağır bir krizde muhalefet vetosuyla kilitlenme riski taşır.",
+            "3": "Geçici istisnalar siyasetin elinde kalıcılaşıyormuş; süreli de olsa zorunlu merkezi veri toplamayı tamamen kaldırırım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Thomas Hobbes",
+          "work": "Leviathan",
+          "tension": "Yurttaşın siyasi otoriteye itaatinin temel gerekçesinin, devletin can güvenliğini koruyabilme kapasitesi olması."
+        },
+        {
+          "author": "John Locke",
+          "work": "Yönetim Üzerine İkinci İnceleme",
+          "tension": "Doğası gereği özgür olan bireyin açık rızası olmadan siyasi otoritenin sınırsız yetkisine tabi kılınamayacağı ilkesi."
+        },
+        {
+          "author": "Elinor Ostrom",
+          "work": "Piyasaların ve Devletlerin Ötesinde: Çok Merkezli Yönetişim",
+          "tension": "İzleme ve denetim mekanizmalarının tek bir merkezde toplanması yerine yerel ve çok merkezli katmanlarda yürütülmesi."
+        }
+      ]
+    },
+    "vaka_18": {
+      "title": "Zorunlu Ulusal Emeklilik mi Bireysel Birikim mi",
+      "vignette": "Hızla yaşlanan bir ülkede mevcut sosyal güvenlik sistemi açık veriyor ve çalışanların büyük bir kısmı kendi başına yaşlılık birikimi yapamıyor. Ulusal sosyal güvenlik otoritesi, tüm çalışanların brüt maaşından yüzde on sekiz oranında zorunlu kesinti yapılarak tek bir merkezi ulusal emeklilik fonunda toplanmasını ve herkese eşit taban emekli maaşı güvencesi verilmesini öneriyor. Eleştirmenler ise insanların kendi emeğinin yaklaşık beşte birine devletin zorla el koymasının bireysel özgürlüğü kısıtladığını, bunun yerine gönüllü bireysel hesapların ve yerel meslek sandıklarının önünün açılması gerektiğini savunuyor.",
+      "mirror_principle": "Bireysel özerklik ve rıza alanının, toplumun tamamını koruma iddiasındaki güçlü ve merkezi devlet zorunluluğu karşısında nereye kadar geri çekilebileceği.",
+      "result_insight": "Afet veri ağında merkezi devlet zorunluluğunu reddedip zorunlu emeklilikte desteklediysen ya da tam tersini yaptıysan, bireysel özerklik sınırının güvenlik tehdidi ile ekonomik güvence arasında nasıl yön değiştirdiğini görürsün.",
+      "options": {
+        "A": "Yüzde on sekizlik zorunlu kesinti ve tek merkezi ulusal emeklilik havuzunu yasalaştırırsın; yaşlılıkta yoksulluğu önlemek için bireysel maaş tercihini güçlü kamu güvencesine tabi kılarsın.",
+        "B": "Zorunlu devlet kesintisini kaldırırsın; her çalışan kendi gelirini dilediği gibi harcar veya özel yatırım hesabında biriktirir, devletin yetişkinlerin parasını vasi gibi yönetmesini reddedersin.",
+        "C": "Tek merkezi devlet fonu kurmazsın; kesintiyi zorunlu tutarsın ama paranın yerel meslek odaları, sendikalar veya denetlenen özel fonlar arasında çalışanın seçtiği sandıkta birikmesini sağlarsın.",
+        "D": "Yalnızca açlık sınırını önleyecek çok düşük bir zorunlu merkezi taban sigorta koyarsın, bunun üzerindeki tüm emeklilik birikimini tamamen bireysel ve gönüllü piyasa tercihine bırakırsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Siyasi İktidar Merkezi Emeklilik Havuzunu Bütçe Açığını Kapatmak İçin Kullanırsa?",
+          "prompt": "Beş yıl sonra zorunlu kesintilerle büyüyen dev merkezi fon, hükümet tarafından düşük faizli kamu borç senetlerine aktarıldı; yüksek enflasyon yüzünden emeklilerin birikimi reel olarak üçte bir eridi.",
+          "options": {
+            "1": "Ulusal dayanışma havuzundan vazgeçmem; fon yönetimini yürütmeden ayırıp bağımsız denetim ve anayasal koruma altına alırım.",
+            "2": "Fonun yarısını zorunlu kamu havuzunda tutup diğer yarısını bireysel hesaplara ayırırım; ancak bu bölünme havuzun taban maaş ödeme gücünü zayıflatır ve yönetim giderini artırır.",
+            "3": "Devlet elinde toplanan dev para kaçınılmaz olarak siyasi amaçla harcanıyormuş; merkezi havuzu dağıtıp bireysel emeklilik hesaplarına geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Yirmi Yıl Sonra Nüfusun Üçte Biri Hiç Birikim Yapmadığı İçin Yaşlılıkta Sokakta Kalırsa?",
+          "prompt": "Zorunlu kesinti kaldırılınca çalışanlar maaşlarını bugünkü kira ve tüketim ihtiyaçlarına harcadı; yirmi yıl sonra milyonlarca yaşlı hiçbir birikimi olmadan acil devlet yardımı kapısına yığıldı.",
+          "options": {
+            "1": "Yetişkin bireyler kendi tercihlerinin sonucuna katlanmalı; zorunlu kesintiye dönmem, yalnızca hayır kurumları ve dar kapsamlı yoksulluk yardımıyla yetinirim.",
+            "2": "Zorunlu kesinti koymam ama işe giren herkesi otomatik birikim hesabına kaydedip çıkışı dilekçeye bağlarım; yine de düşük gelirli kesimin yarısı sistemden çıkıp açıkta kalacaktır.",
+            "3": "İnsan doğası uzun vadeli riski ihmal ediyormuş ve faturası yine topluma dönüyormuş; zorunlu ulusal emeklilik sistemini yeniden kurarım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya İki Büyük Özel Sandık Kötü Yatırım Yüzünden Batıp Yüz Binlerce Emekliyi Mağdur Ederse?",
+          "prompt": "Çalışanların seçtiği iki büyük meslek ve özel emeklilik sandığı riskli piyasa yatırımlarında iflas etti; şimdi mağdur yurttaşlar zararlarının kamu hazinesinden ödenmesini istiyor.",
+          "options": {
+            "1": "Sandık seçimini özgür bıraktıysak riskini de katılımcılar ve sandık yöneticileri üstlenmeli; hazineden kurtarma yapmam, yalnızca dolandırıcılık varsa yargılarım.",
+            "2": "Sandıklara devlet mevduat güvencesi ve sıkı yatırım tavanı eklerim; bu da sandıkların getirisini düşürür ve bütçeye gizli kefalet yükü bindirir.",
+            "3": "Emeklilik gibi hayati bir güvence parçalı sandık riskine bırakılamazmış; tüm birikimleri tek merkezi kamu emeklilik havuzunda toplarım."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Düşük Taban Emekli Maaşı Büyük Şehirlerde Kirayı Bile Karşılamaz Hale Gelirse?",
+          "prompt": "Zorunlu merkezi taban sigorta açlık sınırını önledi ama enflasyon ve kira artışları yüzünden özel birikim yapamayan emekliler yalnızca temel gıdaya yeten maaşla ağır bir yaşam düşüşü yaşıyor.",
+          "options": {
+            "1": "Devletin görevi yalnızca mutlak yoksulluğu önlemektir; daha yüksek refah düzeyi bireyin kendi çalışma yıllarındaki birikim sorumluluğudur.",
+            "2": "Taban maaşı bölgesel yaşam maliyetine endekslerim; ancak bu da yüksek kiralı kentlere göçü teşvik eder ve bütçe dengesini öngörülemez kılar.",
+            "3": "Asgari taban tek başına onurlu yaşlılık sağlamıyormuş; zorunlu kesinti oranını yükseltip güçlü merkezi kamu emekliliğine geçerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Friedrich A. Hayek",
+          "work": "Kölelik Yolu",
+          "tension": "Devletin herkese mutlak ekonomik güvenlik sağlama vaadinin bireysel seçim özgürlüğünü ve bağımsızlığı daraltma riski."
+        },
+        {
+          "author": "Kamu Yönetimi Tarihi İncelemesi",
+          "work": "Hz. Ömer Döneminde Kamu Yönetimi, Beytülmâl ve Hesap Verebilirlik",
+          "tension": "Kamu hazinesinden (beytülmâl) yurttaşlara düzenli geçimlik ve yaşlılık/ihtiyaç güvencesi sağlanması geleneği."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "Büyük Dönüşüm",
+          "tension": "Çalışanların gelir ve geçim güvencesinin korumasız piyasa dalgalanmalarına bırakılmasının yarattığı sosyal kırılganlık."
+        }
+      ]
+    },
+    "vaka_19": {
+      "title": "Uluslararası Tahkim Kararı ve Kamu Bütçesi",
+      "vignette": "Ülkenin büyük bir enerji ve su altyapısı projesi için yıllar önce yabancı bir konsorsiyumla imzalanan yatırım anlaşmasında uluslararası tahkim şartı bulunuyor. Parlamento yeni bilimsel bulgular ışığında nehir havzasını korumak için sıkı çevre standartları geçirince konsorsiyum projeyi durdurdu ve uluslararası tahkim mahkemesi devletin yıllık sağlık bütçesinin yüzde dördüne denk gelen ağır bir tazminat ödemesine hükmetti. Kararı ödemek hastane yatırımlarını kesecek; ödemeyi reddetmek ise ülkenin uluslararası borçlanma maliyetini fırlatıp dış yatırımı donduracak.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, uluslararası sözleşme güvenilirliği ve hukuk öngörülebilirliği ile demokratik çevre/bütçe egemenliği çatıştığında hangi bedeli daha katlanılabilir gördüğünü sınar.",
+      "options": {
+        "A": "Tahkim kararını eksiksiz ve zamanında ödersin; bütçedeki ağır kesintiye rağmen uluslararası sözleşme güvenilirliğini ve ülkenin küresel sermaye itibarını korursun.",
+        "B": "Çevre ve halk sağlığını korumak için çıkarılan demokratik yasanın ticari tazminata konu edilemeyeceğini ilan eder, kararı tanımayıp yerli anayasal egemenliği öne koyarsın.",
+        "C": "Kararı hukuken reddetmezsin ama doğrudan nakit ödemek yerine borcu on yıla yayılan kısmi indirim ve ortak çevre ıslahı şartıyla yeniden müzakere masasına çekersin.",
+        "D": "Mevcut tazminatı ödersin ama bundan sonraki tüm uluslararası yatırım anlaşmalarından ticari tahkim yetkisini çıkarıp çevre ve sağlık düzenlemelerini muaf tutan anayasal kural geçirirsin."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya Ödeme Yüzünden İki Bölge Hastanesi Ertelenir ve Tepki Patlarsa?",
+          "prompt": "Tazminatı ödediğin yıl iki yoksul ildeki yeni devlet hastanesi ve temiz su hattı bütçe kesintisine takılıp ertelendi; muhalefet 'yabancı şirkete para bulup kendi yurttaşına bulamadın' diye meydanlara çıktı.",
+          "options": {
+            "1": "Kısa vadeli acı ağırdır ama ahde vefa bozulursa borçlanma faizi çok daha fazla hastaneyi imkânsız kılar; ödeme kararını savunurum.",
+            "2": "Tazminat ödemesini sürdürürüm ama tutarı genel sağlık bütçesinden değil, büyük madencilik ve enerji şirketlerine konacak geçici ek vergiden karşılarım; bu da yatırım iştahını soğutur.",
+            "3": "Kendi yurttaşının sağlığını keserek ticari tahkim ödenemezmiş; ödemeyi durdurup uluslararası yeniden yapılandırma ve egemenlik itirazına geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Kredi Notu Düşer ve Yabancı Bankalar Ülkenin İhracat Kredilerini Keserse?",
+          "prompt": "Kararı tanımadığını açıkladıktan üç ay sonra uluslararası mahkemeler devletin yurtdışındaki ticari varlıklarına haciz koydu, borçlanma faizi iki katına çıktı ve yerli sanayiciler hammadde ithal edemez hale geldi.",
+          "options": {
+            "1": "Ekonomik bedeli ağır olsa da demokratik parlamentonun çevre ve sağlık yasası çıkarma yetkisini yabancı hakem heyetlerine teslim etmem.",
+            "2": "Haciz krizini durdurmak için indirimli bir uzlaşma ödemesi teklif ederim ama kararın hukuki emsal oluşturmayacağını şerh düşerim; yine de dış finansman güveni yıllarca tam onarılmaz.",
+            "3": "Küresel finans sisteminden kopmanın bedeli ödeyeceğimiz tazminattan çok daha büyükmüş; tahkim kararını tanıyıp ödeme takvimi başlatırım."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Konsorsiyum İndirimi Reddedip Yurtdışı Kamu Varlıklarına Haciz Başlatırsa?",
+          "prompt": "Müzakere masasında konsorsiyum hiçbir indirimi kabul etmedi ve Avrupa'daki kamu havayolu ile liman alacaklarına ihtiyati haciz koydurdu; ticari itibar hızla eriyor.",
+          "options": {
+            "1": "Haciz baskısına rağmen masadan kalkmam; diplomatik karşı baskı ve uluslararası kamuoyu desteğiyle şirketi indirime zorlamayı sürdürürüm.",
+            "2": "Anaparayı kabul eder ama yalnızca faizden vazgeçilmesi karşılığında beş yıllık tahvil ödemesi öneririm; bu da bütçeye uzun vadeli yük bindirir.",
+            "3": "Oyalama maliyeti ana tazminatı geçmeye başladı; hacizleri kaldırmak için kararı derhal eksiksiz öderim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Gelecekteki Yatırımlara Tahkim Yasağı Koyunca Yeni Enerji Yatırımları Durursa?",
+          "prompt": "Gelecek anlaşmalarda uluslararası tahkimi kaldıran anayasal kural sonrası üç büyük yenilenebilir enerji konsorsiyumu 'yerli mahkemelerde siyasi risk yüksek' diyerek milyarlarca liralık yatırımı iptal etti.",
+          "options": {
+            "1": "Sözleşme güvencesini yabancı hakemlerle değil, kendi bağımsız yargı reformumuzu güçlendirerek sağlamalıyız; yeni kuraldan dönmem.",
+            "2": "Tahkimi tamamen yasaklamak yerine yalnızca kamuya açık, şeffaf ve çevre istisnası yazılı olan çok taraflı bir bölgesel yatırım mahkemesine izin veririm; ancak bu mekanizmanın kurulması yıllar alır.",
+            "3": "Yatırım kesilince hem yeşil enerji hem istihdam duruyormuş; çevre istisnası ekleyip uluslararası tahkim kapısını yeniden açarım."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Dani Rodrik",
+          "work": "Popülizm ve Küreselleşme Ekonomisi",
+          "tension": "Aşırı küresel sermaye kurallarının demokratik ulusal siyasetin kamu yararı adına düzenleme yapma alanını daraltması (küreselleşme üçlemi)."
+        },
+        {
+          "author": "Montesquieu",
+          "work": "Kanunların Ruhu",
+          "tension": "Devletler arası ticaretin ve uluslararası sözleşme hukukunun karşılıklı güven ile hukuki öngörülebilirliğe dayanması."
+        },
+        {
+          "author": "İmam Muhammed eş-Şeybânî ve Serahsî",
+          "work": "Şerhu Kitâbi's-Siyeri'l-Kebîr",
+          "tension": "Devletin taraf olduğu uluslararası ahitlere sadakat (ahde vefa) ilkesi ile kamu zararı arasındaki hukuki sınır."
+        }
+      ]
+    },
+    "vaka_20": {
+      "title": "Kamu Burslu Beyin Göçü ve Zorunlu Hizmet",
+      "vignette": "Vergilerle tamamen ücretsiz finanse edilen devlet tıp ve mühendislik fakültelerinden mezun olan gençlerin neredeyse yarısı, diplomayı aldıktan sonraki iki yıl içinde üç katı maaş sunan yurtdışı kurumlara göç ediyor. Taşradaki kamu hastanelerinde uzman doktor açığı büyürken, kamu üniversitelerinin eğitim bütçesi de daralıyor. Parlamento, ücretsiz kamu yükseköğretimi alan mezunlara beş yıl ülke içinde çalışma veya eğitim maliyetini iade etme şartı getirmeyi tartışıyor; eleştirmenler ise bunun seyahat ve kariyer özgürlüğüne müdahale olduğunu, çözümün zorlamak değil çalışma koşullarını iyileştirmek olduğunu savunuyor.",
+      "mirror_principle": null,
+      "result_insight": "Bu vaka, kamusal dayanışma ve toplumsal karşılıklılık borcu ile bireysel hareket ve küresel kariyer özgürlüğü arasındaki gerilimde nereye ağırlık verdiğini gösterir.",
+      "options": {
+        "A": "Ücretsiz kamu tıp ve mühendislik mezunlarına dört yıl ülke içi hizmet ya da gerçek eğitim maliyetini geri ödeme zorunluluğu getirirsin; vergi mükellefinin emeğinin topluma geri dönmesini esas alırsın.",
+        "B": "Hiçbir zorunlu hizmet veya çıkış bedeli koymazsın; bireyin küresel kariyer ve hareket özgürlüğünü dokunulmaz sayar, beyin göçünü yalnızca maaş ve çalışma ortamı iyileştirmesiyle azaltmaya çalışırsın.",
+        "C": "Eğitimi mezuniyet sonrası otomatik işleyen koşullu bir kamu kredisine dönüştürürsün; ülkede çalışılan her yıl borcun dörtte biri silinir, yurtdışına giden ise taksitle geri öder.",
+        "D": "Merkezi zorunlu hizmet yerine taşra belediyeleri ve yerel hastanelerin öğrencilere henüz üniversitedeyken doğrudan burs verip gönüllü yerel dönüş sözleşmesi imzalamasını sağlarsın."
+      },
+      "followups": {
+        "A": {
+          "title": "Peki Ya En Başarılı Gençler Daha Lisedeyken Yurtdışı Üniversitelere Giderse?",
+          "prompt": "Zorunlu hizmet yasalaştıktan üç yıl sonra ulusal sınavda ilk bine giren gençlerin üçte biri yerli devlet fakültelerini yazmak yerine doğrudan yabancı burslarla liseden hemen yurtdışına gitmeye başladı.",
+          "options": {
+            "1": "Kamu kaynağıyla okuyan herkesin topluma sorumluluğu vardır; liseden gideni engelleyemem ama kamu bursuyla okuyanlar için zorunlu hizmet ilkesini korurum.",
+            "2": "Zorunlu hizmet süresini iki yıla indirip yurtdışında doktora veya uzmanlık için erteleme hakkı tanırım; ancak gidenlerin önemli bölümü erteleme sonrası yine geri dönmez.",
+            "3": "Zorlama en parlak gençleri daha erken yaşta ülkeden itiyormuş; zorunlu hizmeti kaldırıp maaş, araştırma fonu ve gönüllü teşvike geçerim."
+          }
+        },
+        "B": {
+          "title": "Peki Ya Bütçe Yabancı Maaşlarla Yarışamaz ve Taşra Hastaneleri Kapanmaya Başlarsa?",
+          "prompt": "Zorunluluk koymadın ve yerli bütçenin imkânlarıyla maaşlara yüzde otuz zam yaptın; ama zengin ülkeler hâlâ üç katı ücret ödediği için göç durmadı ve on iki taşra ilçesinde acil servis ile çocuk kliniği kapandı.",
+          "options": {
+            "1": "Bireysel özgürlükten ve serbest hareket hakkından vazgeçmem; açığı kapatmak için uluslararası hekim değişimi, teletıp ve özel sektörle hizmet alımına giderim.",
+            "2": "Zorunlu hizmet koymam ama yalnızca taşrada çalışmayı taahhüt eden öğrencilere ayrı bir yüksek burslu kontenjan açarım; bu da kaynakları böler ve açığı kısa vadede kapatmaz.",
+            "3": "Zengin ülkelerle salt maaş yarışına giremiyoruz ve kendi vergimizle yetiştirdiğimiz hekimler giderken hastaneler kapanıyor; koşullu geri ödeme veya hizmet şartına geçerim."
+          }
+        },
+        "C": {
+          "title": "Peki Ya Yabancı Şirketler Borcu Tek Seferde Ödeyip En İyi Mezunları Yine Toplarsa?",
+          "prompt": "Koşullu kredi sistemi başladı ama yurtdışındaki hastaneler ve teknoloji devleri mezunların kamu eğitim borcunu 'imza bonusu' olarak tek kalemde ödeyip en nitelikli gençleri çekmeye devam etti; borç yalnızca zengin yabancı işverenler için küçük bir komisyona dönüştü.",
+          "options": {
+            "1": "En azından kamu hazinesi harcadığı eğitim maliyetini geri alıp yeni öğrenciler yetiştirebiliyor; kimseyi zorla tutmadan bu mali dengeyi korurum.",
+            "2": "Yurtdışına gidenler için geri ödeme bedelini gerçek maliyetin iki katına çıkarıp elde edilen fonu doğrudan taşra hekim maaşlarına aktarırım; bu da orta gelirli göçmen adaylarını ağır borç altına sokar.",
+            "3": "Para ödeyerek kamusal hizmet yükümlülüğünden çıkılabiliyorsa sistem yalnızca zengin yabancı alıcılara yarıyor; nakit muafiyeti daraltıp fiili hizmet şartına dönerim."
+          }
+        },
+        "D": {
+          "title": "Peki Ya Yalnızca Zengin Büyükşehir Belediyeleri Burs Verebilir, Yoksul İller Yine Boş Kalırsa?",
+          "prompt": "Yerel burs modelinde bütçesi güçlü sanayi şehirleri öğrencileri kolayca bağladı; ama doktor açığının en ağır olduğu yoksul kırsal iller burs verecek bütçe bulamadığı için bölgesel uçurum daha da açıldı.",
+          "options": {
+            "1": "Yerel sözleşme modelini bozmam ama yoksul illerin burs bütçesini dengeleyen merkezi bir eşitleme fonu kurup sözleşme yetkisini yine yerelde bırakırım.",
+            "2": "Yoksul illerde gönüllü çalışacak mezunlara merkezi vergi muafiyeti ve lojman desteği eklerim; bu da bütçeyi zorlar ve her branşta yeterli talep üretmez.",
+            "3": "Yerel imkânlar eşitsizken bölgesel açık kendi kendine kapanmıyormuş; ulusal ölçekte eşit ve bağlayıcı bir kamu hizmeti planına dönerim."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Albert O. Hirschman",
+          "work": "Çıkış, Ses ve Sadakat",
+          "tension": "Nitelikli bireylerin sistemden çıkış (exit) kolaylığı arttıkça kurumların içeriden iyileşme (voice) ve toplumsal sadakat kapasitesinin zayıflaması."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Özgürlük Üzerine",
+          "tension": "Bireyin kendi yetenek ve yaşam planı üzerindeki egemenliğinin, toplumun kolektif talepleri karşısındaki ahlaki sınırı."
+        },
+        {
+          "author": "İbn Haldun",
+          "work": "Mukaddime",
+          "tension": "İlmi ve mesleki birikimin (umran) sürdürülebilirliği ile kamusal dayanışma ve kurumsal bağ arasındaki ilişki."
+        }
+      ]
+    }
+  },
+  "mirror_confrontations": {
+    "pair_01": {
+      "title": "Tutarlılık Yüzleştirmesi: Aciliyet ve Kural Sınırı",
+      "prompt": "Sel gecesi baraj kararında ve panik gecesi yayın engeli vakasında aynı temel ilke (yazılı hukuk usulü vs. acil müdahale) için zıt yönlerde karar verdin. Sence bu iki vaka arasındaki gerçek ahlaki veya kurumsal sınır nerede?",
+      "options": {
+        "1": "Fiziksel can kaybı riski kuralı esnetmeyi haklı kılar, ancak ifade ve iletişim alanına yürütme asla mahkemesiz dokunmamalı.",
+        "2": "Özel mülkiyetin ve yazılı usulün dokunulmazlığı esastır; ama zincirleme finansal panik gibi sistemik krizlerde idari fren daha meşrudur.",
+        "3": "Açıkçası iki vakada sezgisel davrandım; yeniden düşününce her ikisinde de yazılı hukuk sınırını ya da acil takdir yetkisini tutarlı uygulamam gerekirdi."
+      }
+    },
+    "pair_02": {
+      "title": "Tutarlılık Yüzleştirmesi: Maddi Kaynak ve Kültürel Alan",
+      "prompt": "Kurak vadideki su yönetiminde ve devlet okullarındaki yerel müfredat vakasında merkezi standart ile yerel özerklik arasında zıt yönlere gittin. Bu ayrımın arkasındaki asıl gerekçen ne?",
+      "options": {
+        "1": "Su gibi fiziksel ve ekolojik kaynaklar yerel pratik bilgi gerektirir; ama eğitim ve ortak yurttaşlık ulusal standart olmadan dağılır.",
+        "2": "Doğal kaynaklar tüm ülkenin ortak malıdır ve merkezden korunmalıdır; ama kültür ve eğitimde farklı toplulukların özerkliği esastır.",
+        "3": "İki alandaki riski farklı hissettim; aslında yerellik ilkesini her iki alanda da daha tutarlı bir temele oturtmam gerekiyor."
+      }
+    },
+    "pair_03": {
+      "title": "Tutarlılık Yüzleştirmesi: Gıda mı Veri mi Daha Stratejik?",
+      "prompt": "Ucuz tahıl ithalatı ile kamu hastanelerindeki küresel yapay zekâ bulutu vakalarında küresel açıklık ile stratejik egemenlik konusunda zıt kararlar verdin. Senin için gerçek egemenlik sınırı nerede başlıyor?",
+      "options": {
+        "1": "Tıbbi ve genetik veri geri dönüşsüz bir güvenlik riskidir; oysa gıda gibi piyasa mallarında küresel rekabet ve ucuzluk daha rasyoneldir.",
+        "2": "Gıda üretimi bir ülkenin temel varlık şartıdır ve korunmalıdır; ama kanser teşhisi gibi hayat kurtaran ileri teknolojide küresel işbirliği zorunludur.",
+        "3": "Kısa vadeli fayda ile uzun vadeli bağımlılık arasında bağlama göre savruldum; ikisi için ortak bir stratejik eşik tanımlamam gerekir."
+      }
+    },
+    "pair_04": {
+      "title": "Tutarlılık Yüzleştirmesi: Semt Düzeni ve Ulusal Uyum",
+      "prompt": "Tarihi semtteki ortak huzur kuralları ile yeni yerleşikler için ortak dil şartında toplumsal bütünlük ve çoğulculuk ekseninde zıt yönler seçtin. Bu iki alan arasındaki fark sence ne?",
+      "options": {
+        "1": "Ulusal ölçekte ortak dil ve yurttaşlık bağı olmadan devlet ayakta kalmaz; ama aynı toplum içinde gündelik yaşam tarzları özgür bırakılmalıdır.",
+        "2": "Yerel mahallede komşuların somut huzur kuralı koyması doğaldır; ama ulusal düzeyde kültürel ve dilsel çoğulculuk baskılanmamalıdır.",
+        "3": "Kendi hayatıma yakın bulduğum özgürlüğü koruyup uzak bulduğum alanda düzen istedim; bu gerilimi fark etmek ilginç oldu."
+      }
+    },
+    "pair_05": {
+      "title": "Tutarlılık Yüzleştirmesi: Barınma Hakkı ve İlaç Patenti",
+      "prompt": "Kira tavanı ile nadir hastalık ilacında zorunlu patent kırma vakalarında piyasa teşviki ve kamu müdahalesi konusunda zıt yönlerde tercih yaptın. Piyasanın durması gereken asıl sınır sence ne?",
+      "options": {
+        "1": "Doğrudan ölüm kalım meselesi olan ilaçta piyasa kuralı askıya alınabilir; ama konut piyasasında fiyat tavanı arzı öldürür ve sorunu büyütür.",
+        "2": "Konut herkesin günlük temel ihtiyacıdır ve kamusal sınır gerektirir; ama yüksek riskli ilaç buluşları patent güvencesi olmadan hiç üretilemez.",
+        "3": "İki vakada farklı mağduriyetlere göre tepki verdim; piyasa ile sosyal koruma arasındaki çizgim bağlama göre esniyor."
+      }
+    },
+    "pair_06": {
+      "title": "Tutarlılık Yüzleştirmesi: Güvenlik Zorunluluğu ve Ekonomik Güvence",
+      "prompt": "Afet veri ağı ile zorunlu ulusal emeklilik havuzu vakalarında devletin zorlayıcı kapasitesi ile bireysel özerklik arasında zıt yönlerde karar verdin. Devletin bireye müdahale hakkı sence nerede başlar?",
+      "options": {
+        "1": "Ani salgın ve afet gibi olağanüstü güvenlik tehditlerinde devlet zorlayıcı olabilir; ama gündelik ekonomik birikimde birey kendi kararını vermelidir.",
+        "2": "Yaşlılık ve yoksulluk gibi kalıcı sosyal risklerde zorunlu dayanışma meşrudur; ama yurttaşların dijital konum ve mahremiyet verisine devlet asla zorla dokunmamalı.",
+        "3": "Devlete duyduğum güven tehdit türüne göre değişiyor; mahremiyet korkum ile yoksulluk korkum farklı ağırlıkta çalışıyor."
+      }
+    }
+  },
+  "dialectic_challenges": {
+    "devlet_kapasitesi_vs_ozerklik": {
+      "pos": {
+        "thinker": "Friedrich A. Hayek ve John Locke",
+        "work": "Kölelik Yolu / Yönetim Üzerine İkinci İnceleme",
+        "thesis": "Zorlandığın her düğümde yetkiyi devlete devretmeye, faturayı da 'sonra yargı denetler' diyerek ertelemeye yatkınsın.",
+        "historical_case": "ABD'de 2001'de 'geçici terörle mücadele tedbiri' diye çıkarılan Patriot Act izleme yetkileri 20 yılı aşkın süre yenilendi; pek çok ülkede salgın dönemi konum takip veritabanları kriz bitince asayiş taramalarına açıldı.",
+        "challenge": "Kriz anında devlete verdiğin hiçbir olağanüstü yetki, kriz bittiği gün sessizce iade edilmez; o yetkiyi elinde tutan kurum yeni bir gerekçe icat eder. Yetkiyi verirken o koltukta hep senin gibi makul birinin oturacağını varsayıyorsun, oysa tarihin temel kuralı o koltuğa eninde sonunda tam tersinin oturmasıdır.",
+        "open_question": "Devlete verdiğin bu müdahale yetkisini yarın senin dünya görüşüne taban tabana zıt bir hükümet kullandığında, o yetkiyi elinden hangi somut mekanizmayla geri alacaksın?"
+      },
+      "neg": {
+        "thinker": "Thomas Hobbes ve Karl Polanyi",
+        "work": "Leviathan / Büyük Dönüşüm",
+        "thesis": "Devleti mümkün olduğunca dışarıda bırakıp işin rıza ve sivil özerklikle çözülmesini savunuyorsun.",
+        "historical_case": "19. yüzyıl İngiltere'sinde devletin çalışma saatleri ve şehir temizliğinden çekildiği dönemde, boşluğu özgür yurttaşlar değil çocuk emeği kullanan fabrikalar doldurdu; 2008 küresel finans krizinde denetimsiz türev piyasalarının faturasını yine kamu hazinesi ödedi.",
+        "challenge": "Devleti odadan çıkardığında odada eşit ve medeni bireyler baş başa kalmaz; en büyük sermaye, en örgütlü klik ya da en agresif fırsatçı o boşluğu anında doldurur. Özgürlük adına savunduğun şey, fiiliyatta güçlünün zayıf üzerindeki kuralsız üstünlüğüne dönüşmüyor mu?",
+        "open_question": "Gönüllülüğün çöktüğü ve zayıf olanın tek başına ezildiği somut bir krizde, devletin kapıdan girmesi için kaç kişinin zarar görmesi gerekiyor?"
+      }
+    },
+    "piyasa_vs_sosyal_koruma": {
+      "pos": {
+        "thinker": "Friedrich A. Hayek ve Daron Acemoğlu",
+        "work": "Toplumda Bilginin Kullanımı / Kurumlar ve Büyüme",
+        "thesis": "Fiyatın can yaktığı her yerde tavan koyarak, servet vergileyerek veya kamu tekeli kurarak piyasayı dizginlemek istiyorsun.",
+        "historical_case": "Stockholm'de onlarca yıl süren katı kira kontrolü mevcut kiracıları korudu ama kente yeni gelen gençler için resmi kiralık konut bekleme sırasını 9 ila 20 yıla çıkardı ve kayıt dışı el altından kiralama piyasasını büyüttü.",
+        "challenge": "Bir malın fiyatını kanunla düşürdüğünde o malı bollaştırmış olmuyorsun; sadece o malı kimin alacağını fiyat yerine bekleme sırasına, torpile ve karaborsaya devrediyorsun. Bugün içeride olanları korurken, beş yıl sonra kapıda bekleyecek gençleri sistemin dışına ittiğini fark ediyor musun?",
+        "open_question": "Bugün mevcut kiracıyı veya çalışanı koruyan tavan kuralı yeni üretimi durdurduğunda, kapıda kalan genç kuşağa vereceğin somut cevap ne olacak?"
+      },
+      "neg": {
+        "thinker": "Karl Polanyi ve İbn Teymiyye",
+        "work": "Büyük Dönüşüm / Hisbe ve Piyasa Adaleti",
+        "thesis": "Fiyatlara dokunmamayı, teşvik ve arz serbestisiyle piyasanın zaman içinde dengeyi bulacağını savunuyorsun.",
+        "historical_case": "ABD'de patent koruması altındaki insülin ve nadir hastalık ilaçlarının fiyatları on yıl içinde üçe katlanırken, hastaların bir bölümü doz atladığı için hayatını kaybetti; piyasanın 'uzun vadeli dengesi' gelene kadar insanlar bekleme lüksüne sahip değildi.",
+        "challenge": "İktisat kitabındaki 'uzun vadede piyasa dengeye gelir' cümlesi otomobil veya telefon için doğru olabilir; ama hasta bir çocuk ilacı üç yıl sonra ucuzlayacak diye bekleyemez, kirası maaşını aşan hemşire şehri terk ettiğinde bir daha geri dönmez. Kağıt üstündeki verimlilik adına kimin hayatını 'geçiş maliyeti' hanesine yazıyorsun?",
+        "open_question": "İnsanın 'pahalıysa almam' diyemediği ilaç, barınma ve temel gıda gibi alanlarda piyasa fiyatı tam olarak hangi noktada meşruiyetini kaybeder?"
+      }
+    },
+    "kural_disiplini_vs_hakkaniyet": {
+      "pos": {
+        "thinker": "Hamilton, Madison ve Ebü'l-Hasan el-Mâverdî",
+        "work": "Federalist Yazılar / el-Ahkâmü's-Sultâniyye",
+        "thesis": "Acil bir tehlike veya somut mağduriyet gördüğünde yazılı prosedürü aşıp hızlı inisiyatif almayı makul buluyorsun.",
+        "historical_case": "Weimar Cumhuriyeti'nin 48. maddesi yalnızca ağır ekonomik ve asayiş krizlerinde geçici önlem diye yazılmıştı; önce makul siyasetçiler bütçeyi hızlı geçirmek için kullandı, birkaç yıl sonra aynı kapıdan bütün anayasal düzen tasfiye edildi.",
+        "challenge": "Kendini 'iyi niyetli istisna' sanan her yürütme kararı, senden sonra gelecek kişinin eline verilmiş dolu bir silahtır. Hukuk usulü işler yolundayken değil, tam da 'bu gece acil' dendiği anlarda geçerli olsun diye yazılır; aciliyette bozulan kural artık kural değil, tavsiyedir.",
+        "open_question": "Bugün 'can kurtarmak' veya 'paniği durdurmak' için deldiğin usul duvarını, yarın seçim gecesi aynı gerekçeyi öne süren bir yöneticiye karşı hangi hukuki kuralı göstererek savunacaksın?"
+      },
+      "neg": {
+        "thinker": "John Locke ve İmam Ebû Hanîfe (İstihsan)",
+        "work": "Yönetim Üzerine İkinci İnceleme / İstihsan Yöntemi",
+        "thesis": "Ağır somut zarar riski altında bile mahkeme kararı, yazılı usul ve sözleşme sınırından santim sapmamaya direniyorsun.",
+        "historical_case": "1666 Büyük Londra Yangını sırasında Belediye Başkanı Thomas Bloodworth, ev sahiplerinin yazılı izni olmadan yangın şeridi açmak için binaları yıktırmayı reddetti; usul beklerken kentin büyük bölümü kül oldu.",
+        "challenge": "Prosedüre kusursuz uyup şehri yaktığında vicdanın rahat edebilir, çünkü evrakların eksiksizdir. İmam Ebû Hanîfe'nin istihsanı da Locke'un prerogative kavramı da tam bu kör noktaya işaret eder: kuralı korumak uğruna kuralın koruması gereken insanları feda etmek hukuk devleti değil, bürokratik fetişizmdir.",
+        "open_question": "Evrakların ve usulün yüzde yüz doğru olduğu ama göz göre göre önlenebilir bir yıkımın yaşandığı sabah, bu kararın ahlaki savunusunu mağdurların yüzüne bakarak nasıl yaparsın?"
+      }
+    },
+    "merkeziyet_vs_yerellik": {
+      "pos": {
+        "thinker": "James C. Scott ve Elinor Ostrom",
+        "work": "Devlet Gibi Görmek / Çok Merkezli Yönetişim",
+        "thesis": "Adalet ve standart sağlamak için yerel inisiyatifleri kısıtlayıp kontrolü ulusal merkeze bağlamayı tercih ediyorsun.",
+        "historical_case": "James C. Scott'un belgelediği Tanzanya'daki Ujamaa köy toplama projesi ve 19. yüzyıl Prusya bilimsel ormancılığı, başkentte masa başında kusursuz görünen tek tip planların sahadaki toprak ve ekoloji gerçeğini (mētis) ezerek kıtlık ve orman çöküşü üretmesinin ders kitabı örnekleridir.",
+        "challenge": "Merkezi plan haritada çok düzenli ve eşit görünür, çünkü sahadaki bütün yerel ayrıntıları siler. Tek bir merkezden yönetilen sistemde tek bir yanlış yazılım, tek bir yanlış müfredat veya tek bir yanlış kota bütün ülkeyi aynı gün batırır; yerel çeşitlilik aslında toplumun sigortasıdır.",
+        "open_question": "Başkentte alınan tek bir yanlış kararın bütün ülkeyi aynı anda vurmasını, tüm yetkiyi merkezde toplarken nasıl önleyeceksin?"
+      },
+      "neg": {
+        "thinker": "Alexis de Tocqueville ve İbn Haldun",
+        "work": "Amerika'da Demokrasi / Mukaddime",
+        "thesis": "Köylerin, sokakların ve yerel meclislerin kendi kurallarını kendilerinin koymasına merkeze kıyasla çok daha fazla güveniyorsun.",
+        "historical_case": "Doğrudan yerel demokrasinin kalesi sayılan İsviçre'de Appenzell Innerrhoden kantonu, yerel erkek seçmen çoğunluğu sürekli reddettiği için kadınlara yerel oy hakkını ancak 1990 yılında Federal Yüksek Mahkeme'nin merkezi zoruyla tanımak zorunda kaldı.",
+        "challenge": "Yerel toplulukları romantize etmek kolaydır, çünkü uzaktan samimi görünürler. Oysa küçük yerlerde azınlık olmak metropolde azınlık olmaktan çok daha boğucudur; büyük toprak sahibi, kapalı mahalle çoğunluğu veya zengin belediye, merkezi denetim olmadığında kendi küçük tiranlığını kurar.",
+        "open_question": "Kendi yerel çoğunluğuyla azınlıkların temel hakkını veya komşu bölgenin suyunu kesen bir yerel meclisi, merkezi otorite olmadan kim durduracak?"
+      }
+    },
+    "butunluk_vs_cogulculuk": {
+      "pos": {
+        "thinker": "John Stuart Mill ve Medine Vesikası Geleneği",
+        "work": "Özgürlük Üzerine / Anayasal Sözleşme Çoğulculuğu",
+        "thesis": "Kamusal alanda ortak dil, tek tip huzur ve toplumsal uyum için farklılıkların alanını daraltmayı gerekli görüyorsun.",
+        "historical_case": "20. yüzyılda zorunlu kültürel ve dilsel tek tipleştirme uygulayan pek çok devlet, hedeflenen kaynaşma yerine kuşaklar boyu süren kayıt dışı kapalı ağlar ve siyasal yabancılaşma üretti; oysa Medine Vesikası gibi sözleşmeler gruplara iç özerklik vererek ortak barışı korudu.",
+        "challenge": "İnsanları kanun ve yaptırımla benzeştirmeye çalıştığında ortaklık değil, görünmez direnç üretirsin. Kendi yaşam tarzına uyan yerde özgürlük, rahatsız olduğun yerde 'ortak düzen' talep ediyorsan bu bir ilke değil, çoğunluğun kendi konforunu yasa yapmasıdır.",
+        "open_question": "Toplumsal uyum adına koyduğun zorunluluklar yüzünden bir kesim tamamen kayıt dışına ve kırgınlığa itildiğinde, elinde kalan 'düzen' gerçekten güvenli olacak mı?"
+      },
+      "neg": {
+        "thinker": "İbn Haldun ve Jean-Jacques Rousseau",
+        "work": "Mukaddime / Toplum Sözleşmesi",
+        "thesis": "Ortak zorunluluklar yerine bireysel yaşam tarzlarının, çok dilliliğin ve farklı grupların özerkliğinin dokunulmazlığını savunuyorsun.",
+        "historical_case": "Kendi içine kapalı, ortak kamusal dilin ve karma okulların zayıfladığı Avrupa banliyölerinde ikinci ve üçüncü kuşak gençlerin işsizlik oranları ulusal ortalamanın iki katına çıktı; 'herkes kendi mahallesinde özgürce yaşasın' yaklaşımı fiili bir kast sistemine dönüştü.",
+        "challenge": "Farklılıkları kutsamak salonda çok zarif tınlar; ama aynı dili konuşmayan, aynı okula gitmeyen, aynı kamu tartışmasına katılmayan topluluklar bir kriz anında birbirine vergi ödemeyi de, birbirinin hakkını savunmayı da bırakır. Ortak zemin çürürse çoğulculuğu ayakta tutacak hukuk da kalmaz.",
+        "open_question": "Ortak dil, ortak okul ve ortak kamusal kuralların hepsinden vazgeçtiğinde, birbirine tamamen yabancılaşmış mahalleler arasında refah dayanışmasını ne ayakta tutacak?"
+      }
+    },
+    "kuresel_aciklik_vs_egemenlik": {
+      "pos": {
+        "thinker": "Albert O. Hirschman ve Montesquieu",
+        "work": "Çıkış, Ses ve Sadakat / Kanunların Ruhu",
+        "thesis": "Tarım, veri, tahkim veya beyin göçü gibi alanlarda dışa açılmak yerine ulusal kontrolü ve korumayı seçiyorsun.",
+        "historical_case": "1950 ila 1980 arasında yüksek gümrük duvarlarıyla yerli sanayiyi koruyan Latin Amerika ve Güney Asya ekonomilerinde tüketiciler dünyadan iki kat pahalıya eski teknoloji almak zorunda kaldı; korumacılık yenilikçi üretici değil, devlete sırtını dayayan verimsiz yerli tekeller büyüttü.",
+        "challenge": "Kendi kendine yetme fikri kulağa gurur verici gelir, ta ki faturasını mutfaktaki dar gelirli ve hastanedeki hasta ödeyene kadar. Dış rekabeti kapattığında koruduğun şey çoğu zaman 'stratejik bağımsızlık' değil, içerideki verimsizliğin ve yüksek fiyatın ömrünü uzatmaktır.",
+        "open_question": "Egemenlik adına dışa kapattığın bir alan beş yıl sonra hâlâ pahalı, verimsiz ve geride kalmışsa, faturayı halka ödetmeye daha kaç yıl devam edersin?"
+      },
+      "neg": {
+        "thinker": "Dani Rodrik ve Karl Polanyi",
+        "work": "Küreselleşme ve Popülizm / Büyük Dönüşüm",
+        "thesis": "Küresel rekabetin ucuzluğuna, yabancı teknoloji hızına ve uluslararası sözleşmelere güvenip sınırları açık tutuyorsun.",
+        "historical_case": "2020 salgınında maske ve ilaç ham maddesinde, 2022 tahıl ve enerji şokunda ise gıda ile doğalgazda en açık piyasa ülkeleri bile bir gecede ihracat yasağı koydu; barış günlerinin 'verimli küresel tedarik zinciri' krizin ilk haftasında koptu.",
+        "challenge": "Küresel piyasaya güvenmek hava güneşliyken çok akıllıca bir hesaptır; hem ucuzdur hem hızlıdır. Ama fırtına çıktığında başka ülkeler önce kendi vatandaşını doyurur, kendi sunucusunun fişini çeker ve kendi mahkemesini dinler; o gün geldiğinde 'ama geçen yıl yüzde 30 ucuzdu' demek kimseyi kurtarmaz.",
+        "open_question": "Ucuzluk ve hız uğruna yerli üretimini veya veri altyapını tasfiye ettikten sonra, dış tedarikçi krizi bahane edip kapıyı kapattığında B planın ne?"
+      }
+    }
+  }
+}

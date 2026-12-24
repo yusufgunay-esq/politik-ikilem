@@ -1,0 +1,1751 @@
+{
+  "lang": "es",
+  "ui": {
+    "page_title": "Laboratorio de Dilemas Políticos: test de 6 ejes",
+    "brand_title": "Laboratorio de Dilemas Políticos",
+    "brand_subtitle": "20 Casos Raíz, 6 Pares Espejo, Auditoría Lógica Organon y Espejo Comunitario",
+    "hero_badge": "Cero Etiquetas de Personalidad | 20 Casos Raíz, 106 Nodos de Decisión",
+    "hero_title": "No para ponerte una etiqueta, sino para mostrarte la factura que acabas de firmar.",
+    "hero_desc": "Esto no es un test de personalidad (MBTI) ni una brújula ideológica. Todas las opciones se mantienen estrictamente dentro de disyuntivas legítimas de política constitucional y económica, sin extremos radicales. Cada decisión trae su costo más duro; al final no recibes un rótulo halagador, sino un interrogatorio basado en tus propias respuestas exactas, casos históricos concretos y comparación anónima con otros participantes.",
+    "card1_title": "Confrontación Adaptativa",
+    "card1_desc": "Si tomas direcciones opuestas sobre un mismo principio en un par espejo, se abre al instante una pantalla de síntesis.",
+    "card2_title": "Bloqueo de Escape Intermedio",
+    "card2_desc": "Si eliges la vía intermedia en 3 seguimientos seguidos, el siguiente bloquea el centro y exige una postura clara.",
+    "card3_title": "Psicología de Decisión",
+    "card3_desc": "Registra tiempo activo de decisión, cambios antes de confirmar y distribución de velocidad para trazar tus ejes más intuitivos y conflictivos.",
+    "btn_fast_title": "Empezar",
+    "btn_fast_badge": "12 Casos",
+    "btn_fast_desc": "Evalúa los 6 pares espejo en los 6 ejes con orden espaciado y motor de confrontación.",
+    "btn_full_title": "Banco Completo",
+    "btn_full_badge": "20 Casos",
+    "btn_full_desc": "6 pares espejo, 8 casos individuales, 80 ramas de seguimiento y expediente completo de interrogatorio socrático.",
+    "btn_upload_json": "Cargar Paquete JSON Propio",
+    "privacy_note": "Tu sesión se procesa en tu navegador; al final puedes aportar voluntariamente contadores anónimos agregados (sin cuenta ni IP) para compararte con otros.",
+    "step_case": "Caso",
+    "step_followup": "Escena de Seguimiento",
+    "step_confrontation": "Confrontación de Coherencia",
+    "progress_completed": "Decisiones Completadas",
+    "confirm_btn": "Confirmar Decisión",
+    "select_hint": "Selecciona primero una opción y luego confirma tu decisión.",
+    "followup_kicker": "¿Y si ocurriera esto?",
+    "lock_banner_title": "Bloqueo de Escape Intermedio Activo",
+    "lock_banner_desc": "Elegiste la opción intermedia en 3 seguimientos consecutivos. En esta escena el centro está bloqueado; decide con claridad si sostienes tu principio o das un paso atrás.",
+    "locked_option_tag": "Deshabilitada por el Bloqueo",
+    "confrontation_kicker": "Confrontación de Par Espejo",
+    "confrontation_context_a": "Tu Decisión Anterior (Caso A)",
+    "confrontation_context_b": "Tu Decisión Reciente (Caso B)",
+    "confrontation_question": "¿Dónde está el límite real entre estas dos decisiones?",
+    "results_title": "Tu Interrogatorio Socrático",
+    "results_subtitle": "Ninguna caja que diga 'este es tu tipo'. En su lugar: las facturas concretas que firmaste en esta sesión, dónde dudaste o diste marcha atrás y evidencia histórica real frente a tus puntos ciegos.",
+    "section_axes": "9. Mapa de Equilibrio (Referencia Diagnóstica, No Etiqueta)",
+    "section_telemetry": "10. Telemetría de Psicología de Decisión",
+    "section_mirrors": "8. Pares Espejo: Mismo Principio, Distinto Contexto",
+    "section_synthesis": "Tus Síntesis de Confrontación",
+    "section_reading": "Pensadores que Fundamentan tus Decisiones",
+    "metric_fastest_axis": "Eje Más Rápido (Intuitivo)",
+    "metric_slowest_axis": "Mayor Vacilación (Conflicto Interno)",
+    "metric_resilience": "Tasa de Firmeza de Principios",
+    "metric_total_time": "Tiempo Activo Total de Decisión",
+    "metric_changes": "Cambios Previos a Confirmar",
+    "metric_speed_dist": "Distribución de Velocidad de Decisión",
+    "metric_hovers_secondary": "Recorrido de Opciones en Escritorio (Secundario)",
+    "metric_locks_triggered": "Bloqueos de Escape Activados",
+    "speed_fast": "Rápida (<8s)",
+    "speed_mid": "Equilibrada (8-20s)",
+    "speed_slow": "Reflexiva (>20s)",
+    "resilience_hold": "Resistió",
+    "resilience_mid": "Vía Media",
+    "resilience_retreat": "Retrocedió",
+    "mirror_aligned": "Coherencia de Principios",
+    "mirror_mild": "Flexibilidad Contextual Leve",
+    "mirror_tension": "Tensión Contextual (Confrontada)",
+    "mirror_col_a": "Caso A (Primera Mitad)",
+    "mirror_col_b": "Caso B (Segunda Mitad)",
+    "btn_copy_summary": "Copiar Notas del Interrogatorio",
+    "btn_export_json": "Descargar JSON de Telemetría",
+    "btn_restart": "Iniciar Nueva Sesión",
+    "copied_toast": "Resumen copiado al portapapeles.",
+    "upload_ok": "Paquete de datos personalizado cargado.",
+    "upload_err": "Archivo JSON no válido.",
+    "paused_badge": "Tiempo fuera de pestaña excluido",
+    "winsor_note": "Cada nodo se acota a 90 s en estadísticas; las pausas en otra pestaña no se contabilizan.",
+    "nav_home": "Inicio",
+    "nav_reset": "Reiniciar",
+    "reset_confirm_msg": "Se reiniciará tu sesión actual. ¿Continuar?",
+    "reset_confirm_yes": "Sí, Reiniciar",
+    "reset_confirm_no": "Cancelar",
+    "resume_title": "Continuar Donde Lo Dejé",
+    "resume_desc": "Se encontró una sesión sin terminar guardada en este dispositivo.",
+    "resume_btn": "Continuar",
+    "resume_discard": "Descartar",
+    "radar_title": "Mapa de Perfil en 6 Ejes",
+    "radar_hint": "El anillo exterior es +100%, el anillo discontinuo 0% y el centro -100%. Los porcentajes reflejan consistencia dentro de dilemas legítimos, nunca extremismo.",
+    "section_case_analyses": "Fuentes y Análisis de Casos (Desplegar / Ocultar)",
+    "sources_label": "Fuentes Verificadas",
+    "fu_summary_retreat": "Retrocedió en el seguimiento",
+    "fu_summary_mid": "Eligió vía media en el seguimiento",
+    "fu_summary_hold": "Sostuvo su principio en el seguimiento",
+    "conflict_note": "Índice de conflicto interno: tiempo activo + peso de cambios previos",
+    "scope_note": "Marco de Legitimidad: Ninguna opción en este laboratorio avala extremos radicales ni vulneraciones de derechos. Los resultados no son una etiqueta de identidad, sino una auditoría concreta de tus prioridades y puntos de ruptura en dilemas legítimos.",
+    "section_dialectic_brief": "1. Tu Huella Concreta en Esta Sesión",
+    "section_receipts": "2. Sin Escapatoria: Interrogatorio con Tus Propias Respuestas",
+    "section_trigger_matrix": "4. ¿Qué Tipo de Presión Quebró Tu Principio?",
+    "section_adversaries": "5. Contraejemplos Históricos Concretos (Steelman)",
+    "section_open_questions": "6. Tres Preguntas Concretas Sobre la Mesa",
+    "section_detroit": "7. ¿Qué Hicieron los Demás? (Espejo Comunitario)",
+    "card_hardest_line": "Tu Reflejo Más Rápido",
+    "card_deepest_tension": "Tu Conflicto Interno Más Duro",
+    "card_breaking_point": "La Presión Que Más Te Quebró",
+    "receipt_hesitation_title": "El Caso Donde Más Dudaste",
+    "receipt_retreat_title": "Un Momento Concreto Donde Diste Marcha Atrás",
+    "receipt_hold_title": "El Costo Más Duro Que Sostuviste",
+    "receipt_no_retreat": "No retrocediste explícitamente en ninguna escena de seguimiento. Hay dos posibilidades: o tus principios son realmente de acero, o pagar un costo en pantalla resulta mucho más fácil que pagarlo en la vida real.",
+    "receipt_no_hold": "No sostuviste tu decisión inicial hasta el final en ningún caso; en cuanto apareció el costo concreto, retrocediste o buscaste refugio en la vía media.",
+    "adversary_lead": "Nada de discursos abstractos de manual. Aquí tienes hechos históricos concretos dirigidos directamente a las decisiones que tomaste hoy:",
+    "adversary_cases_prefix": "Activado directamente por la postura que tomaste en",
+    "historical_case_label": "Registro Histórico / Empírico",
+    "open_q_lead": "Tres preguntas concretas moldeadas directamente por tus propias decisiones en esta sesión:",
+    "trigger_labels": {
+      "emsal_tuzagi": "Trampa de Precedente (Cuando el Poder Pasa a Otro)",
+      "bedel_yuzlesmesi": "Confrontación de Costo Directo (Pérdida Tangible)",
+      "cikis_ve_sapma": "Salida y Evasión (Resquicios / Fuga)",
+      "taraf_degisimi": "Cambio de Bando (Cuando Gobiernan Tus Opuestos)"
+    },
+    "trigger_empty": "Este tipo de presión no se activó en tu sesión.",
+    "detroit_desc": "Opcionalmente suma tus decisiones a contadores anónimos agregados y compara qué porcentaje eligió la misma opción y cuántos retrocedieron bajo presión.",
+    "detroit_demo_badge": "Esperando Servidor de Telemetría (Arquitectura Lista)",
+    "detroit_live_badge": "Datos Comunitarios Anónimos en Vivo",
+    "detroit_optin_title": "Unirse al Espejo Comunitario Anónimo (Opcional)",
+    "detroit_optin_note": "No se guardan cuentas ni direcciones IP; solo se incrementan en +1 los contadores agregados. Los datos demográficos son opcionales y solo se muestran grupos con 30 o más respuestas.",
+    "detroit_btn_submit": "Sumar Anónimamente y Comparar",
+    "detroit_submitted": "Contribución anónima registrada.",
+    "detroit_api_missing": "El servidor comunitario (Cloudflare Worker URL) aún no está conectado; mostrando tu flujo local. Al conectarlo, los porcentajes globales y demográficos aparecen automáticamente.",
+    "detroit_filter_all": "Todos los Participantes",
+    "detroit_min_n_note": "Este segmento aún tiene menos de 30 respuestas; se muestran los totales generales para evitar porcentajes engañosos.",
+    "detroit_you_picked": "Tu decisión",
+    "detroit_followup_stat": "Resultado del seguimiento",
+    "demo_country": "País / Región",
+    "demo_gender": "Género",
+    "demo_age": "Rango de Edad",
+    "demo_culture": "Trasfondo Cultural / Religioso (Opcional)",
+    "demo_skip": "Prefiero no decirlo",
+    "demo_countries": {
+      "TR": "Turquía",
+      "US": "Estados Unidos",
+      "EU": "Europa",
+      "UK": "Reino Unido",
+      "LATAM": "América Latina",
+      "MENA": "Oriente Medio / Áf. Norte",
+      "OTHER": "Otro"
+    },
+    "demo_genders": {
+      "F": "Mujer",
+      "M": "Hombre",
+      "O": "Otro"
+    },
+    "demo_ages": {
+      "18-24": "18-24",
+      "25-34": "25-34",
+      "35-49": "35-49",
+      "50+": "50+"
+    },
+    "demo_cultures": {
+      "MUSLIM": "Musulmán",
+      "CHRISTIAN": "Cristiano",
+      "SECULAR": "Secular / No religioso",
+      "OTHER": "Otro"
+    },
+    "section_organon": "3. Filtro Lógico (Auditoría Aristotélica Organon)",
+    "organon_lead": "Esta sección no evalúa tu orientación política, sino tu modo de razonar bajo principios de lógica clásica (Identidad, No Contradicción, Límite Conceptual y Revisión de Premisas).",
+    "org_noncontradiction": "No Contradicción frente a Límite Conceptual (Distinguo)",
+    "org_identity": "Principio de Identidad (¿Cambia la Regla si Cambia Quien Manda?)",
+    "org_modus_tollens": "Coherencia Premisa-Consecuencia (Modus Tollens)",
+    "org_epistemic": "Grado Epistémico (Intuición Rápida frente a Premisa Probada)",
+    "org_nc_clean": "En todos los pares espejo evitaste tomar direcciones opuestas sobre el mismo principio. Tu criterio se mantuvo estable entre contextos.",
+    "org_nc_distinguo": "Elegiste direcciones opuestas en pares espejo, pero en la confrontación trazaste una frontera conceptual explícita (distinguo). No es contradicción formal, sino acotación del alcance de la norma.",
+    "org_nc_contradiction": "Te dividiste en pares espejo y reconociste haber reaccionado de forma intuitiva en lugar de aplicar un criterio consistente. Aquí hay una contradicción real.",
+    "org_id_clean": "Incluso cuando el poder pasó a un rival o se abusó de tu precedente, sostuviste la misma regla. El principio de identidad se mantuvo.",
+    "org_id_special_pleading": "Cuando el poder pasó a tus oponentes o se usó tu precedente en contra, diste marcha atrás. Eso señala alegato especial: confías en quien gobierna, no en la regla.",
+    "org_id_na": "En esta sesión no se activaron presiones de precedente ni cambio de bando.",
+    "org_mt_universal": "Incluso ante costos severos sostuviste tu premisa inicial universal en la mayoría de los casos.",
+    "org_mt_qualified": "Cuando el costo aumentó, transformaste principios universales en excepciones estrechas y condicionadas (premisas particulares).",
+    "org_mt_revised": "Al enfrentar la consecuencia necesaria de tu decisión, retiraste con frecuencia la premisa inicial (Modus Tollens), señal de que el primer impulso fue más rápido que el cálculo del costo.",
+    "org_ep_fast": "Tus decisiones fueron rápidas e intuitivas (promedio menor a 8 s). La rapidez parece firmeza, pero a menudo descansa en supuestos no examinados.",
+    "org_ep_deliberate": "Tus decisiones mostraron deliberación activa, revisando opciones y midiendo costos antes de confirmar (escrutinio dialéctico).",
+    "org_ep_balanced": "Avanzaste rápido en ejes intuitivos y dudaste en los conflictivos, separando reflejos asentados de principios realmente disputados.",
+    "landing_lede": "Decide 12 dilemas breves con costos concretos; tarda unos 5 a 7 minutos y no requiere configuración.",
+    "more_label": "Más",
+    "resume_restart_btn": "Empezar de nuevo",
+    "overwrite_warn": "Una sesión nueva reemplaza la sesión guardada.",
+    "session_replaced_toast": "Nueva sesión iniciada; la sesión guardada anterior se eliminó.",
+    "upload_ok_warn": "Datos cargados; se omitió un par espejo incompleto.",
+    "acc_organon": "Auditoría socrática",
+    "acc_receipts": "Recibos concretos",
+    "acc_adversaries": "Contraejemplos históricos",
+    "acc_triggers": "Matriz de presión",
+    "acc_mirrors": "Todos los pares espejo",
+    "acc_detroit": "Espejo comunitario",
+    "acc_method": "Cómo se calcula",
+    "acc_sources": "Fuentes y análisis de casos",
+    "section_conflicts": "Contradicciones",
+    "results_lede_axis": "Tu inclinación más clara es {axis} ({pct}).",
+    "results_lede_resilience": "Mantuviste tu postura ante un costo concreto en el {rate}% de los seguimientos.",
+    "hero_kicker": "Laboratorio de Decisiones / 6 Ejes / 106 Nodos",
+    "hero_title_em": "factura",
+    "dial_label": "Dial de seis ejes. Arrastra o usa las flechas para girar por los seis ejes.",
+    "dial_hint": "Arrastra para girar",
+    "last_result_title": "Tu último resultado está guardado",
+    "last_result_desc": "La última sesión en este dispositivo está terminada. Vuelve a abrir tu interrogatorio o empieza una nueva sesión.",
+    "last_result_btn": "Ver tu último resultado"
+  },
+  "axes": {
+    "devlet_kapasitesi_vs_ozerklik": {
+      "name": "Capacidad Estatal y Autonomía Individual",
+      "pos": "Fuerte Intervención Pública",
+      "neg": "Autonomía Individual y Cívica"
+    },
+    "piyasa_vs_sosyal_koruma": {
+      "name": "Protección Social y Dinámica de Mercado",
+      "pos": "Protección Social y Redistribución",
+      "neg": "Mecanismo de Mercado y Libertad"
+    },
+    "kural_disiplini_vs_hakkaniyet": {
+      "name": "Disciplina Normativa y Equidad Situacional",
+      "pos": "Equidad Flexible y Contexto",
+      "neg": "Derecho Estricto y Disciplina Procesal"
+    },
+    "merkeziyet_vs_yerellik": {
+      "name": "Centralización y Autonomía Local",
+      "pos": "Uniformidad Central y Estándares",
+      "neg": "Autogobierno Local y Policentrismo"
+    },
+    "butunluk_vs_cogulculuk": {
+      "name": "Cohesión Social y Pluralismo",
+      "pos": "Orden Común y Cohesión",
+      "neg": "Pluralismo y Derecho a la Diferencia"
+    },
+    "kuresel_aciklik_vs_egemenlik": {
+      "name": "Soberanía Nacional y Apertura Global",
+      "pos": "Soberanía Estratégica y Protección",
+      "neg": "Integración Global y Apertura"
+    }
+  },
+  "domains": {
+    "yargi_ve_kriz": "Justicia y Gestión de Crisis",
+    "ifade_ve_duzen": "Libertad de Expresión y Orden Público",
+    "yerel_yonetim": "Gobierno Local y Recursos",
+    "egitim_ve_kultur": "Educación, Cultura y Espacio Público",
+    "ekonomi_ve_barinma": "Economía, Trabajo y Vivienda",
+    "iklim_ve_enerji": "Clima y Transición Energética",
+    "dis_politika_ve_goc": "Comercio, Fronteras y Migración",
+    "teknoloji_ve_mahremiyet": "Tecnología, Datos y Privacidad"
+  },
+  "cases": {
+    "vaka_01": {
+      "title": "Compuerta de Emergencia Sin Licitación en Noche de Inundación",
+      "vignette": "Tras lluvias torrenciales aparecen grietas profundas en el antiguo dique que protege una ciudad de cuarenta mil habitantes. Los ingenieros informan que si en 48 horas no se refuerza el terraplén y se abre un canal de alivio, los barrios bajos quedarán sumergidos. Sin embargo, la ley de contratación pública, expropiación y permisos ambientales exige al menos tres semanas incluso por vía urgente, y el canal debe atravesar las tierras tituladas de dos agricultores. Como titular del gobierno municipal no tienes facultad legal para meter maquinaria sin autorización judicial ni licitación, pero si das una orden de hecho las cuadrillas comenzarán esta misma noche.",
+      "mirror_principle": "Si el procedimiento legal escrito y los límites de propiedad o jurisdicción pueden flexibilizarse por orden ejecutiva ante una necesidad pública urgente y la prevención de daños graves (maslahah/istihsan).",
+      "result_insight": "Este caso mide si priorizas la fidelidad al procedimiento jurídico escrito o la iniciativa excepcional de equidad ejecutiva cuando peligran vidas humanas. Al compararlo con el caso espejo sobre expresión y orden público, muestra en qué ámbito estás más dispuesto a flexibilizar las reglas formales.",
+      "options": {
+        "A": "Emitir una orden de hecho a medianoche para abrir el canal, indemnizar después a los agricultores por encima del valor de mercado con presupuesto municipal y asumir el riesgo de una investigación por abuso de autoridad.",
+        "B": "No intervenir sobre propiedad privada sin orden judicial ni permiso legal; evacuar los barrios bajos con policía y voluntarios y dejar los daños materiales a los seguros y fondos de desastre.",
+        "C": "Intentar firmar esta noche ante notario una servidumbre de urgencia con alta compensación; si los agricultores se niegan, cancelar el canal y defender la ciudad solo con sacos de arena.",
+        "D": "No decidir en solitario y convocar de urgencia al concejo municipal, al colegio de abogados y a la cámara agraria para emitir un acta conjunta de intervención, compartiendo legitimidad aunque las 12 horas perdidas aumenten el riesgo."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Otro Gobernante Usa Tu Precedente?",
+          "prompt": "Seis meses después, un alcalde vecino en quien no confías cita tu orden de aquella noche como precedente y derriba sin orden judicial el jardín histórico de una fundación alegando una 'crisis urgente de tráfico'. ¿Sigues defendiendo que el ejecutivo pueda saltar el procedimiento por urgencia?",
+          "options": {
+            "1": "Sí, la autoridad local debe poder asumir responsabilidad en una crisis y rendir cuentas después ante los tribunales; no bloquearía la regla por completo.",
+            "2": "Promovería una excepción legal muy estrecha limitada a desastres naturales con riesgo vital, aunque las disputas sobre qué constituye un desastre puedan retrasar futuras emergencias.",
+            "3": "Doy marcha atrás; una vez abierta la puerta de la excepción se abusa de ella, así que prohibiría toda intervención sin autorización judicial."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Muere un Vecino Durante la Evacuación Nocturna?",
+          "prompt": "Al no entrar en las dos fincas, el barrio bajo se inundó y un vecino mayor falleció en el caos de la evacuación nocturna. A la mañana siguiente las familias se congregan frente al municipio acusándote de sacrificar una vida por dos escrituras. ¿Sostienes la misma decisión?",
+          "options": {
+            "1": "Sí, es una tragedia dolorosa, pero si el Estado de derecho se rompe en las crisis, al día siguiente ni la propiedad ni los derechos de nadie quedan a salvo.",
+            "2": "Impulsaría incorporar a la ley un mecanismo de aprobación judicial de guardia en 4 horas, aunque los fallos apresurados con prueba incompleta debiliten la seguridad de la propiedad.",
+            "3": "Me equivoqué; cuando la vida humana corre peligro directo a esta escala, había que superar el trámite escrito y abrir el canal."
+          }
+        },
+        "C": {
+          "title": "¿Y Si un Agricultor Aprovecha la Crisis para Exigir un Precio Abusivo?",
+          "prompt": "En la mesa notarial de medianoche, sabiendo que el agua sube, uno de los agricultores exige veinte veces el valor real de su parcela, casi todo el presupuesto anual del municipio. Si no hay acuerdo, no habrá canal.",
+          "options": {
+            "1": "No entro en propiedad ajena sin consentimiento ni pago una cifra extorsiva; haremos lo posible con sacos de arena y evacuación.",
+            "2": "Rechazo la suma abusiva pero levanto un acta de requisición temporal forzosa según tasación independiente y abro el canal, sabiendo que esto traerá años de litigios e inseguridad patrimonial.",
+            "3": "No cedo al oportunismo en una emergencia; cierro la negociación de inmediato y ordeno la intervención de hecho por interés público."
+          }
+        },
+        "D": {
+          "title": "¿Y Si la Mesa Conjunta Se Fractura Tras 12 Horas?",
+          "prompt": "El concejo municipal, el colegio de abogados y la cámara agraria debaten hasta el amanecer, pero por temor a responsabilidad penal los representantes se niegan a firmar el acta conjunta. El agua sube y solo quedan 18 horas.",
+          "options": {
+            "1": "La legitimidad proviene de la voluntad colectiva; si las instituciones no firman, no cruzaré la ley en solitario y activaré la evacuación.",
+            "2": "Aun sin firmas, publico las actas de la reunión y ejerzo autoridad limitada para abrir un canal mínimo temporal, aunque ese cauce reducido pueda no frenar la crecida y mantenga mi riesgo penal.",
+            "3": "Cuando la deliberación se bloquea debe actuar el liderazgo; cierro la mesa, asumo toda la responsabilidad personal y envío las excavadoras."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "John Locke",
+          "work": "Segundo Tratado sobre el Gobierno Civil",
+          "tension": "Uso de la prerrogativa ejecutiva por el bien público cuando la aplicación rígida de la ley impediría derribar una casa inocente para frenar un incendio."
+        },
+        {
+          "author": "Mohammad Akram Nadwi (Abu Hanifa)",
+          "work": "Abu Hanifa: Su Vida, Método Jurídico y Legado",
+          "tension": "Recurso a la equidad jurídica (istihsan) para preservar el fin general del derecho cuando la analogía estricta causa una injusticia o un daño grave."
+        },
+        {
+          "author": "Hamilton, Madison y Jay",
+          "work": "El Federalista",
+          "tension": "Principio de separación de poderes según el cual ningún órgano puede asumir de hecho la competencia constitucional de otro invocando urgencia."
+        }
+      ]
+    },
+    "vaka_02": {
+      "title": "Restricción Informativa Sin Orden Judicial en Noche de Pánico",
+      "vignette": "En una ciudad mediana se viralizan en redes sociales audios no verificados que afirman que un banco local está al borde de la quiebra. Se forman largas filas frente a las sucursales; la dirección del banco informa que su liquidez es sólida, pero que a este ritmo la apertura matinal de los mercados detonará quiebras en cadena. La fiscalía y el juzgado de guardia competente necesitan al menos 24 horas para examinar las pruebas. Como titular de la autoridad de telecomunicaciones tienes capacidad técnica para ralentizar temporalmente las redes informativas locales y redes sociales sin esperar una orden judicial.",
+      "mirror_principle": "Si el procedimiento legal escrito y los límites de propiedad o jurisdicción pueden flexibilizarse por orden ejecutiva ante una necesidad pública urgente y la prevención de daños graves (maslahah/istihsan).",
+      "result_insight": "Si aceptaste flexibilizar el procedimiento escrito durante la inundación pero lo rechazaste aquí, o a la inversa, ves cómo cambia tu umbral entre emergencias físicas y libertad comunicativa. Mantener la misma postura en ambos casos refleja un reflejo jurídico consistente incluso bajo presión.",
+      "options": {
+        "A": "Imponer una restricción administrativa de acceso durante 12 horas para evitar el colapso financiero matinal y someter la medida a control judicial al día siguiente, asumiendo el riesgo de sentar un precedente de censura ejecutiva.",
+        "B": "No tocar ningún medio ni red sin orden judicial; limitarse a una garantía oficial de liquidez del banco central y asumir una posible quiebra por pánico como el costo de proteger la libertad de expresión y el debido proceso.",
+        "C": "Dejar las redes abiertas, pero imponer al banco un tope diario de retiro en efectivo y una pausa temporal de operaciones, interviniendo en la mecánica financiera en lugar del flujo informativo.",
+        "D": "Evitar bloqueos de acceso y convocar a grandes plataformas y periodistas locales a una sesión urgente de verificación solicitando etiquetado voluntario, evitando arbitrariedad administrativa aunque la difusión no se detenga del todo."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Esa Misma Facultad Se Usa en una Noche Electoral?",
+          "prompt": "Al año siguiente, en una noche electoral decisiva, el ejecutivo de turno invoca exactamente el mecanismo administrativo que instauraste para ralentizar medios independientes durante 12 horas alegando 'pánico en las urnas'. ¿Sigues defendiendo la restricción sin orden judicial?",
+          "options": {
+            "1": "Sí, en momentos extremos como colapso financiero o disturbios graves no puede suprimirse por completo un freno ejecutivo de emergencia; los tribunales deben sancionar el abuso después.",
+            "2": "Desvincularía la facultad de contenidos políticos exigiendo doble firma del Banco Central y del tribunal supremo, aunque la demora de coordinación nocturna pueda volver ineficaz la respuesta.",
+            "3": "Me equivoqué; todo botón de censura en manos del ejecutivo acaba politizándose, así que prohibiría rotundamente tocar la red sin orden judicial."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Se Demuestra que los Audios Eran Falsos y el Banco Quiebra?",
+          "prompt": "Al abrir los mercados el pánico resulta imparable, el banco quiebra y quedan congelados los ahorros de cuarenta mil comerciantes y jubilados. Una semana después se prueba que los audios fueron creados con inteligencia artificial por especuladores extranjeros. ¿Volverías a abstenerte?",
+          "options": {
+            "1": "Sí, es un costo durísimo, pero otorgar poder de bloqueo sin orden judicial dejaría rehén a largo plazo el derecho de toda la sociedad a informarse.",
+            "2": "Seguiría sin tocar la red, pero obligaría al Banco Central a activar automáticamente un cortocircuito de 24 horas y garantía total de depósitos, imponiendo al erario un costo masivo de liquidez e inflación.",
+            "3": "Esperar sin actuar ante un sabotaje digital organizado de esta escala sería ingenuo; acepto un freno temporal frente a difusiones de crisis probadamente fabricadas."
+          }
+        },
+        "C": {
+          "title": "¿Y Si el Tope de Retiros Contagia el Pánico a Otros Bancos?",
+          "prompt": "Tu tope diario de efectivo se viraliza en redes como 'el Estado confisca los ahorros', y de inmediato se forman largas filas frente a otros tres bancos solventes de la ciudad.",
+          "options": {
+            "1": "Sigo sin tocar la libertad informativa; respaldo con transparencia la medida financiera mediante un escudo temporal de liquidez para todo el sistema bancario.",
+            "2": "Levanto el tope de inmediato e inyecto liquidez ilimitada desde el Banco Central para apagar el pánico en el mercado, aunque esa emisión de urgencia avive la inflación y recaiga sobre los contribuyentes.",
+            "3": "Si las salvaguardas financieras no bastan, me veo obligado a frenar temporalmente la difusión falsa sin esperar a un tribunal."
+          }
+        },
+        "D": {
+          "title": "¿Y Si las Grandes Plataformas Rechazan la Sesión de Verificación?",
+          "prompt": "Dos plataformas globales rechazan participar alegando que no etiquetan contenido sin orden judicial formal; los audios no verificados siguen compartiéndose cien mil veces por hora.",
+          "options": {
+            "1": "Tampoco cruzo el límite legal; contrarresto el pánico con radiodifusión pública transparente, alertas SMS y periodismo local.",
+            "2": "Propongo una ley de etiquetado rápido resuelto en 2 horas por un juzgado de guardia solo para pánicos financieros, aunque el examen judicial acelerado aumente el margen de error y cause choques legales con las plataformas.",
+            "3": "La irresponsabilidad de plataformas extranjeras no puede hundir una ciudad; aplico una reducción temporal de ancho de banda sin esperar el trámite judicial."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Al-Mawardi",
+          "work": "Las Ordenanzas de Gobierno (Al-Ahkam al-Sultaniyyah)",
+          "tension": "Independencia judicial frente a presiones del ejecutivo y redes de interés como condición básica de la seguridad jurídica."
+        },
+        {
+          "author": "Estudio Académico de Historia Jurídica",
+          "work": "Sabios y Autoridad Política en la Historia Jurídica Islámica: El Caso de Abu Hanifa",
+          "tension": "Preservación de la autonomía del derecho y de la conciencia ante actos arbitrarios de la autoridad política."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Sobre la Libertad",
+          "tension": "Erosión de la búsqueda de verdad y de la capacidad de control social cuando la autoridad uniforma el flujo informativo."
+        }
+      ]
+    },
+    "vaka_03": {
+      "title": "Turnos Ancestrales de Agua en un Valle Árido",
+      "vignette": "En un valle agrícola compartido por siete pueblos, el riego se reparte desde hace ochenta años sin contratos escritos mediante turnos tradicionales fijados por concejos aldeanos y comités consuetudinarios de agua. Tras tres años de sequía, la gran ciudad río abajo sufre cortes de agua potable, mientras los pequeños agricultores denuncian que los grandes propietarios tuercen los turnos en su favor. La autoridad nacional de agua y agricultura quiere instalar medidores digitales en todos los pozos y gestionar cuotas desde el centro; los delegados locales sostienen que un software en la capital no conoce la humedad del suelo ni el microclima.",
+      "mirror_principle": "El equilibrio entre la autonomía local y la costumbre práctica viva (metis / amal) frente a la igualdad centralizada, la supervisión y el estándar uniforme.",
+      "result_insight": "Este escenario mide si en la gestión de recursos naturales confías más en estándares centrales y transparencia o en el conocimiento práctico local y las comunidades autogobernadas. Comparado con el caso del currículo escolar, muestra si tu preferencia por lo local varía entre recursos materiales y ámbitos culturales.",
+      "options": {
+        "A": "Desplegar directamente los medidores digitales y el sistema nacional de cuotas de la autoridad central, rompiendo el dominio arbitrario de los poderosos locales y asegurando el agua potable de la ciudad.",
+        "B": "Confiar la gestión hídrica a una junta elegida por los siete pueblos, limitando a la administración central a verificar únicamente el caudal mínimo anual que sale del valle.",
+        "C": "Entregar a cada agricultor certificados anuales negociables de derecho de agua para que quienes riegan con mayor eficiencia vendan sus excedentes y el precio reduzca el desperdicio.",
+        "D": "Conservar los turnos tradicionales, pero exigir a cada pueblo publicar de forma transparente su lista de reparto y conceder a los pequeños agricultores acceso a un arbitraje independiente."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si el Software Central Seca la Primera Cosecha de Verano?",
+          "prompt": "El software nacional de cuotas no contempla una ola de calor repentina ni el suelo arenoso de dos pueblos; la solicitud de riego extra queda diez días trabada en la burocracia y se pierde la mitad de los frutales del valle.",
+          "options": {
+            "1": "En el primer año puede haber errores de calibración; actualizo el software con sensores locales, pero no renuncio al control central.",
+            "2": "Mantengo la cuota anual total en el centro y delego el calendario semanal a operadores locales, aunque la competencia dividida fomenta que ambos niveles se culpen en las crisis.",
+            "3": "La tierra no se gobierna con fórmulas a distancia; cancelo la cuota central y devuelvo el manejo del agua a la junta del valle."
+          }
+        },
+        "B": {
+          "title": "¿Y Si los Grandes Propietarios Capturan la Junta Elegida?",
+          "prompt": "En las elecciones de la junta hídrica de los siete pueblos ganan los tres mayores terratenientes y sus allegados. En dos años la cuota de los pequeños agricultores cae un veinticinco por ciento y las quejas vuelven al inicio.",
+          "options": {
+            "1": "La democracia local madura desde adentro; espero a que los pequeños agricultores se organicen para cambiar la directiva en la próxima elección sin imponer una administración temporal central.",
+            "2": "No disuelvo la junta, pero impongo cuotas fijas de representación para pequeños agricultores y publicación obligatoria de datos, lo que vuelve lentas las decisiones y deja resquicios para burlar las cuotas.",
+            "3": "Si el monopolio de influencia local se reproduce sin freno, la autonomía no garantiza justicia; paso el reparto directamente a la cuota nacional central."
+          }
+        },
+        "C": {
+          "title": "¿Y Si una Gran Embotelladora Compra la Mitad de los Derechos de Agua?",
+          "prompt": "El mercado reduce el desperdicio, pero los pequeños agricultores endeudados venden sus certificados a una enorme empresa nacional de bebidas y agroindustria. Hoy la mitad del agua del valle pertenece a una sola firma y la agricultura local agoniza.",
+          "options": {
+            "1": "El comercio de certificados llevó el agua a su uso de mayor valor económico; no interfiero en la venta de propiedad y considero natural que los agricultores pasen a otros sectores.",
+            "2": "Mantengo el mercado pero fijo un límite antimonopolio del diez por ciento por comprador, aunque vigilar sociedades pantalla exige una burocracia pesada.",
+            "3": "El agua no es una mercancía ordinaria; cancelo los certificados negociables y devuelvo el recurso a la gestión pública y local."
+          }
+        },
+        "D": {
+          "title": "¿Y Si la Ciudad Río Abajo Se Queda Sin Agua en una Sequía Extrema?",
+          "prompt": "El reparto transparente trae paz entre los pueblos, pero durante un verano de sequía extrema consumen todo el caudal para salvar sus cultivos y dejan sin agua potable durante tres semanas a medio millón de habitantes río abajo.",
+          "options": {
+            "1": "No confisco por la fuerza el agua agrícola que sostiene a los pueblos; la ciudad debe asegurar su suministro con nuevos embalses y reciclaje.",
+            "2": "Conservo los turnos en años normales pero impongo un caudal mínimo obligatorio para consumo urbano en alerta de sequía, lo que quema las cosechas en pleno estiaje y desata fuerte resistencia rural.",
+            "3": "Una crisis de cuenca no puede gestionarse solo con costumbres aldeanas; integro toda el agua en un plan nacional centralizado de cuenca."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "James C. Scott",
+          "work": "Viendo Como un Estado",
+          "tension": "Cómo las fórmulas administrativas centralizadas y uniformes fracasan al sustituir el conocimiento práctico local (metis) sobre el terreno."
+        },
+        {
+          "author": "Malik ibn Anas",
+          "work": "Al-Muwatta",
+          "tension": "El principio de no retener el agua excedente y la tradición de reparto equitativo basado en la vecindad y la costumbre local."
+        },
+        {
+          "author": "Elinor Ostrom",
+          "work": "Más Allá de los Mercados y los Estados: Gobernanza Policéntrica",
+          "tension": "Gestión de recursos de uso común mediante normas locales y cooperación policéntrica sin monopolio estatal puro ni privatización total."
+        }
+      ]
+    },
+    "vaka_04": {
+      "title": "Cuota de Currículo Local en Escuelas Públicas",
+      "vignette": "En un país con regiones cultural y socioeconómicamente diversas, la autoridad nacional de educación debate transferir el treinta por ciento de los contenidos de historia, formación cívica y cultura optativa en secundaria a consejos educativos regionales y asociaciones de familias. Sus defensores sostienen que reforzará el vínculo del alumnado con su entorno e impulsará la innovación pedagógica; sus críticos advierten que debilitará los estándares científicos, la ciudadanía común y ampliará la brecha regional en los exámenes nacionales.",
+      "mirror_principle": "El equilibrio entre la autonomía local y la costumbre práctica viva (metis / amal) frente a la igualdad centralizada, la supervisión y el estándar uniforme.",
+      "result_insight": "Si defendiste la autonomía local en el valle del agua pero pediste uniformidad central en la educación, o a la inversa, queda claro si apoyas lo local por eficiencia técnica o por pluralismo cultural. Este cruce muestra en qué ámbito pesa más tu preocupación por la cohesión común.",
+      "options": {
+        "A": "Mantener un currículo nacional uniforme en todo el país, priorizando que cada joven reciba la misma base científica y cívica por encima de la diversidad regional.",
+        "B": "Aprobar la autonomía del treinta por ciento local, conservando un núcleo central de matemáticas y ciencias mientras historia y cultura quedan en manos de consejos regionales.",
+        "C": "No otorgar la decisión ni a la autoridad educativa central ni a los consejos regionales; entregar vales educativos públicos para que cada familia elija libremente entre escuelas acreditadas con distintos currículos.",
+        "D": "Permitir materias optativas locales, pero establecer un marco constitucional vinculante por debajo del cual ninguna región pueda caer en derechos fundamentales, pensamiento crítico y método científico."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si un Gobierno Opuesto a Tu Visión Reescribe el Currículo Central?",
+          "prompt": "Cuatro años después gana las elecciones un movimiento político opuesto por completo a tus valores y a tu concepción de la ciencia y la historia, y reescribe el currículo nacional según su línea ideológica. ¿Sigues defendiendo un único centro para todas las escuelas?",
+          "options": {
+            "1": "Sí, la solución no es fragmentar el currículo, sino blindar el currículo central con garantías constitucionales y consejos académicos independientes.",
+            "2": "Reduzco el núcleo central únicamente a matemáticas, ciencias y lengua dejando historia y cultura como optativas, aunque esta división debilita el lenguaje cívico común y no resuelve la disputa por los exámenes.",
+            "3": "Concentrar tanto poder en un solo centro resultó peligroso; paso a apoyar una autonomía curricular real para familias y consejos locales."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Dos Consejos Regionales Retiran Ciencia Básica e Igualdad?",
+          "prompt": "Dos años después de la transferencia, dos consejos regionales ceden a sus mayorías locales y excluyen la biología evolutiva y la historia de los derechos de las mujeres; las familias minoritarias temen por el futuro de sus hijos.",
+          "options": {
+            "1": "La autonomía local a veces produce resultados que no compartimos; en lugar de prohibiciones centrales, espero a que la sociedad civil y las familias de esas regiones equilibren el debate.",
+            "2": "Mantengo la autonomía pero añado un piso constitucional vinculante de estándares científicos y derechos humanos, aunque interpretar ese piso genere litigios anuales y bloqueo burocrático.",
+            "3": "El derecho fundamental a la educación no puede quedar a merced de mayorías locales; restablezco un currículo plenamente centralizado y uniforme."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Vales Educativos Fragmentan la Sociedad en Guetos de Clase e Ideología?",
+          "prompt": "Cinco años después de instaurar los vales, cada grupo ideológico y socioeconómico se encierra en sus propias escuelas privadas; los jóvenes de distintos orígenes ya no coinciden en las aulas y las escuelas públicas de barrios modestos pierden a sus mejores docentes.",
+          "options": {
+            "1": "La libertad de las familias para elegir la mejor escuela para sus hijos vale más que mantenerlos por la fuerza en escuelas estatales ineficientes.",
+            "2": "Mantengo los vales pero duplico su valor para familias de bajos ingresos e impongo cuotas de mezcla socioeconómica, lo que encarece el presupuesto público y lleva a escuelas privadas a eludir la cuota con filtros indirectos.",
+            "3": "Cuando la educación se mercantiliza se fractura la ciudadanía común; elimino los vales y concentro todos los recursos en fortalecer las escuelas públicas."
+          }
+        },
+        "D": {
+          "title": "¿Y Si la Interpretación del 'Marco Constitucional' Desata una Crisis Judicial?",
+          "prompt": "Inspectores educativos nacionales vetan cursos de historia local de tres regiones por considerarlos 'contrarios al marco constitucional'; las regiones demandan al centro acusándolo de usar el marco como excusa para vaciar la autonomía.",
+          "options": {
+            "1": "No dejo el conflicto en manos de la política; sostengo los límites del marco mediante jurisprudencia vinculante de un alto tribunal independiente y un panel académico.",
+            "2": "Reduzco el marco solo a prohibir violencia y discriminación manifiestas dejando las zonas grises a consejos locales, aunque eso implique tolerar menor rigor científico en algunas regiones.",
+            "3": "La guerra judicial permanente paraliza la educación; revoco la transferencia curricular local y vuelvo a un currículo nacional uniforme."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Ibn Jaldún",
+          "work": "La Muqaddimah (Introducción a la Historia)",
+          "tension": "La vida compartida y los valores comunes como vínculo de solidaridad social (asabiyyah) y estabilidad política."
+        },
+        {
+          "author": "Estudio Histórico Académico",
+          "work": "Autoridad Estatal y Autonomía Intelectual Tras la Mihnah: Ahmad ibn Hanbal",
+          "tension": "Límites de conciencia, razón y autonomía cívica frente a los intentos estatales de imponer una única ideología oficial."
+        },
+        {
+          "author": "Friedrich A. Hayek",
+          "work": "Camino de Servidumbre",
+          "tension": "El peligro de que un plan central único o la imposición de valores comunes genere intolerancia hacia el pensamiento disidente."
+        }
+      ]
+    },
+    "vaka_05": {
+      "title": "Olas de Inteligencia Artificial y Automatización en una Ciudad Portuaria",
+      "vignette": "En una gran ciudad industrial y portuaria orientada a la exportación, las empresas logísticas solicitan permiso para implantar grúas autónomas, robots de almacén y gestión aduanera con inteligencia artificial. En cinco años esta transformación abaratará un veinte por ciento los precios al consumidor y elevará la competitividad global, pero eliminará el dieciocho por ciento de los empleos actuales de almacén, transporte y planificación intermedia en tres años. La ciudad y la conducción económica deben decidir el ritmo y quién asume el costo de esta transición.",
+      "mirror_principle": null,
+      "result_insight": "Este caso muestra en qué mecanismo institucional confías ante la tensión clásica entre productividad tecnológica y protección laboral. Encargar la automatización al ritmo del mercado, a la redistribución o a la cogestión pública define directamente tu eje económico.",
+      "options": {
+        "A": "No restringir la automatización; destinar la mayor recaudación corporativa derivada de la productividad a financiar dos años de ingreso portátil y reconversión laboral gratuita para quienes pierdan su empleo.",
+        "B": "Aplicar un impuesto progresivo a cada sistema autónomo que genere despidos y exigir la aprobación vinculante de los sindicatos sobre el calendario de despliegue tecnológico.",
+        "C": "No dejar la infraestructura portuaria autónoma exclusivamente en manos privadas; constituir una participación pública municipal y repartir parte de los beneficios de la automatización como dividendo ciudadano.",
+        "D": "No imponer impuestos ni vetos a la transición; mantener flexible el mercado laboral confiando en que una logística más barata y mayores exportaciones abrirán nuevos sectores de servicios."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si la Mayoría de los Trabajadores Mayores de 45 Años No Consigue Recolocarse?",
+          "prompt": "Dos años después la automatización eleva las ganancias como se previó, pero el sesenta por ciento de los conductores y operarios mayores de 45 años no logra emplearse tras cursos técnicos y su ingreso de transición está por vencer.",
+          "options": {
+            "1": "Frenar la tecnología no es la salida; prolongo el apoyo de ingresos y abro programas de transición en cuidados locales, medio ambiente y servicios cívicos.",
+            "2": "Exijo a las empresas aportar a un fondo de jubilación anticipada para mayores y escalonar el despliegue, aunque esto encarece la inversión urbana y frena la llegada de nueva tecnología.",
+            "3": "La capacitación no compensa la fractura social de un cambio tan veloz; impongo cuotas directas de ritmo e impuestos a las próximas olas de automatización."
+          }
+        },
+        "B": {
+          "title": "¿Y Si las Navieras Globales Se Mudan al Puerto Autónomo del País Vecino?",
+          "prompt": "El impuesto a la automatización y el veto sindical retrasan cinco años la modernización; las navieras globales migran al puerto autónomo más rápido y barato del país vecino. Las exportaciones caen un treinta por ciento y peligra la mitad del empleo portuario.",
+          "options": {
+            "1": "No dejaré que la competencia global aplaste el trabajo sin reglas; redirijo el comercio nacional hacia nuestro puerto mediante aranceles e incentivos nacionales al transporte marítimo y portuario.",
+            "2": "Elimino el veto sindical y propongo un pacto conjunto de modernización con reparto de utilidades, aunque negociar fórmulas complejas retrasa la inversión y no salva todos los puestos.",
+            "3": "Si perdemos competitividad tampoco quedan empleos que proteger; derogo el impuesto a la automatización y modernizo el puerto de inmediato."
+          }
+        },
+        "C": {
+          "title": "¿Y Si la Participación Pública Se Politiza y Genera Pérdidas?",
+          "prompt": "En tres años el clientelismo político y las licitaciones lentas disparan los costos de mantenimiento de la empresa portuaria municipal; no queda dividendo alguno y el déficit se cubre con el presupuesto local.",
+          "options": {
+            "1": "El problema no es la propiedad pública sino la gobernanza; separo la entidad de la política municipal y la transformo en un fideicomiso público independiente con auditoría externa y participación laboral.",
+            "2": "Cedo la operación a un gestor privado bajo contrato por desempeño manteniendo la propiedad municipal, aunque el choque entre rentabilidad privada y empleo local puede encarecer las tarifas.",
+            "3": "El sector público no logra operar tecnología de punta con eficiencia; vendo la participación municipal y vuelvo a recaudar impuestos ordinarios y protección social."
+          }
+        },
+        "D": {
+          "title": "¿Y Si Estallan el Deterioro Social y la Radicalización en los Barrios Afectados?",
+          "prompt": "Tres años después las exportaciones marcan récord, pero en dos distritos de antiguos trabajadores portuarios el desempleo crónico alcanza el treinta por ciento, muchas familias no pueden pagar el alquiler y las protestas callejeras se endurecen.",
+          "options": {
+            "1": "Toda revolución industrial trae transiciones dolorosas; en lugar de intervenir en el mercado, abro aún más facilidades a nuevos emprendimientos para que el empleo se recupere por sí solo.",
+            "2": "Mantengo libre la automatización pero destino un gravamen especial de las ganancias portuarias a ingresos portátiles y reconversión en esos dos distritos, aunque el recargo pueda ahuyentar algunas navieras.",
+            "3": "Cuando el crecimiento se concentra solo en el capital la sociedad se rompe; establezco impuestos adicionales a grandes empresas y una sólida red de protección social."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoglu",
+          "work": "Instituciones, Tecnología y Prosperidad (Discurso Nobel)",
+          "tension": "Cómo las decisiones institucionales determinan si la tecnología solo comprime salarios o complementa el trabajo humano."
+        },
+        {
+          "author": "Karl Marx",
+          "work": "El Capital, Tomo I",
+          "tension": "Cómo la mecanización organizada convierte el trabajo humano en apéndice de un aparato productivo objetivo y debilita su poder de negociación."
+        },
+        {
+          "author": "Ibn Taymiyya",
+          "work": "Deberes Públicos en el Islam: La Institución de la Hisbah",
+          "tension": "Supervisión pública que resguarda a compradores y vendedores en el mercado e intervención justa contra la concentración monopólica."
+        }
+      ]
+    },
+    "vaka_06": {
+      "title": "Impuesto al Carbono y Transición Justa en una Cuenca Carbonífera",
+      "vignette": "En una cuenca carbonífera de la que dependen cuarenta mil mineros y comercios auxiliares, tres grandes centrales térmicas aportan una parte decisiva de la electricidad nacional. La autoridad nacional de ambiente y energía proyecta cerrarlas en cinco años e implantar un alto impuesto al carbono para cumplir metas climáticas internacionales y reducir enfermedades respiratorias. El cierre rápido sumirá a las localidades de la cuenca en desempleo severo y éxodo; aplazarlo quince años disparará tanto el gasto sanitario como los aranceles climáticos en frontera sobre las exportaciones.",
+      "mirror_principle": null,
+      "result_insight": "Este caso mide si confías en la voluntad central, el precio de mercado o el ritmo local cuando un bien público de largo plazo como la transición climática choca frontalmente con el sustento regional.",
+      "options": {
+        "A": "Promulgar de inmediato un impuesto al carbono elevado y creciente por ley central y ordenar el cierre definitivo de las centrales en cinco años, priorizando las metas climáticas y la salud pública sobre el impacto económico regional.",
+        "B": "Cerrar las centrales en cinco años pero concentrar toda la recaudación del impuesto al carbono en un fondo central de transición justa que garantice diez años de salario a los mineros y levante nuevas plantas industriales públicas, asumiendo un mayor déficit fiscal.",
+        "C": "No imponer un calendario central de cierre y permitir que municipios y sindicatos de la cuenca organicen su propia transición en doce años, asumiendo el retraso climático y aranceles adicionales en el comercio exterior.",
+        "D": "No cerrar las centrales por decreto y recurrir únicamente a un precio de mercado al carbono junto con créditos fiscales para energías limpias, aceptando que la contaminación continúe indefinidamente según la rentabilidad del mercado."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Tres Localidades de la Cuenca Se Convierten en Pueblos Fantasma en Dos Años?",
+          "prompt": "Al anunciarse el cierre definitivo, los bancos cortan el crédito al comercio local, las viviendas pierden la mitad de su valor, quince mil familias empiezan a irse y los mineros bloquean la autopista.",
+          "options": {
+            "1": "Aunque la transición sea dolorosa, no me aparto de las metas climáticas y sanitarias; mantengo el calendario y otorgo solo ayudas limitadas de alquiler para quienes se trasladen.",
+            "2": "Extiendo el cierre de cinco a ocho años y declaro una exención fiscal especial para la cuenca, aunque ese aplazamiento incumple las metas de emisiones y genera una fuerte merma recaudatoria.",
+            "3": "No se puede hacer una transición verde empujando a toda una región al colapso social; revoco el calendario central y dejo la decisión al consejo local de la cuenca."
+          }
+        },
+        "B": {
+          "title": "¿Y Si las Plantas Públicas Dan Pérdidas y Encarecen la Luz en Todo el País?",
+          "prompt": "En tres años las plantas industriales creadas por el fondo de transición justa no alcanzan el rendimiento esperado; cubrir los diez años de salarios y el déficit exige un recargo eléctrico del quince por ciento a todos los hogares del país.",
+          "options": {
+            "1": "El costo de una transición justa no puede recaer solo sobre cuarenta mil mineros; distribuyo el recargo eléctrico en todo el país y sostengo las plantas públicas.",
+            "2": "Cierro las plantas públicas deficitarias y limito la garantía salarial a cinco años, lo que provoca duros conflictos sindicales y deja sin respaldo temprano a cientos de trabajadores.",
+            "3": "Industrializar desde el Estado impone una carga fiscal excesiva a toda la sociedad; disuelvo el fondo público y dejo la transición al precio de mercado al carbono."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Exportadores Pierden Miles de Millones por Aranceles Climáticos en Frontera?",
+          "prompt": "Al alargarse el cierre de la cuenca a doce años, el principal socio comercial del país aplica fuertes aranceles climáticos a todas las exportaciones industriales, poniendo en peligro cien mil empleos fabriles en otras regiones.",
+          "options": {
+            "1": "No sacrificaré el sustento de nuestra región ante presiones comerciales externas; respaldo a los exportadores con alivios internos sin alterar el calendario local de cierre.",
+            "2": "Creo una cuota especial de certificados de energía limpia para sectores exportadores y presiono a la cuenca para recortar dos años su plazo, inflando la burocracia sin satisfacer plenamente a ninguna parte.",
+            "3": "No puedo hundir la industria exportadora de todo el país por blindar una sola cuenca; anulo el calendario local y paso al cierre centralizado en cinco años."
+          }
+        },
+        "D": {
+          "title": "¿Y Si las Eléctricas Trasladan el Precio del Carbono al Usuario y Siguen Quemando Carbón?",
+          "prompt": "Entra en vigor el precio de mercado al carbono, pero las compañías trasladan el costo íntegro a la factura eléctrica y mantienen abiertas las centrales rentables; los casos de asma infantil en la cuenca siguen subiendo.",
+          "options": {
+            "1": "La señal de precios aún no es bastante fuerte; en vez de prohibir, elevo gradualmente el precio del carbono y dejo que competidores limpios desplacen al carbón.",
+            "2": "Además del precio al carbono, impongo filtros obligatorios y techos anuales de emisiones, lo que encarece aún más la electricidad y multiplica los costos de fiscalización.",
+            "3": "El mercado por sí solo no protege la salud pública; apruebo un calendario legal vinculante de cierre e intervención estatal directa."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Robert Stavins",
+          "work": "El Impacto de William Nordhaus en la Política Climática",
+          "tension": "Eficiencia en costos de reducción de emisiones (eficiencia Kaldor-Hicks) frente al equilibrio concreto entre ganadores y perdedores de la transición."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "La Gran Transformación",
+          "tension": "Desarticulación social severa cuando la transformación industrial acelerada deja desprotegidos al trabajo y a las comunidades locales."
+        },
+        {
+          "author": "Ibn Jaldún",
+          "work": "La Muqaddimah (Introducción a la Historia)",
+          "tension": "Cómo el colapso de oficios y medios de vida regionales por pérdida de demanda vacía la población urbana y la base fiscal."
+        }
+      ]
+    },
+    "vaka_07": {
+      "title": "Grano Importado Barato y Agricultores Locales",
+      "vignette": "En un país golpeado por una fuerte inflación alimentaria, el pan y las legumbres básicas han duplicado su precio en un año. Abrir la importación libre de aranceles desde un país vecino abaratará los precios en los mercados un treinta por ciento en dos meses, pero al menos un tercio de los pequeños agricultores locales no podrá cubrir costos y abandonará la tierra hacia las ciudades. Limitar las importaciones y sostener a los productores locales con precios mínimos mantendrá pesada la canasta de las familias urbanas de bajos ingresos durante al menos tres años más.",
+      "mirror_principle": "La elección entre asegurar abastecimiento barato y rápido en los mercados globales frente a proteger la soberanía estratégica y la capacidad productiva nacional.",
+      "result_insight": "Este caso muestra dónde trazas el umbral entre una apertura global que alivia de inmediato al consumidor y la soberanía alimentaria estratégica. Comparado con el caso de datos médicos en la nube, revela si tu preocupación por la dependencia externa varía entre agricultura y tecnología.",
+      "options": {
+        "A": "Suprimir aranceles y abrir de inmediato la importación de grano barato, priorizando el acceso actual a alimentos de millones de hogares urbanos de bajos ingresos por encima de la protección agrícola local.",
+        "B": "Levantar altos aranceles de importación y sostener al agricultor local con compras estatales garantizadas, aceptando pan más caro para evitar dependencia externa en caso de guerra o sequía.",
+        "C": "Abrir las fronteras para abaratar alimentos, pero transferir recaudación fiscal de las grandes ciudades hacia apoyos directos de ingreso y subvenciones de modernización cooperativa para los agricultores locales.",
+        "D": "Comprar localmente solo lo necesario para mantener una reserva estratégica estatal de grano, dejar el resto del mercado a la competencia global y asumir como natural que las fincas no competitivas cambien de rubro."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Dos Años Después el Vecino Exportador Prohíbe Vender Grano por Sequía?",
+          "prompt": "Las importaciones baratas mantienen el pan accesible durante dos años, pero un tercio de las tierras agrícolas locales queda sin sembrar. Ahora el país vecino prohíbe exportar grano por su propia sequía y el pan se triplica respecto al nivel anterior.",
+          "options": {
+            "1": "El error fue depender de un solo proveedor; en lugar de volver al proteccionismo, diversifico contratos globales de suministro y constituyo una reserva cambiaria de emergencia.",
+            "2": "Mantengo abiertas las importaciones pero establezco por ley una reserva estatal estratégica equivalente a un año de consumo, aunque almacenar, rotar y financiar semejante reserva impone una pesada carga fiscal permanente.",
+            "3": "Los alimentos básicos no pueden quedar al vaivén del mercado; paso a protección arancelaria y garantías de compra para reactivar al campo local."
+          }
+        },
+        "B": {
+          "title": "¿Y Si el Pan Caro Dispara la Desnutrición Infantil en las Ciudades?",
+          "prompt": "La barrera arancelaria mantiene en pie al campo, pero tres años de precios altos disparan informes sanitarios de alerta por desnutrición básica en los barrios urbanos más pobres.",
+          "options": {
+            "1": "No elimino la protección arancelaria; en su lugar lanzo tarjetas alimentarias directas y comedores escolares gratuitos para familias urbanas de bajos ingresos.",
+            "2": "Reduzco temporalmente a la mitad el arancel solo para el trigo panificable y pago subsidios por hectárea al productor local, lo que amplía el déficit fiscal y recorta la rentabilidad del trigo nacional.",
+            "3": "El proteccionismo no puede sostenerse encareciendo el pan en la mesa de los hogares pobres; liberalizo la importación de alimentos básicos."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Agricultores Subsidiados Cobran el Apoyo Sin Sembrar la Tierra?",
+          "prompt": "Con las fronteras abiertas sembrar deja de ser rentable; muchos propietarios cobran el apoyo estatal directo mientras dejan los campos ociosos, aumentando el gasto público sin frenar la caída de la producción local.",
+          "options": {
+            "1": "Vinculo el apoyo de ingresos exclusivamente a cosecha verificada y eficiencia cooperativa, manteniendo el modelo de comercio abierto más apoyo focalizado.",
+            "2": "Traslado el presupuesto de apoyos individuales a obras de riego y semillas, aunque durante los cuatro años previos a ver resultados quiebra una parte importante de los pequeños productores.",
+            "3": "Combinar libre importación y subsidios agota el erario; paso directamente a protección arancelaria para que el precio de mercado sostenga al productor."
+          }
+        },
+        "D": {
+          "title": "¿Y Si un Éxodo Rural de Un Millón de Personas Desata Crisis de Alquiler y Empleo?",
+          "prompt": "Al cerrar las fincas menos competitivas, cientos de miles de familias migran en un año a la periferia urbana, disparando la crisis habitacional, el empleo informal y el colapso de servicios municipales.",
+          "options": {
+            "1": "La transición del campo a la ciudad es un proceso histórico de productividad; la enfrento abriendo nueva vivienda e inversión industrial urbana, no blindando artificialmente el agro.",
+            "2": "Mantengo la política agrícola y financio pequeños talleres no agrarios e incentivos de reconversión rural, lo que consume altos recursos públicos sin frenar la migración a corto plazo.",
+            "3": "El colapso rural pasa una factura social mucho más alta en las ciudades; regreso a un paquete de protección y respaldo que permita a los pequeños agricultores permanecer en su tierra."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Ibn Jaldún",
+          "work": "La Muqaddimah (Introducción a la Historia)",
+          "tension": "Impacto de la producción agrícola, los precios del grano y la supervivencia rural en el equilibrio fiscal y social de largo plazo del Estado."
+        },
+        {
+          "author": "Alexis de Tocqueville",
+          "work": "La Democracia en América, Tomo I",
+          "tension": "Choque entre los intereses de productores regionales y el bienestar general de los consumidores en el debate entre aranceles y libre comercio."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "La Gran Transformación",
+          "tension": "Sacudida social generada cuando la economía nacional y el sustento agrario quedan expuestos sin resguardo a vaivenes globales de precios."
+        }
+      ]
+    },
+    "vaka_08": {
+      "title": "Nube Global de Inteligencia Artificial en Hospitales Públicos",
+      "vignette": "La autoridad nacional de salud quiere conectar los archivos de radiología y laboratorio de todos los hospitales públicos a una plataforma de inteligencia artificial para acelerar el diagnóstico de cáncer y enfermedades raras. Usar la nube de un gigante tecnológico extranjero pondrá en marcha el sistema en seis meses a muy bajo costo y con noventa y siete por ciento de precisión, pero los datos genéticos y médicos de la ciudadanía se procesarán en servidores bajo jurisdicción extranjera. Construir un centro de datos y software totalmente nacionales tomará cuatro años, triplicará el presupuesto y costará diagnósticos tempranos durante la espera.",
+      "mirror_principle": "La elección entre asegurar abastecimiento barato y rápido en los mercados globales frente a proteger la soberanía estratégica y la capacidad productiva nacional.",
+      "result_insight": "Si protegiste el agro local en el caso del grano pero elegiste tecnología global para los datos de salud, o a la inversa, ves en qué sector la sensibilidad por la soberanía prevalece sobre vidas y costos inmediatos.",
+      "options": {
+        "A": "Desplegar de inmediato la nube y el servicio de inteligencia artificial extranjeros, priorizando los miles de vidas salvadas en los próximos cuatro años frente a la soberanía de datos y los riesgos geopolíticos.",
+        "B": "Prohibir terminantemente que los datos genéticos y médicos salgan de la jurisdicción nacional y optar por un centro de datos y modelo totalmente locales aunque tarden más y cuesten mucho más.",
+        "C": "Exigir a la firma extranjera que opere únicamente una versión cerrada con código fuente auditado dentro de servidores públicos nacionales; si se niega, postergar el proyecto y avanzar a mitad de ritmo.",
+        "D": "No dejar la decisión en manos del Estado; reconocer a cada paciente el derecho a otorgar o negar consentimiento expreso para el análisis con inteligencia artificial extranjera, manteniendo en el sistema local a quienes no consientan."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si una Brecha del Proveedor Extranjero Filtra Perfiles Genéticos Ciudadanos?",
+          "prompt": "Dos años después una falla de seguridad en un subcontratista del gigante tecnológico expone los historiales médicos de cientos de miles de ciudadanos a aseguradoras e intermediarios de datos extranjeros.",
+          "options": {
+            "1": "Inicio demandas por daños severos y endurezco la seguridad contractual, pero pensando en los miles de vidas salvadas, elegir la tecnología global siguió siendo lo correcto.",
+            "2": "Limito la nube estrictamente a imágenes anonimizadas y repatrio los datos genéticos al país, aunque dividir los conjuntos de datos reduzca la precisión diagnóstica y genere demoras operativas.",
+            "3": "Confiar en servidores bajo jurisdicción extranjera fue un error; rescindo el contrato y traslado todos los datos sanitarios a infraestructura pública nacional."
+          }
+        },
+        "B": {
+          "title": "¿Y Si el Sistema Nacional No Alcanza la Precisión Objetivo Tras Cuatro Años?",
+          "prompt": "Tras cuatro años y un enorme presupuesto, el modelo nacional de inteligencia artificial solo alcanza un setenta y ocho por ciento de precisión; los oncólogos informan que miles de pacientes perdieron la ventana de diagnóstico temprano.",
+          "options": {
+            "1": "La tecnología estratégica no nace de la noche a la mañana; para evitar dependencia externa asigno recursos adicionales a universidades y empresas locales hasta perfeccionar el modelo.",
+            "2": "Mientras sigue el desarrollo local, despliego modelos internacionales de código abierto con datos anonimizados para los cánceres más letales, aunque queden por debajo del líder comercial y exijan costoso mantenimiento.",
+            "3": "La vida humana no puede sacrificarse a una terquedad ideológica de soberanía; activo de inmediato el sistema global de alta precisión bajo estrictos contratos de confidencialidad."
+          }
+        },
+        "C": {
+          "title": "¿Y Si la Empresa Se Niega a Abrir su Código Fuente y Abandona el Proyecto?",
+          "prompt": "Alegando secreto comercial, el gigante tecnológico rechaza instalar su modelo propietario en servidores públicos locales. Solo quedan disponibles modelos abiertos de menor precisión.",
+          "options": {
+            "1": "No introduzco una caja negra inauditable en hospitales públicos; avanzo más lento pero más seguro mejorando modelos de código abierto con equipos locales.",
+            "2": "En vez de acceso al código fuente, propongo un puente cerrado de datos auditado por inspectores internacionales independientes, lo que añade dos años de demora y altos costos de auditoría.",
+            "3": "No podemos renunciar a la mejor tecnología diagnóstica disponible; levanto la exigencia de código fuente y contrato el servicio en la nube."
+          }
+        },
+        "D": {
+          "title": "¿Y Si los Pacientes con Mayor Educación Consienten y Se Salvan Mientras los Más Pobres Quedan Atrás?",
+          "prompt": "Un año después las estadísticas muestran que el ochenta por ciento de los pacientes de mayor nivel educativo dio su consentimiento y obtuvo diagnóstico temprano, mientras que personas mayores y de bajos ingresos lo rechazaron por temor y sufrieron mayor mortalidad.",
+          "options": {
+            "1": "No renuncio al consentimiento individual; la salida no es convertir al Estado en decisor único, sino ofrecer a los pacientes una orientación médica más clara.",
+            "2": "Invierto el mecanismo a inclusión por defecto con salida en un clic: todos son evaluados salvo que se excluyan, aunque esto amplía el intercambio inconsciente de datos y las críticas por privacidad.",
+            "3": "La elección individual está rompiendo de hecho la igualdad en salud; la autoridad pública debe tomar una sola decisión nacional segura para todos."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoglu",
+          "work": "La Macroeconomía Simple de la Inteligencia Artificial",
+          "tension": "Equilibrio de bienestar entre la promesa de eficiencia de la inteligencia artificial y los riesgos de monopolio de datos y uso manipulador."
+        },
+        {
+          "author": "Ahmed Cevdet Pasha y Comisión Redactora",
+          "work": "La Mecelle (Código Civil Otomano)",
+          "tension": "Máxima jurídica según la cual la necesidad se mide estrictamente por su alcance y el permiso excepcional cesa al desaparecer la necesidad."
+        },
+        {
+          "author": "Dani Rodrik",
+          "work": "Populismo y Economía de la Globalización",
+          "tension": "Tensión entre las ganancias de eficiencia de la integración global y el control nacional con rendición democrática de cuentas."
+        }
+      ]
+    },
+    "vaka_09": {
+      "title": "Estilos de Vida y Normas de Descanso en una Plaza Compartida",
+      "vignette": "En un barrio histórico donde conviven distintas generaciones y estilos de vida, la música callejera, los eventos al aire libre y los locales nocturnos dividen al vecindario en dos. Jóvenes y comerciantes sostienen que esa vitalidad sostiene el espíritu libre y la economía del barrio; familias con niños pequeños y personas mayores afirman que el ruido y el desorden destruyen la paz común y desfiguran la identidad local. El concejo municipal debe reescribir la ordenanza de espacio público.",
+      "mirror_principle": "El equilibrio entre la armonía social, el orden público común y las normas compartidas frente a la libertad individual o grupal y el pluralismo.",
+      "result_insight": "Este caso muestra si en el espacio público cotidiano priorizas la tranquilidad compartida y el orden uniforme o el margen para estilos de vida diversos. Al cruzarlo con el caso de integración de nuevos residentes, revela cuán consistente es tu reflejo de cohesión entre lo vecinal y lo nacional.",
+      "options": {
+        "A": "Imponer silencio estricto después de las 22:00 y una norma uniforme de orden público en todo el barrio, situando la paz de la mayoría y la disciplina común por encima de la libertad nocturna.",
+        "B": "Zonificar el barrio selectivamente: declarar dos avenidas principales como corredores culturales abiertos hasta la 01:00 y exigir estricto aislamiento acústico y silencio en las calles residenciales.",
+        "C": "Rechazar que el municipio prohíba estilos de vida u horarios; multar únicamente las infracciones objetivas de decibeles que dañen la salud y mantener abierto el espacio público.",
+        "D": "No imponer reglas desde el ayuntamiento; facultar a los residentes registrados de cada calle para aprobar y renovar sus propios horarios y reglamentos de eventos por mayoría de dos tercios."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si el Toque de las 22:00 Arruina al Comercio Local y Vacía las Calles?",
+          "prompt": "Un año después del silencio obligatorio cierra la mitad de los pequeños cafés y espacios culturales; con las calles desiertas al anochecer, crecen las denuncias por robos e inseguridad.",
+          "options": {
+            "1": "La paz del barrio está antes que el movimiento comercial; resuelvo la inseguridad con patrullajes regulares de policía y vigilancia municipal, no con ocio nocturno.",
+            "2": "Flexibilizo el horario los fines de semana hasta las 23:30 y otorgo permisos especiales a locales insonorizados, aunque solo las grandes cadenas pueden costear la obra y el pequeño comercio igualmente queda fuera.",
+            "3": "La prohibición uniforme rígida apaga la vida del barrio; paso a una zonificación flexible y horarios más abiertos."
+          }
+        },
+        "B": {
+          "title": "¿Y Si las Familias Antiguas de las Dos Avenidas Se Ven Obligadas a Irse?",
+          "prompt": "En las dos avenidas abiertas hasta la 01:00 se disparan los alquileres y el ruido; familias y ancianos que vivieron allí cincuenta años no logran dormir y deben abandonar el barrio.",
+          "options": {
+            "1": "En una ciudad mixta ninguna calle satisface todos los gustos; ofrezco ayudas de traslado a calles interiores o subvenciones de aislamiento acústico manteniendo la zonificación.",
+            "2": "Corto la música al aire libre en las avenidas a las 23:00 y permito actividad hasta la 01:00 solo en interiores cerrados e insonorizados, lo que apaga la cultura callejera y multiplica la carga de inspección.",
+            "3": "Si la zonificación desplaza a los vecinos de toda la vida es injusta; vuelvo a un horario único y más temprano en todo el barrio."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Locales Acaudalados Tratan las Multas Como un Gasto Más?",
+          "prompt": "Los grandes clubes y locales exitosos consideran tus multas por decibeles una fracción mínima de una noche de caja y mantienen el volumen alto; el vecindario siente que la ley no alcanza a los ricos.",
+          "options": {
+            "1": "Sigo sin prohibir horarios, pero vinculo las multas a una escala objetiva proporcional a la facturación que se multiplica ante reincidencia, sin regular estilos de vida.",
+            "2": "Añado una clausura temporal de 30 días al tercer incumplimiento acústico, aunque las apelaciones judiciales saturan los tribunales y golpean el ingreso del personal.",
+            "3": "Las multas solas no disuaden; adopto un horario obligatorio y normas comunes de orden público para todo el barrio."
+          }
+        },
+        "D": {
+          "title": "¿Y Si la Mayoría de una Calle Prohíbe Actividades Diurnas de un Grupo Minoritario?",
+          "prompt": "En dos calles con autoridad de reglamento por dos tercios, una mayoría conservadora prohíbe incluso los talleres diurnos de un estudio de arte y un club juvenil calificándolos de 'perturbadores'.",
+          "options": {
+            "1": "La democracia local fija sus propias normas; el taller disconforme puede mudarse a una calle vecina más afín sin intervención municipal.",
+            "2": "Limito los reglamentos vecinales estrictamente a horarios nocturnos de ruido e impido vetos diurnos, aunque nunca cesan las disputas sobre qué cuenta como ruido y qué como actividad cultural.",
+            "3": "Las mayorías callejeras se están volviendo pequeñas tiranías; revoco la facultad de reglamentos locales y vuelvo a normas iguales para toda la ciudad."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Jean-Jacques Rousseau",
+          "work": "El Contrato Social y Discursos",
+          "tension": "Normas comunes de justicia y paz obligatorias para todos sin excepción como pacto fundamental del orden social."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Sobre la Libertad",
+          "tension": "Defensa de la diversidad individual y la renovación social frente al despotismo de la costumbre y la conformidad mayoritaria."
+        },
+        {
+          "author": "Alexis de Tocqueville",
+          "work": "La Democracia en América, Tomo I",
+          "tension": "Comunidades locales que negocian sus propias reglas de convivencia para equilibrar libertad y orden."
+        }
+      ]
+    },
+    "vaka_10": {
+      "title": "Requisito de Lengua Común y Civismo para Nuevos Residentes",
+      "vignette": "En una gran ciudad industrial que ha recibido intensa migración durante la última década se han formado barrios con circuitos comerciales y escolares cerrados donde se hablan distintas lenguas maternas. El gobierno municipal proyecta exigir a los nuevos residentes aprender la lengua nacional común y completar cursos cívicos en dos años para mantener la residencia de largo plazo y la asistencia social. Sus defensores sostienen que evitará la fractura social y la formación de guetos; sus críticos advierten que imponer integración cultural bloqueará servicios esenciales y profundizará la exclusión.",
+      "mirror_principle": "El equilibrio entre la armonía social, el orden público común y las normas compartidas frente a la libertad individual o grupal y el pluralismo.",
+      "result_insight": "Si defendiste la diversidad individual en la plaza del barrio pero exigiste lengua común e integración obligatoria a nuevos residentes, o a la inversa, ves frente a qué grupo se desplaza tu frontera entre cohesión social y pluralismo.",
+      "options": {
+        "A": "Hacer obligatoria la formación en lengua común y civismo para toda residencia de largo plazo, sosteniendo que la solidaridad social se desintegra sin un idioma público compartido y reglas comunes.",
+        "B": "No imponer obligaciones ni sanciones; ofrecer cursos gratuitos de idioma pero brindar servicios municipales, hospitalarios y judiciales multilingües para que cada comunidad participe en igualdad desde su identidad.",
+        "C": "No condicionar la asistencia social ni los derechos básicos al idioma, pero exigir dominio gradual de la lengua común para permisos laborales públicos, convalidación profesional y voto local.",
+        "D": "Fomentar la integración no por mandato estatal central, sino mediante programas mixtos de barrio y empleo cofinanciados por empleadores y cámaras profesionales locales."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Familias Mayores o Traumatizadas Suspenden el Examen y Caen en la Informalidad?",
+          "prompt": "Al cabo de dos años miles de migrantes mayores o con jornadas extenuantes no aprueban el examen lingüístico, pierden la asistencia y la residencia legal, y crecen rápidamente la economía informal y la pobreza callejera.",
+          "options": {
+            "1": "Si se relaja la regla se derrumba el objetivo de la lengua común; concedo solo exenciones muy acotadas por salud o edad avanzada y mantengo la exigencia general.",
+            "2": "En lugar de revocar la residencia ofrezco formación lingüística gratuita en el trabajo con plazos ampliados y excluyo salud y educación infantil, aunque esto eleve mucho el gasto público y alargue años la integración.",
+            "3": "Las sanciones obligatorias producen informalidad en lugar de cohesión; levanto las penalidades y paso a incentivos voluntarios y servicios multilingües."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Diez Años Después los Jóvenes de Segunda Generación No Logran Entrar al Mercado Laboral Nacional?",
+          "prompt": "Gracias a los servicios multilingües las comunidades viven cómodamente en sus barrios, pero diez años después los jóvenes crecidos allí dominan poco el idioma nacional; su ingreso a universidades y empleos calificados cae a la mitad y la brecha social se agrava.",
+          "options": {
+            "1": "La salida no es la asimilación cultural forzosa, sino escuelas públicas bilingües de alta calidad y programas contra la discriminación laboral.",
+            "2": "No impongo obligaciones a adultos pero aplico una enseñanza sólida y obligatoria de la lengua común a todos los niños en escuelas públicas, aunque la desconexión pública de la primera generación perdure décadas.",
+            "3": "Sin un idioma público común tampoco existe igualdad de oportunidades; adopto requisitos graduales de lengua y civismo para la residencia prolongada."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Barrios Sin Voto Local Quedan Abandonados por los Servicios Municipales?",
+          "prompt": "Por el requisito lingüístico el padrón electoral cae al veinte por ciento en varios barrios con alta población migrante; los candidatos municipales dejan de invertir en parques, transporte y limpieza donde no obtienen votos.",
+          "options": {
+            "1": "La lengua común es indispensable para la deliberación pública; corrijo la desigualdad de servicios mediante fiscalización municipal en lugar de rebajar el criterio electoral.",
+            "2": "Mantengo el requisito de idioma para elecciones nacionales pero reconozco voto municipal a todo residente que pague impuestos durante cinco años, lo que puede aumentar la polarización multilingüe y el rechazo político local.",
+            "3": "Restringir la representación convierte a los vecinos en ciudadanos de segunda; elimino la barrera lingüística para el voto y el trabajo."
+          }
+        },
+        "D": {
+          "title": "¿Y Si los Empleadores Sabotean el Programa para Retener Mano de Obra Barata?",
+          "prompt": "Algunos talleres de bajos salarios impiden de hecho que sus operarios asistan a las clases laborales cofinanciadas para evitar que aprendan el idioma y busquen mejores empleos.",
+          "options": {
+            "1": "Mantengo la adhesión voluntaria de empleadores, pero deposito el fondo formativo directamente a nombre del trabajador para que elija libremente sus cursos.",
+            "2": "Someto a los empleadores incentivados a auditorías independientes y a otorgar permiso remunerado para clases de idioma, aunque el mayor costo empuja a algunos talleres pequeños a contratar de modo informal.",
+            "3": "La integración no puede depender de la buena voluntad de actores privados; paso a un programa estatal directo, estandarizado y obligatorio."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Carta Histórica Primaria",
+          "work": "La Constitución de Medina",
+          "tension": "Comunidades de distinta fe o filiación que preservan su derecho interno mientras conforman una sola comunidad política bajo un pacto común de paz y defensa."
+        },
+        {
+          "author": "Ibn Jaldún",
+          "work": "La Muqaddimah (Introducción a la Historia)",
+          "tension": "Relación entre lengua común, continuidad cultural, solidaridad comunitaria y cohesión institucional."
+        },
+        {
+          "author": "Estudio de Derecho Constitucional",
+          "work": "La Constitución de Medina en el Contexto del Constitucionalismo",
+          "tension": "Limitación de la autoridad política acompañada de garantías constitucionales para los derechos fundamentales de grupos diversos."
+        }
+      ]
+    },
+    "vaka_11": {
+      "title": "Topes al Alquiler y Crisis Habitacional en una Metrópolis",
+      "vignette": "En una metrópolis en rápido crecimiento los alquileres han superado la mitad del salario medio en tres años; docentes, enfermeros y jóvenes trabajadores se ven obligados a mudarse a distritos situados a dos horas de su empleo. El gobierno local y la autoridad central de vivienda encaran dos salidas tajantes: imponer durante cinco años un tope estricto al alquiler y un impuesto a viviendas vacías, o eliminar todo límite y abrir una densificación privada intensiva en la periferia. Los economistas advierten que el tope frenará la obra nueva, mientras la desregulación total desplazará a los inquilinos actuales.",
+      "mirror_principle": "El choque entre preservar las señales de precio e incentivos de oferta del mercado frente a imponer límites públicos de precios y derechos de acceso en necesidades humanas básicas.",
+      "result_insight": "Este caso mide si para una necesidad básica como la vivienda confías más en controles de precios y producción pública o en liberar la oferta. Emparejado con el caso de patentes farmacéuticas, muestra si tu límite entre mercado y acceso público cambia según el sector.",
+      "options": {
+        "A": "Establecer un tope estricto al alquiler por debajo de la inflación junto con un alto impuesto patrimonial a viviendas vacías más de dos años, desvinculando el hogar de la especulación para proteger a los inquilinos actuales.",
+        "B": "Suprimir los topes al alquiler, simplificar la burocracia urbanística e incentivar construcción privada de alta densidad, sosteniendo que solo una oferta abundante abarata los alquileres de forma duradera.",
+        "C": "Dejar libres los alquileres privados, pero construir en suelo público un amplio parque municipal de vivienda social arrendada exclusivamente a trabajadores de ingresos bajos y medios.",
+        "D": "No intervenir los precios; otorgar en cambio vales directos en efectivo a trabajadores de bajos ingresos cuyo gasto habitacional supere el treinta por ciento de su salario."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Tres Años Después Se Paraliza la Obra Nueva y los Jóvenes No Encuentran Vivienda?",
+          "prompt": "El tope protege a los inquilinos actuales, pero los promotores privados dejan de construir vivienda en alquiler, los propietarios descuidan el mantenimiento y la oferta disponible para jóvenes recién llegados cae un setenta por ciento.",
+          "options": {
+            "1": "Si el sector privado se retira, el sector público debe cubrir el vacío; mantengo el tope y lanzo construcción municipal a gran escala de vivienda en alquiler.",
+            "2": "Mantengo el tope en edificios antiguos pero eximo durante diez años a las construcciones nuevas, creando un mercado desigual de dos niveles que impide mudarse a los antiguos inquilinos.",
+            "3": "Los techos de precios agravan la escasez a largo plazo; retiro gradualmente el tope y paso a zonificación intensiva e incentivos de oferta."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Fondos de Lujo Compran las Nuevas Unidades y Se Vacían los Barrios Tradicionales?",
+          "prompt": "La desregulación urbanística levanta decenas de miles de pisos en dos años, pero fondos de inversión y compradores extranjeros acaparan la mayoría; en los barrios antiguos los alquileres se duplican y docentes y enfermeros abandonan la ciudad.",
+          "options": {
+            "1": "El aumento de oferta aún no ha madurado; en vez de bloquear compras de lujo, habilito más suelo y no intervengo precios hasta que el mercado se sature.",
+            "2": "Mantengo la libertad urbanística pero gravo fuertemente la compra masiva por fondos y exijo un veinte por ciento de cuota para ingresos medios en obra nueva, lo que frena la construcción y encarece las unidades libres.",
+            "3": "La oferta sin control alimenta especulación y no derecho a la vivienda; regreso a topes de alquiler y vivienda social pública."
+          }
+        },
+        "C": {
+          "title": "¿Y Si las Listas de Espera de Vivienda Social Duran Años Entre Denuncias de Favoritismo?",
+          "prompt": "La demanda de vivienda social municipal multiplica por diez la oferta; la espera llega a ocho años y la prensa local destapa favoritismo político en los sorteos de asignación.",
+          "options": {
+            "1": "No renuncio al modelo de vivienda pública; traslado la asignación a un algoritmo transparente de código abierto bajo auditoría ciudadana independiente.",
+            "2": "Sumo cooperativas privadas y fundaciones habitacionales sin fines de lucro para romper el monopolio municipal, aunque la fragmentación retrasa el acceso al suelo y mantiene largas listas durante años.",
+            "3": "La asignación estatal de vivienda inevitablemente genera colas y rentas políticas; vuelvo a vales de alquiler y oferta privada libre."
+          }
+        },
+        "D": {
+          "title": "¿Y Si los Propietarios Suben los Alquileres Exactamente en el Monto del Vale?",
+          "prompt": "Seis meses después de lanzar los vales en efectivo, con la oferta estancada, los propietarios elevan los alquileres exactamente en el monto del subsidio estatal; el presupuesto público fluye directo hacia los dueños.",
+          "options": {
+            "1": "No retiro los vales, pero desbloqueo simultáneamente permisos urbanísticos acelerados para disparar la oferta y quebrar el poder de fijación de precios de los propietarios.",
+            "2": "Restrinjo la validez del vale solo a pisos de propietarios adheridos a un índice de alquiler razonable, aunque la mayoría rechaza sumarse y los beneficiarios apenas encuentran viviendas disponibles.",
+            "3": "El subsidio sin límite de precios termina convertido en renta capturada; paso directamente a topes de alquiler y construcción pública."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoglu, Simon Johnson y James A. Robinson",
+          "work": "Las Instituciones como Causa Fundamental del Crecimiento a Largo Plazo",
+          "tension": "Tensión entre incentivos de inversión y desplazamiento social en las transformaciones institucionales de la propiedad y el uso del suelo."
+        },
+        {
+          "author": "Karl Marx",
+          "work": "El Capital, Tomo I",
+          "tension": "Cómo la concentración de la propiedad de la tierra y la vivienda desarraiga a las clases trabajadoras de sus espacios vitales."
+        },
+        {
+          "author": "Ibn Taymiyya",
+          "work": "Deberes Públicos en el Islam: La Institución de la Hisbah",
+          "tension": "Debate sobre el precio justo y la supervisión de mercado que equilibra intereses de compradores y vendedores en bienes esenciales."
+        }
+      ]
+    },
+    "vaka_12": {
+      "title": "Licencia Obligatoria de Patente para un Fármaco contra Enfermedad Rara",
+      "vignette": "Tras años de investigación de presupuesto gigantesco, una firma privada de biotecnología desarrolla un medicamento que detiene por completo una enfermedad genética mortal. Para recuperar su inversión en investigación y desarrollo y los ensayos fallidos, fija un precio altísimo por paciente que el presupuesto sanitario público no puede costear para todos. La autoridad nacional de salud puede suspender la patente por emergencia nacional y autorizar producción genérica local a bajo costo, aunque ello arriesga frenar futuras inversiones farmacéuticas y alianzas internacionales de investigación.",
+      "mirror_principle": "El choque entre preservar las señales de precio e incentivos de oferta del mercado frente a imponer límites públicos de precios y derechos de acceso en necesidades humanas básicas.",
+      "result_insight": "Si defendiste la propiedad y los incentivos de oferta en la crisis de vivienda pero apoyaste la intervención estatal forzosa en patentes farmacéuticas, o a la inversa, ves dónde ceden las reglas de mercado ante el derecho a la vida y la necesidad pública.",
+      "options": {
+        "A": "Emitir una licencia obligatoria que suspenda la patente y autorizar genéricos locales a bajo costo, anteponiendo la vida de los pacientes salvables hoy a las ganancias de propiedad intelectual.",
+        "B": "Respetar intactos la patente y la seguridad contractual; asignar el presupuesto solo a los casos más graves y preservar el incentivo de investigación para futuras curas.",
+        "C": "No quebrar la patente; negociar compras conjuntas con la empresa y establecer un panel de arbitraje vinculante para ampliar producción pública a cambio de una regalía razonable.",
+        "D": "Atacar de raíz el monopolio privado de patentes creando un fondo público abierto de investigación farmacéutica junto a universidades públicas y fundaciones internacionales, financiando entretanto este fármaco con un recargo temporal."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si Dos Grandes Biotecnológicas Retiran del País sus Nuevos Ensayos Oncológicos?",
+          "prompt": "La licencia obligatoria salva a los pacientes actuales, pero al año siguiente tres farmacéuticas internacionales cancelan ensayos clínicos y lanzamientos de nuevas terapias en el país alegando inseguridad jurídica de patentes.",
+          "options": {
+            "1": "No cedo al chantaje de firmas que toman la vida humana como rehén de precios monopólicos; invierto en producción farmacéutica sin patentes junto a universidades públicas y países socios.",
+            "2": "Apruebo una ley estrecha que limita la licencia obligatoria solo a enfermedades mortales sin alternativa y blinda patentes en el resto, aunque esto excluye dolencias crónicas graves y mantiene la inquietud inversora.",
+            "3": "No puedo arriesgar el acceso de miles de futuros pacientes a nuevas terapias; retiro la licencia obligatoria y retomo la negociación de compra masiva."
+          }
+        },
+        "B": {
+          "title": "¿Y Si las Familias de los Niños Excluidos Acuden a la Alta Justicia y a las Calles?",
+          "prompt": "Con la patente intacta el presupuesto solo alcanza para los cincuenta casos más críticos; trescientos niños en fase intermedia empeoran rápidamente y estalla la indignación pública por 'poner la ganancia corporativa sobre la vida infantil'.",
+          "options": {
+            "1": "Es desgarrador, pero si se rompe el derecho de patentes dentro de diez años no habrá medicamentos nuevos; intento ampliar el presupuesto mediante donaciones internacionales y fondos sanitarios adicionales.",
+            "2": "Mantengo la patente pero formo un consorcio regional de compra con países vecinos para presionar descuentos, aunque la negociación diplomática demora meses durante los cuales se pierden pacientes.",
+            "3": "Ningún principio jurídico justifica presenciar la muerte evitable de cientos de niños; dicto una licencia obligatoria de genéricos por interés público urgente."
+          }
+        },
+        "C": {
+          "title": "¿Y Si la Empresa Dilata el Arbitraje Dos Años con Incidentes Procesales?",
+          "prompt": "Los abogados de la firma presentan continuas objeciones procesales para alargar el arbitraje; mientras la mesa se estanca, los pacientes sufren daños irreversibles.",
+          "options": {
+            "1": "No me aparto del debido proceso y del derecho arbitral; preparo una reforma legal que fije un plazo máximo de 60 días para futuros arbitrajes.",
+            "2": "Solicito al tribunal una medida cautelar que autorice distribuir el fármaco con un pago provisional razonable durante el arbitraje, aunque subsiste el riesgo de rechazo judicial o corte de suministros.",
+            "3": "Ante dilaciones de mala fe doy por terminada la mesa y dicto de inmediato la licencia obligatoria para producción local."
+          }
+        },
+        "D": {
+          "title": "¿Y Si el Fondo Público Abierto No Logra Ninguna Molécula Aprobada en Cinco Años?",
+          "prompt": "Tu fondo abierto con universidades y fundaciones invierte grandes recursos, pero sin el dinamismo del capital de riesgo privado no consigue aprobar clínicamente un solo fármaco en cinco años.",
+          "options": {
+            "1": "La investigación médica básica exige largo aliento; en vez de volver al monopolio privado, reestructuro el fondo mediante premios competitivos de ciencia abierta.",
+            "2": "Transformo el fondo público en un esquema híbrido que financia startups privadas en etapa temprana a cambio de techos de precio, aunque las firmas más prometedoras rechazan el tope y buscan capital privado.",
+            "3": "Descubrir medicamentos exige iniciativa privada de alto riesgo; cierro el fondo público y me apoyo en el sistema de patentes y compras conjuntas."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Estudio de Filosofía Jurídica",
+          "work": "Fines del Derecho (Maqasid) y Bien Público (Maslahah) en la Jurisprudencia Islámica",
+          "tension": "Vinculación de los fines últimos del derecho (maqasid) con la preservación de la vida y el beneficio público concreto (maslahah)."
+        },
+        {
+          "author": "Albert O. Hirschman",
+          "work": "Salida, Voz y Lealtad",
+          "tension": "Por qué la voz pública y la regulación se vuelven indispensables cuando el consumidor carece de opción de salida en estructuras monopólicas."
+        },
+        {
+          "author": "Ahmed Cevdet Pasha y Comisión Redactora",
+          "work": "La Mecelle (Código Civil Otomano)",
+          "tension": "Necesidad de reinterpretar normas económicas y jurídicas según el bien público conforme cambian los tiempos y condiciones."
+        }
+      ]
+    },
+    "vaka_13": {
+      "title": "Impuesto a Grandes Fortunas y Fuga de Capitales",
+      "vignette": "Mientras la participación patrimonial del uno por ciento más rico se ha duplicado en veinte años, los presupuestos públicos de educación y salud enfrentan un fuerte déficit. El tesoro propone un impuesto anual del tres por ciento sobre el patrimonio neto por encima de un umbral elevado, incluyendo acciones e inmuebles. Sus defensores sostienen que restaurará la igualdad de oportunidades y la justicia fiscal; el sector empresarial advierte que el gravamen trasladará grandes inversiones y sedes corporativas a países vecinos, reduciendo el empleo a largo plazo.",
+      "mirror_principle": null,
+      "result_insight": "Este caso revela si priorizas la capacidad redistributiva directa para corregir la desigualdad patrimonial o la protección de la acumulación de capital y el apetito inversor.",
+      "options": {
+        "A": "Promulgar el impuesto anual del tres por ciento al patrimonio y acompañarlo de un alto impuesto de salida sobre grandes activos trasladados al extranjero para frenar la fuga de capitales.",
+        "B": "Descartar el impuesto patrimonial, simplificar tributos indirectos y sostener un impuesto a la renta bajo y plano que atraiga inversión, confiando en que una economía en crecimiento generará más empleo y recaudación para todos.",
+        "C": "Eximir participaciones en empresas activas que generan empleo y gravar progresivamente solo inmuebles ociosos, consumo de lujo y grandes herencias.",
+        "D": "Evitar un impuesto patrimonial unilateral y sumarse a un impuesto mínimo global corporativo y tratados contra paraísos fiscales para cerrar la fuga mediante reglas multilaterales."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si en Dos Años las Nuevas Startups Tecnológicas Dejan de Constituirse en el País?",
+          "prompt": "Los impuestos al patrimonio y de salida recaudan bien el primer año, pero emprendedores e inversores de alto crecimiento comienzan a constituir sus nuevas compañías directamente en países vecinos; cae el empleo calificado.",
+          "options": {
+            "1": "No retrocedo en justicia fiscal; la banca pública y fondos nacionales de inversión financiarán directamente a las empresas locales.",
+            "2": "Eximo durante diez años las acciones de startups recién creadas y gravo solo fortunas maduras, aunque esta exención reduce notablemente la recaudación y abre nuevas vías de elusión.",
+            "3": "Un tributo que ahuyenta capital productivo achica el pastel a largo plazo; derogo el impuesto patrimonial y paso a acuerdos fiscales multilaterales."
+          }
+        },
+        "B": {
+          "title": "¿Y Si la Economía Crece Pero el Uno Por Ciento Más Rico Llega a Concentrar la Mitad?",
+          "prompt": "Los impuestos bajos y planos aceleran la inversión y el crecimiento, pero cinco años después casi toda la ganancia va a los dueños del capital mientras escuelas y hospitales públicos se deterioran por falta de fondos.",
+          "options": {
+            "1": "La solución no es castigar la riqueza, sino recortar el despilfarro estatal y volver mucho más eficientes la educación y la salud.",
+            "2": "Mantengo baja la carga sobre inversión productiva pero sumo impuestos progresivos al lujo y a grandes herencias, aunque por sí solos no alcanzan a cerrar la brecha.",
+            "3": "El crecimiento no se derrama por sí solo hacia abajo; establezco fuertes impuestos progresivos sobre grandes patrimonios y ganancias de capital."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Multimillonarios Registran Mansiones Personales Como 'Activos Empresariales'?",
+          "prompt": "Tras eximir acciones productivas, grandes fortunas inscriben mansiones, yates y terrenos en balances de sociedades pantalla reduciendo su tributación casi a cero.",
+          "options": {
+            "1": "Conservo el principio de exención, pero impongo auditorías fiscales rigurosas y duras penas por evasión mediante sociedades pantalla.",
+            "2": "Restrinjo la exención únicamente a firmas industriales cotizadas en bolsa con auditoría transparente y al menos cien empleados, imponiendo una desventaja injusta a empresas familiares medianas.",
+            "3": "Las excepciones siempre abren rendijas de elusión; elimino las exenciones y adopto un tributo único y claro sobre todo el patrimonio neto."
+          }
+        },
+        "D": {
+          "title": "¿Y Si las Grandes Economías Vetan el Tratado Fiscal Global Durante Cinco Años?",
+          "prompt": "Las negociaciones internacionales quedan bloqueadas por paraísos fiscales y el veto de dos grandes potencias; entretanto el déficit nacional en educación y salud crece cada año.",
+          "options": {
+            "1": "Una jugada unilateral sigue provocando fuga de capitales; busco un bloque regional más acotado de armonización fiscal con vecinos sin actuar en solitario.",
+            "2": "Mientras llega un acuerdo global aplico recargos internos a bienes inmuebles inamovibles y consumo local, aunque esa carga golpea también a propietarios e inquilinos de clase media.",
+            "3": "No puedo dejar esperando a nuestra sociedad por un consenso global ilusorio; promulgo unilateralmente el impuesto nacional al patrimonio y de salida."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Emmanuel Saez y Gabriel Zucman",
+          "work": "El Auge de la Desigualdad de Ingresos y Riqueza",
+          "tension": "Cómo grandes activos de capital que no reparten dividendos eluden el impuesto clásico a la renta y cómo se mide la concentración patrimonial."
+        },
+        {
+          "author": "Abu Yusuf",
+          "work": "Kitab al-Kharaj (Tratado de Finanzas Públicas y Tributación)",
+          "tension": "Graduar la tributación según la capacidad de pago sin asfixiar la producción ni secar la base económica."
+        },
+        {
+          "author": "Estudio de Historia Administrativa",
+          "work": "Gestión del Tesoro Público y Rendición de Cuentas en la Administración Islámica Temprana",
+          "tension": "Gestión del erario público (bayt al-mal) como base responsable del bienestar social general."
+        }
+      ]
+    },
+    "vaka_14": {
+      "title": "Autoridad Política Sobre el Banco Central y los Órganos Técnicos",
+      "vignette": "Durante una grave crisis de deuda e inflación, un gobierno electo gana las elecciones prometiendo tasas bajas y expansión del gasto público para proteger el empleo. Sin embargo, el Banco Central y el consejo fiscal, legalmente independientes, advierten que esa política hundirá la moneda en seis meses, suben con fuerza las tasas y frenan la inversión pública. El parlamento prepara una votación para recortar la independencia de los órganos técnicos y subordinar la política monetaria directamente al ejecutivo electo.",
+      "mirror_principle": null,
+      "result_insight": "Este caso muestra a quién concedes la última palabra cuando el mandato democrático choca con el criterio técnico y los contrapesos institucionales, midiendo la tensión entre ética de la responsabilidad y voluntad electoral.",
+      "options": {
+        "A": "Preservar la plena independencia del Banco Central y el poder de veto de los consejos técnicos, usando frenos constitucionales para impedir que el populismo electoral destruya la economía.",
+        "B": "Transferir la decisión final de política monetaria y fiscal al gobierno electo, rechazando como antidemocrático que tecnócratas no votados decidan en solitario el sustento de millones.",
+        "C": "Mantener la independencia operativa de instrumentos del banco, pero exigir que las metas anuales de inflación y empleo se negocien conjuntamente con el parlamento cada año.",
+        "D": "Limitar tanto la arbitrariedad política como el monopolio burocrático sujetando la oferta monetaria y el déficit fiscal a reglas matemáticas legales fijas que estrechen la discrecionalidad de ambos lados."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si el Alza Fuerte de Tasas Quiebra Cientos de Miles de Pequeños Comercios en Un Año?",
+          "prompt": "El ajuste agresivo del Banco Central independiente salva la moneda, pero al secarse el crédito cierran pequeños talleres en provincias, se duplica el desempleo y los votantes se alejan de la democracia diciendo que 'el voto no cambia nada'.",
+          "options": {
+            "1": "Aplazar la medicina amarga dispara una hiperinflación peor para todos; mantengo la independencia del banco y alivio a los pequeños comercios con apoyos sociales focalizados dentro del presupuesto.",
+            "2": "Agrego el empleo máximo junto con la inflación como doble mandato legal del banco, aunque cuando ambos objetivos chocan la política se vuelve difusa y cuesta más frenar los precios.",
+            "3": "Cuando una tecnocracia que no rinde cuentas destruye el tejido social, se hunde la legitimidad democrática; someto la política monetaria a supervisión parlamentaria."
+          }
+        },
+        "B": {
+          "title": "¿Y Si las Tasas Bajas del Gobierno Electo Detonan Hiperinflación en Ocho Meses?",
+          "prompt": "El gobierno electo cumple su promesa, baja tasas y abre el gasto; el empleo sube seis meses, pero al octavo la moneda pierde la mitad de su valor, los salarios se evaporan y la pobreza supera el nivel previo.",
+          "options": {
+            "1": "El castigo por una mala política deben aplicarlo los votantes en la siguiente elección, no los burócratas; en democracia es esencial el derecho a aprender del propio error.",
+            "2": "Mantengo la política monetaria en el ámbito parlamentario pero impido que el ejecutivo fije tasas en solitario exigiendo mayoría calificada del parlamento, lo que paraliza respuestas rápidas ante choques de mercado.",
+            "3": "El impulso electoral de corto plazo lleva la economía al precipicio; debe restituirse plena independencia constitucional al Banco Central."
+          }
+        },
+        "C": {
+          "title": "¿Y Si Parlamento y Banco Central Se Bloquean Cada Año Sobre las Metas?",
+          "prompt": "En la práctica la negociación conjunta convierte cada cierre presupuestario en una crisis política feroz; los mercados, alarmados por la incertidumbre, encarecen sin cesar el endeudamiento del país.",
+          "options": {
+            "1": "Aunque negociar sea áspero, es el precio de la rendición democrática; agrego una regla automática de prórroga de la meta previa en caso de bloqueo.",
+            "2": "Paso el horizonte de metas de anual a cuatrienal para desvincularlo del calendario electoral, aunque atarse a cuatro años resta flexibilidad ante crisis globales.",
+            "3": "La conducción bicéfala destruye la confianza de los mercados; abandono la negociación conjunta y otorgo independencia constitucional plena al Banco Central."
+          }
+        },
+        "D": {
+          "title": "¿Y Si un Terremoto o Pandemia Golpea Mientras la Regla Matemática Bloquea el Auxilio?",
+          "prompt": "Un gran terremoto sacude al país, pero la regla matemática rígida que congela el déficit y la emisión impide liberar fondos de rescate y reconstrucción de urgencia.",
+          "options": {
+            "1": "No rompo la regla; financio el auxilio únicamente con fondos de seguro reservados de antemano y recortes en partidas existentes.",
+            "2": "Incorporo una cláusula estrecha de excepción por catástrofe activable solo con dos tercios del parlamento, aunque en una cámara polarizada la falta de acuerdo puede paralizar la ayuda.",
+            "3": "La realidad no cabe en fórmulas rígidas; derogo la regla fija y vuelvo a una discrecionalidad flexible en crisis."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Max Weber",
+          "work": "La Política como Vocación",
+          "tension": "Distinción entre una ética de la convicción basada en promesas y una ética de la responsabilidad que rinde cuentas por consecuencias previsibles."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Sobre la Libertad",
+          "tension": "Riesgo de que concentrar toda decisión en una clase burocrática sin control atrofie la iniciativa ciudadana."
+        },
+        {
+          "author": "Aristóteles",
+          "work": "Política",
+          "tension": "Equilibrio constitucional entre mérito técnico en la función pública y amplia participación popular."
+        }
+      ]
+    },
+    "vaka_15": {
+      "title": "Castigo y Restauración en el Delito Callejero",
+      "vignette": "En medio de una contracción económica en una gran ciudad portuaria, los hurtos organizados, asaltos y pandillas juveniles crecen un cuarenta por ciento en dos años. Comerciantes y vecinos temen salir de noche y exigen largas penas obligatorias de prisión, eliminación de rebajas y patrullaje policial intensivo. Los criminólogos sostienen que las penas duras empujan a jóvenes infractores hacia pandillas más profesionales en prisión y piden trasladar presupuesto a rehabilitación semiabierta, capacitación laboral y trabajo social barrial.",
+      "mirror_principle": null,
+      "result_insight": "Este caso muestra si, ante el deterioro de la seguridad cotidiana, te inclinas hacia la autoridad estatal disuasiva o hacia la restauración social y la política preventiva.",
+      "options": {
+        "A": "Imponer penas obligatorias severas para asaltos y delitos de pandilla, suprimir beneficios penitenciarios y duplicar la presencia policial en barrios críticos, priorizando disuasión y seguridad inmediata en las calles.",
+        "B": "Sustituir la cárcel en primeros delitos no violentos por capacitación laboral obligatoria, reparación a la víctima y libertad vigilada comunitaria, invirtiendo en causas sociales en lugar de cárceles.",
+        "C": "Aplicar penas duras sin concesiones a cabecillas y reincidentes, pero derivar a infractores primerizos menores de 21 años a una vía separada de rehabilitación con educación y empleo garantizado.",
+        "D": "En lugar de ampliar presupuestos policiales y carcelarios centrales, transferir fondos y atribuciones directas a consejos barriales de seguridad y juventud integrados por comerciantes, familias y municipio."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si en Cinco Años las Cárceles Colapsan y los Jóvenes Salen Más Violentos?",
+          "prompt": "Durante dos años baja el delito callejero, pero al quinto año las prisiones duplican su capacidad; jóvenes condenados severamente por hurtos menores se integran a bandas organizadas adentro y salen mucho más peligrosos.",
+          "options": {
+            "1": "La salida no es suavizar castigos, sino rediseñar las prisiones para separar por completo a primerizos de bandas endurecidas manteniendo la disuasión.",
+            "2": "Mantengo penas severas para asaltos violentos y derivo a primerizos no violentos a rehabilitación, aunque esto no resuelve el hacinamiento y multiplica la carga de evaluación judicial.",
+            "3": "El punitivismo puro se convierte en fábrica de delito; retiro fondos de cárceles y los vuelco a política social preventiva y rehabilitación."
+          }
+        },
+        "B": {
+          "title": "¿Y Si un Joven en Libertad Vigilada Hiere Gravemente a un Comerciante en la Segunda Semana?",
+          "prompt": "A las dos semanas de ingresar en rehabilitación, un joven hiere de gravedad a un tendero del barrio durante un robo. Los comercios bajan persianas y el vecindario protesta por 'proteger más al delincuente que a la víctima'.",
+          "options": {
+            "1": "Un episodio doloroso aislado no invalida la evidencia científica; endurezco la evaluación de riesgo sin renunciar a la justicia restaurativa.",
+            "2": "Restrinjo la rehabilitación solo a delitos patrimoniales y exijo prisión preventiva ante el menor indicio de violencia, lo que deja insatisfechas a las familias afectadas mientras vuelve a inflar las cárceles.",
+            "3": "La seguridad de vecinos inocentes no puede ser un experimento; vuelvo a prisión obligatoria y disuasión policial intensiva."
+          }
+        },
+        "C": {
+          "title": "¿Y Si los Cabecillas Empujan Deliberadamente a Menores de 21 Años al Frente?",
+          "prompt": "Al entrar en vigor la doble vía, las pandillas explotan el corte de edad encargando asaltos y robos armados a jóvenes de 18 a 20 años sin antecedentes.",
+          "options": {
+            "1": "No cierro la vía de rehabilitación juvenil, pero elevo a cadena perpetua la pena de los cabecillas instigadores e intensifico la inteligencia policial.",
+            "2": "Conservo el límite etario pero excluyo de rehabilitación a jóvenes con vínculo probado con pandillas, aunque probar esa afiliación alarga los juicios durante años.",
+            "3": "El crimen organizado explota la excepción; estrecho la distinción por edad y aplico penas disuasivas uniformes a todo delito callejero grave."
+          }
+        },
+        "D": {
+          "title": "¿Y Si Algunos Consejos Barriales Arman Patrullas Callejeras Sin Control Judicial?",
+          "prompt": "En dos barrios con atribuciones transferidas, los consejos de seguridad actúan como patrullas paralelas intimidando y expulsando sin proceso legal a jóvenes o trabajadores migrantes que les desagradan.",
+          "options": {
+            "1": "No elimino la participación vecinal, pero limito los consejos estrictamente a proyectos juveniles y alumbrado, reservando toda facultad policial al cuerpo regular.",
+            "2": "Corto fondos a los dos barrios abusivos poniéndolos bajo fiscalía y mantengo el esquema donde funciona, aunque esa aplicación desigual rompe la unidad jurídica urbana y genera percepción de doble rasero.",
+            "3": "Cuando la seguridad se delega en grupos locales muta en poder extralegal; devuelvo toda competencia a la policía y justicia estatales centrales."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Nicolás Maquiavelo",
+          "work": "El Príncipe",
+          "tension": "Equilibrio frágil entre el temor constante al castigo y el consentimiento social para preservar el orden público."
+        },
+        {
+          "author": "Thomas Hobbes",
+          "work": "Leviatán",
+          "tension": "Certeza y previsibilidad legal de las penas como requisito tanto del orden público como de la seguridad jurídica."
+        },
+        {
+          "author": "Al-Mawardi",
+          "work": "Las Ordenanzas de Gobierno (Al-Ahkam al-Sultaniyyah)",
+          "tension": "Apartar penas severas ante la duda y basar el enjuiciamiento en el rigor probatorio y la intención."
+        }
+      ]
+    },
+    "vaka_16": {
+      "title": "Supervisión Pública de Algoritmos Polarizadores en Redes Sociales",
+      "vignette": "Estudios universitarios independientes revelan que los algoritmos de recomendación de las tres mayores redes sociales amplifican contenidos de ira, miedo y odio cuatro veces más que publicaciones ordinarias. Antes de las elecciones crece la tensión social y se erosiona rápidamente la confianza institucional. El parlamento debate facultar a un consejo independiente para auditar algoritmos por interés público y prohibir el ordenamiento basado en indignación; los críticos temen que esa atribución se convierta en un arma gubernamental para invisibilizar noticias críticas.",
+      "mirror_principle": null,
+      "result_insight": "Este caso revela qué amenaza consideras mayor en la esfera pública digital: la manipulación con fines de lucro de plataformas privadas o el riesgo de control estatal sobre el flujo informativo.",
+      "options": {
+        "A": "Facultar a un consejo público independiente para auditar algoritmos e imponer multas severas a sistemas polarizadores, protegiendo el espacio público democrático frente a la ingeniería comercial de la ira.",
+        "B": "Prohibir tajantemente que el Estado intervenga en el ordenamiento de contenidos o algoritmos, sosteniendo que la alfabetización mediática y la libre competencia entre plataformas son la única salida legítima.",
+        "C": "Negar al Estado facultades de censura o clasificación, pero obligar por ley a todas las plataformas a abrir sus algoritmos a inspección transparente y permitir a cada usuario elegir orden cronológico o filtros de terceros.",
+        "D": "Más allá de regular plataformas privadas globales, construir una red digital pública sin publicidad, sin fines de lucro y de código abierto como alternativa real para la ciudadanía."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si el Nuevo Gobierno Cambia el Consejo y Tacha Noticias Opositoras de 'Polarizadoras'?",
+          "prompt": "Tras las elecciones, el nuevo gobierno nombra afines en el consejo independiente y multa a plataformas que no oculten investigaciones de corrupción etiquetándolas como 'contenido polarizador que mina la confianza institucional'.",
+          "options": {
+            "1": "No renuncio a fiscalizar algoritmos; la salida no es disolver el consejo, sino exigir mayoría parlamentaria calificada y control judicial para designar a sus miembros.",
+            "2": "Retiro al consejo la facultad de juzgar contenidos y lo limito a verificar transparencia y opción cronológica, aunque esto no baste para frenar el uso voluntario de algoritmos de indignación.",
+            "3": "El control estatal de contenidos acaba inevitablemente en censura; cierro el consejo por completo y dejo libre el espacio digital."
+          }
+        },
+        "B": {
+          "title": "¿Y Si un Bulo Amplificado por Algoritmos Desata un Ataque Tumultuario en un Barrio?",
+          "prompt": "En semana electoral el algoritmo de ira de una plataforma difunde a millones de pantallas un video falso sobre una agresión contra una minoría, y esa noche incendian comercios en un distrito.",
+          "options": {
+            "1": "Persigo penalmente con todo rigor a quienes cometieron violencia, pero sigo sin abrir la puerta a que el Estado intervenga contenidos o algoritmos.",
+            "2": "No regulo contenidos, pero obligo a ofrecer un interruptor para apagar algoritmos y acceso independiente a investigadores, aunque la mayoría nunca cambia ajustes y persiste el riesgo de violencia.",
+            "3": "La ingeniería comercial de la ira produce violencia tangible; apoyo un consejo público independiente con poder de auditoría y multas severas."
+          }
+        },
+        "C": {
+          "title": "¿Y Si el Noventa y Cinco Por Ciento Nunca Cambia el Algoritmo Predeterminado?",
+          "prompt": "Se aprueban la transparencia y el orden cronológico opcional, pero solo un cinco por ciento entra a configuración para cambiarlo; casi toda la población sigue atrapada en el flujo polarizador por defecto.",
+          "options": {
+            "1": "Una vez ofrecida una opción real debe respetarse la elección de las personas; el Estado no debe ordenar por la fuerza la pantalla de los adultos.",
+            "2": "Fijo por ley el orden cronológico como predeterminado exigiendo activación manual del algoritmo, lo que dificulta descubrir pequeños creadores y desata largos litigios con las plataformas.",
+            "3": "La mera transparencia no funciona en la práctica; paso a supervisión pública que prohíba directamente modelos de ordenamiento basados en ira."
+          }
+        },
+        "D": {
+          "title": "¿Y Si la Red Digital Pública Atrae Pocos Usuarios y Se Vuelve una Carga Fiscal?",
+          "prompt": "La red pública de código abierto cuesta mucho, pero el efecto de red y el entretenimiento mantienen al noventa por ciento en plataformas privadas globales; el proyecto público queda reducido a un nicho costoso.",
+          "options": {
+            "1": "Como la radiodifusión pública, la infraestructura digital pública existe por garantía democrática y no por lucro; sigo sosteniéndola mediante escuelas y avisos oficiales.",
+            "2": "Impulso un estándar de protocolo abierto y obligo a las plataformas privadas a interoperar con él, aunque la adaptación técnica toma años y los gigantes amenazan con abandonar el mercado.",
+            "3": "El Estado no logra operar redes sociales con éxito; cierro la red pública y me concentro en reglas de transparencia para las plataformas globales existentes."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Philipp Lorenz-Spreen y col.",
+          "work": "Medios Digitales y Democracia: Revisión Sistemática Global",
+          "tension": "Efectos empíricos del ecosistema digital sobre la confianza institucional, la polarización política y la participación democrática."
+        },
+        {
+          "author": "Sergei Guriev y Daniel Treisman",
+          "work": "Dictadores de la Información (Spin Dictators)",
+          "tension": "Cómo los regímenes autoritarios modernos consolidan poder gestionando el flujo de información, la censura y la percepción pública en vez de violencia abierta."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Sobre la Libertad",
+          "tension": "Tendencia de la opinión pública y la presión mayoritaria a estrechar el espacio de expresión individual incluso en gobiernos representativos."
+        }
+      ]
+    },
+    "vaka_17": {
+      "title": "Red Central Obligatoria de Datos en Pandemias y Desastres",
+      "vignette": "Ante una pandemia respiratoria letal de rápida propagación y riesgo sísmico simultáneo, el Centro Nacional de Crisis propone conectar obligatoriamente la ubicación telefónica en tiempo real y los historiales hospitalarios de toda la ciudadanía a una sola red central de alerta temprana. Los epidemiólogos informan que esa red rastreará cadenas de contagio y ubicará sobrevivientes bajo escombros en horas, salvando miles de vidas. Sin embargo, organizaciones civiles y gobiernos locales advierten que semejante red centralizada perdurará como vigilancia permanente tras la crisis.",
+      "mirror_principle": "Hasta dónde pueden replegarse la autonomía individual y el consentimiento frente a una coerción estatal fuerte y centralizada que invoca proteger a toda la sociedad.",
+      "result_insight": "Este caso mide cuánto espacio concedes a la coerción estatal centralizada frente a amenazas concretas contra la vida y la coordinación de desastres. Emparejado con el fondo obligatorio de pensiones, muestra si legitimas la intervención estatal solo ante emergencias de seguridad o también en protección económica.",
+      "options": {
+        "A": "Otorgar al Centro Nacional de Crisis facultad para recolectar en tiempo real datos de ubicación y salud de forma centralizada, priorizando la capacidad estatal para salvar miles de vidas sobre la privacidad individual.",
+        "B": "Rechazar rotundamente la recolección obligatoria; trabajar solo con datos anonimizados de voluntarios con consentimiento expreso, asumiendo las demoras por baja participación como el precio de la libertad.",
+        "C": "No concentrar los datos en un centro nacional único; permitir solo a oficinas sanitarias regionales y mesas locales de crisis conservar registros cifrados acotados a su territorio, evitando vigilancia central aunque la coordinación entre ciudades sea más lenta.",
+        "D": "Aprobar la recolección central obligatoria estrictamente por noventa días con renovación parlamentaria, exigiendo por ley el borrado automático bajo supervisión judicial independiente al vencer el plazo."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si al Terminar la Pandemia Mantienen Abierta la Red para Vigilancia Policial?",
+          "prompt": "La pandemia queda controlada, pero la autoridad de seguridad interior presenta un proyecto para volver permanente la red central de ubicación alegando su eficacia para hallar desaparecidos y delincuentes.",
+          "options": {
+            "1": "No desmantelo una tecnología probada para la seguridad y el orden público; respaldo el uso permanente de la red central sujeto a orden judicial.",
+            "2": "Apago el sistema para uso diario pero conservo los servidores precintados en reserva, lo que genera altos costos de mantenimiento y deja abierta la reactivación por orden administrativa.",
+            "3": "Los poderes de emergencia terminan en vigilancia permanente; ordeno destruir físicamente la base de datos y prohibir constitucionalmente la recolección central obligatoria."
+          }
+        },
+        "B": {
+          "title": "¿Y Si la Participación Voluntaria Queda en Veinte Por Ciento y una Segunda Ola Colapsa Hospitales?",
+          "prompt": "Solo una quinta parte de la población instala la aplicación voluntaria; sin rastreo de contactos el brote se desborda, se saturan las terapias intensivas y las muertes evitables superan los miles.",
+          "options": {
+            "1": "Es un saldo terrible, pero no suprimo la privacidad mediante coerción estatal; lanzo campañas cívicas transparentes para elevar la adhesión voluntaria.",
+            "2": "Sigo sin obligar el rastreo de ubicación, pero exijo un pase sanitario anónimo para entrar en recintos públicos cerrados, lo que recarga pesadamente a comercios e inspectores.",
+            "3": "El consentimiento individual no basta para proteger a la sociedad en una pandemia de esta magnitud; paso de inmediato a una red central obligatoria y temporal."
+          }
+        },
+        "C": {
+          "title": "¿Y Si Dos Regiones Vecinas No Comparten Datos y el Brote Se Extiende a Todo el País?",
+          "prompt": "Al usar software distinto y demorar el intercambio de datos entre municipios, portadores que cruzan entre regiones pasan días sin detectarse y el brote se propaga por toda la nación.",
+          "options": {
+            "1": "Tampoco paso a una base central única; impongo un estándar abierto común de datos a las juntas locales para coordinar desde abajo.",
+            "2": "Mantengo los datos en el nivel local pero construyo un puente central de cruce solo en terminales interurbanas, una arquitectura híbrida costosa que abre nuevas brechas de seguridad.",
+            "3": "Un desastre de escala nacional no se controla con sistemas locales fragmentados; transfiero toda la autoridad a una única red central de crisis."
+          }
+        },
+        "D": {
+          "title": "¿Y Si el Parlamento Prorroga el Plazo de Noventa Días Seis Veces Seguidas?",
+          "prompt": "Invocando cada tres meses una nueva variante o informe de riesgo, la mayoría parlamentaria prorroga la obligatoriedad durante año y medio; el límite supuestamente temporal se vuelve permanente en los hechos.",
+          "options": {
+            "1": "Si un parlamento electo prorroga porque persiste el riesgo, funciona el procedimiento democrático; mantengo el mecanismo de renovación temporal.",
+            "2": "Exijo mayoría calificada de dos tercios tras la segunda prórroga, aunque esto arriesga que un veto opositor paralice la respuesta durante una crisis realmente grave.",
+            "3": "Las excepciones temporales se vuelven permanentes en manos políticas; elimino la recolección central obligatoria incluso con límite de tiempo."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Thomas Hobbes",
+          "work": "Leviatán",
+          "tension": "Capacidad del Estado para resguardar la vida física como fundamento principal de la obediencia ciudadana a la autoridad política."
+        },
+        {
+          "author": "John Locke",
+          "work": "Segundo Tratado sobre el Gobierno Civil",
+          "tension": "Principio de que individuos naturalmente libres no pueden quedar sometidos a autoridad política ilimitada sin consentimiento expreso."
+        },
+        {
+          "author": "Elinor Ostrom",
+          "work": "Más Allá de los Mercados y los Estados: Gobernanza Policéntrica",
+          "tension": "Despliegue de mecanismos de seguimiento y control en capas locales y policéntricas en lugar de concentrarlos en un único centro."
+        }
+      ]
+    },
+    "vaka_18": {
+      "title": "Fondo Nacional Obligatorio de Pensiones o Ahorro Individual",
+      "vignette": "En un país que envejece con rapidez, el sistema previsional actual es deficitario y gran parte de los trabajadores no logra ahorrar por cuenta propia para la vejez. La autoridad nacional de seguridad social propone una retención obligatoria del dieciocho por ciento del salario bruto reunida en un único fondo nacional centralizado que garantice una pensión básica igual para todos. Sus críticos sostienen que retener por la fuerza casi la quinta parte del ingreso recorta la libertad individual y piden abrir cuentas personales voluntarias y cajas profesionales locales.",
+      "mirror_principle": "Hasta dónde pueden replegarse la autonomía individual y el consentimiento frente a una coerción estatal fuerte y centralizada que invoca proteger a toda la sociedad.",
+      "result_insight": "Si rechazaste la coerción estatal centralizada en la red de datos ante desastres pero la apoyaste en las pensiones obligatorias, o a la inversa, ves cómo cambia tu frontera de autonomía individual entre amenazas de seguridad y respaldo económico.",
+      "options": {
+        "A": "Aprobar la retención obligatoria del dieciocho por ciento y un fondo nacional centralizado único, subordinando la libre disposición salarial a una sólida garantía pública contra la pobreza en la vejez.",
+        "B": "Suprimir la retención estatal obligatoria; permitir que cada trabajador gaste o invierta libremente su salario en cuentas personales, rechazando la tutela estatal sobre el dinero de personas adultas.",
+        "C": "No crear un fondo estatal único; mantener el aporte obligatorio, pero dejar que cada trabajador elija dónde acumularlo entre colegios profesionales locales, sindicatos o fondos privados regulados.",
+        "D": "Imponer únicamente un seguro básico centralizado muy modesto para evitar la indigencia, dejando todo ahorro previsional por encima de ese piso a la elección voluntaria individual en el mercado."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si el Gobierno Usa el Fondo Central de Pensiones para Cubrir Déficits Fiscales?",
+          "prompt": "Cinco años después el gobierno canaliza el enorme fondo central hacia bonos públicos de bajo interés; la alta inflación licúa un tercio del ahorro real de los jubilados.",
+          "options": {
+            "1": "No abandono el fondo nacional de solidaridad; separo su gestión del poder ejecutivo bajo auditoría independiente y blindaje constitucional.",
+            "2": "Mantengo la mitad en el fondo público obligatorio y divido la otra mitad en cuentas personales, lo que debilita la capacidad del fondo para pagar pensiones básicas y eleva los costos administrativos.",
+            "3": "Las grandes sumas concentradas en manos estatales terminan gastándose con fines políticos; disuelvo el fondo central y paso a cuentas individuales de jubilación."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Veinte Años Después Un Tercio de los Adultos Mayores Carece de Todo Ahorro?",
+          "prompt": "Al terminar la retención obligatoria, los trabajadores destinan sus ingresos al alquiler y consumo diario; veinte años después millones de ancianos llegan sin ahorros y saturan las ayudas estatales de emergencia.",
+          "options": {
+            "1": "Los adultos deben asumir las consecuencias de sus decisiones; no restablezco aportes obligatorios y me limito a entidades benéficas y asistencia focalizada contra la indigencia.",
+            "2": "No impongo retención forzosa, pero inscribo automáticamente a cada nuevo empleado en una cuenta de ahorro con salida por solicitud escrita, sabiendo que la mitad de los trabajadores de bajos ingresos saldrá y quedará desprotegida.",
+            "3": "La naturaleza humana subestima los riesgos de largo plazo y la factura siempre regresa a la sociedad; restablezco un sistema nacional obligatorio de pensiones."
+          }
+        },
+        "C": {
+          "title": "¿Y Si Dos Grandes Cajas Privadas Quiebran por Malas Inversiones y Perjudican a Cientos de Miles?",
+          "prompt": "Dos grandes fondos profesionales y privados elegidos por trabajadores quiebran tras apuestas financieras riesgosas; los jubilados afectados exigen que el tesoro público cubra sus pérdidas.",
+          "options": {
+            "1": "Si otorgamos libre elección de fondo, afiliados y gestores deben asumir el riesgo; rechazo el rescate fiscal y persigo judicialmente solo el fraude.",
+            "2": "Sumo garantías estatales de depósito y estrictos topes de inversión a los fondos, lo que reduce su rentabilidad y carga al presupuesto con garantías ocultas.",
+            "3": "Un resguardo vital como la jubilación no puede quedar expuesto al riesgo de cajas fragmentadas; concentro todos los ahorros en un único fondo público centralizado."
+          }
+        },
+        "D": {
+          "title": "¿Y Si la Pensión Básica Modesta No Alcanza Ni para el Alquiler en Grandes Ciudades?",
+          "prompt": "El seguro básico obligatorio evita el hambre, pero la inflación y los alquileres dejan a los jubilados sin ahorro privado sobreviviendo apenas con alimentos básicos y sufriendo una caída brusca de calidad de vida.",
+          "options": {
+            "1": "La función estatal es estrictamente prevenir la indigencia absoluta; un mayor bienestar depende del ahorro individual durante la vida activa.",
+            "2": "Indexo la pensión básica al costo de vida regional, aunque esto incentive migrar hacia ciudades caras y vuelva imprevisible el equilibrio presupuestario.",
+            "3": "Un piso mínimo por sí solo no asegura una vejez digna; elevo las tasas de aporte obligatorio y paso a una pensión pública centralizada robusta."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Friedrich A. Hayek",
+          "work": "Camino de Servidumbre",
+          "tension": "Riesgo de que la promesa estatal de seguridad económica absoluta estreche la libertad de elección y la independencia individual."
+        },
+        {
+          "author": "Estudio de Historia Administrativa",
+          "work": "Gestión del Tesoro Público y Rendición de Cuentas en la Administración Islámica Temprana",
+          "tension": "Tradición de proveer estipendios regulares y resguardo en la vejez o necesidad desde el tesoro público (bayt al-mal)."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "La Gran Transformación",
+          "tension": "Fragilidad social generada cuando el ingreso y sustento de los trabajadores quedan expuestos sin resguardo a vaivenes de mercado."
+        }
+      ]
+    },
+    "vaka_19": {
+      "title": "Laudo Arbitral Internacional y Tesoro Público",
+      "vignette": "Hace años el Estado firmó un gran contrato de infraestructura hídrica y energética con un consorcio extranjero que incluye arbitraje internacional vinculante. Cuando el parlamento aprueba normas ambientales estrictas basadas en nueva evidencia científica para proteger la cuenca fluvial, el consorcio detiene la obra y un tribunal arbitral internacional condena al Estado a pagar una indemnización equivalente al cuatro por ciento del presupuesto anual de salud. Pagar retrasará hospitales públicos; negarse a pagar disparará el costo de financiamiento externo y congelará la inversión extranjera.",
+      "mirror_principle": null,
+      "result_insight": "Este caso pone a prueba qué costo consideras más soportable cuando la credibilidad contractual internacional y la previsibilidad jurídica chocan directamente con la soberanía ambiental y presupuestaria democrática.",
+      "options": {
+        "A": "Pagar el laudo arbitral íntegramente y a tiempo, preservando la credibilidad internacional de los tratados y la confianza inversora pese a los duros recortes presupuestarios.",
+        "B": "Declarar que una ley democrática de protección ambiental y sanitaria no puede ser penalizada por arbitraje comercial y rechazar la ejecución invocando soberanía constitucional.",
+        "C": "No rechazar jurídicamente el laudo, pero llevar al consorcio a una reestructuración a diez años con quita parcial condicionada a remediación ambiental conjunta.",
+        "D": "Honrar este laudo vigente, pero aprobar una regla constitucional que excluya el arbitraje comercial de futuros tratados de inversión y resguarde expresamente leyes ambientales y sanitarias."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si el Pago Retrasa Dos Hospitales Regionales y Estalla la Indignación?",
+          "prompt": "El año del pago los recortes aplazan dos nuevos hospitales públicos y una red de agua potable en provincias pobres; la ciudadanía sale a protestar acusándote de pagar a empresas extranjeras a costa de la salud local.",
+          "options": {
+            "1": "El dolor inmediato es real, pero quebrar pacta sunt servanda encarecería tanto la deuda que haría imposibles muchos más hospitales; sostengo el pago.",
+            "2": "Mantengo el cumplimiento pero financio el laudo no recortando salud, sino con un recargo extraordinario a grandes energéticas y mineras, aunque ello enfríe nuevas inversiones.",
+            "3": "Ningún tribunal comercial debe vaciar la atención sanitaria básica; suspendo el pago y paso a reestructuración soberana."
+          }
+        },
+        "B": {
+          "title": "¿Y Si Cae la Calificación Crediticia y los Bancos Extranjeros Cortan el Crédito Comercial?",
+          "prompt": "Tres meses después de rechazar el laudo, tribunales extranjeros embargan activos comerciales estatales en el exterior, las tasas soberanas se duplican y la industria local pierde crédito para importar insumos.",
+          "options": {
+            "1": "Aun con un costo económico severo, no entregaré a árbitros comerciales extranjeros el derecho del parlamento a legislar sobre ambiente y salud.",
+            "2": "Para levantar embargos ofrezco un acuerdo con descuento dejando constancia formal de que no sienta precedente, aunque la confianza financiera tarde años en sanar.",
+            "3": "El costo de quedar aislado de las finanzas globales supera ampliamente la indemnización; reconozco el fallo y pacto un calendario de pagos."
+          }
+        },
+        "C": {
+          "title": "¿Y Si el Consorcio Rechaza la Quita y Embarga Activos Estatales en el Exterior?",
+          "prompt": "En la mesa de negociación el consorcio descarta cualquier rebaja y obtiene embargos preventivos sobre ingresos de la aerolínea y puertos públicos en Europa; la reputación comercial se desploma.",
+          "options": {
+            "1": "Pese a los embargos mantengo la postura en la mesa, usando presión diplomática y escrutinio internacional para forzar una rebaja.",
+            "2": "Acepto el capital principal pero propongo bonos soberanos a cinco años a cambio de condonar intereses acumulados, sumando carga presupuestaria plurianual.",
+            "3": "El costo colateral de dilatar ya supera al propio laudo; pago de inmediato para levantar los embargos."
+          }
+        },
+        "D": {
+          "title": "¿Y Si Prohibir Futuros Arbitrajes Paraliza Inversiones en Energía Limpia?",
+          "prompt": "Tras prohibir constitucionalmente el arbitraje comercial en futuros contratos, tres grandes consorcios de energías renovables cancelan proyectos multimillonarios alegando alto riesgo político en tribunales internos.",
+          "options": {
+            "1": "La seguridad inversora debe nacer de una justicia nacional genuinamente independiente y no de tribunales privados extranjeros; mantengo la regla constitucional.",
+            "2": "En vez de prohibición absoluta, autorizo una corte regional multilateral transparente con excepciones ambientales expresas, aunque construirla lleve años.",
+            "3": "Frenar la inversión detiene tanto la energía limpia como el empleo; reabro el arbitraje internacional incorporando una cláusula ambiental vinculante."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Dani Rodrik",
+          "work": "Populismo y Economía de la Globalización",
+          "tension": "Cómo las reglas de hiperglobalización estrechan el margen de la política nacional democrática para regular por el interés público (trilema de la globalización)."
+        },
+        {
+          "author": "Montesquieu",
+          "work": "El Espíritu de las Leyes",
+          "tension": "Cómo el comercio internacional y el derecho de gentes descansan en la confianza mutua y la previsibilidad jurídica."
+        },
+        {
+          "author": "Al-Shaybani y Al-Sarakhsi",
+          "work": "Sharh Kitab al-Siyar al-Kabir (Tratado de Derecho Internacional)",
+          "tension": "Tensión jurídica clásica entre la fidelidad vinculante a los pactos estatales (pacta sunt servanda) y la prevención de daño público grave."
+        }
+      ]
+    },
+    "vaka_20": {
+      "title": "Fuga de Cerebros Financiada por el Estado y Servicio Obligatorio",
+      "vignette": "Casi la mitad de quienes se gradúan en facultades públicas gratuitas de medicina e ingeniería financiadas con impuestos emigra en los dos años posteriores al título hacia países que pagan el triple. Los hospitales públicos rurales sufren grave escasez de especialistas mientras se estrecha el presupuesto universitario. El parlamento debate exigir cuatro años de servicio nacional o el reembolso del costo formativo a los graduados de carreras públicas gratuitas; los críticos advierten que restringe la libertad de circulación y carrera, y sostienen que la única vía legítima es mejorar condiciones laborales.",
+      "mirror_principle": null,
+      "result_insight": "Este caso revela dónde sitúas el peso moral cuando la solidaridad pública y la reciprocidad fiscal chocan con la movilidad individual y la libertad de carrera global.",
+      "options": {
+        "A": "Exigir cuatro años de servicio nacional o el reembolso del costo real de formación a los graduados de medicina e ingeniería públicas gratuitas, asegurando que la inversión tributaria regrese a la sociedad.",
+        "B": "No imponer servicio obligatorio ni tasa de salida; considerar inviolable la libertad individual de movilidad y competir por el talento únicamente mejorando salarios y entorno laboral.",
+        "C": "Convertir la matrícula pública en un préstamo condicionado que se condona un veinticinco por ciento por cada año trabajado en el país, mientras quien emigra lo devuelve en cuotas.",
+        "D": "Descartar mandatos centrales y permitir que municipios y hospitales regionales ofrezcan becas directas a estudiantes con contratos voluntarios de retorno local."
+      },
+      "followups": {
+        "A": {
+          "title": "¿Y Si los Mejores Estudiantes de Secundaria Se Marchan Directamente a Universidades Extranjeras?",
+          "prompt": "Tres años después de aprobar el servicio obligatorio, un tercio de los mejores promedios de secundaria descarta las universidades públicas locales y parte de inmediato al extranjero con becas externas.",
+          "options": {
+            "1": "Quien se forma con dinero público tiene reciprocidad con la sociedad; no puedo impedir que salgan tras la secundaria, pero mantengo la regla para graduados con fondos públicos.",
+            "2": "Reduzco el servicio obligatorio a dos años y otorgo prórrogas para doctorados o especialidades en el exterior, aunque gran parte de quienes obtienen prórroga tampoco regresa.",
+            "3": "La obligación está expulsando al mejor talento incluso antes; derogo el servicio obligatorio y apuesto por mejores salarios, fondos de investigación e incentivos voluntarios."
+          }
+        },
+        "B": {
+          "title": "¿Y Si el Presupuesto No Puede Igualar Salarios Extranjeros y Cierran Clínicas Rurales?",
+          "prompt": "Rechazas obligaciones y elevas los salarios un treinta por ciento dentro del límite fiscal, pero países más ricos siguen pagando el triple; la emigración continúa y cierran guardias y pediatría en doce distritos rurales.",
+          "options": {
+            "1": "No sacrificaré la libertad individual ni el derecho de circulación; cubro vacantes con intercambios médicos internacionales, telemedicina y convenios con el sector privado.",
+            "2": "No impongo mandatos generales, pero abro una línea paralela de becas altas solo para quienes se comprometan con zonas rurales, lo que divide recursos sin cerrar pronto el déficit.",
+            "3": "No podemos igualar salarios de potencias ricas mientras cierran clínicas pagadas con impuestos locales; adopto reembolso condicionado o servicio nacional."
+          }
+        },
+        "C": {
+          "title": "¿Y Si Empresas Extranjeras Pagan el Préstamo de Contado y Siguen Captando Talento?",
+          "prompt": "Bajo el préstamo condicionado, hospitales y tecnológicas extranjeras liquidan de un solo pago la deuda formativa como 'bono de contratación' y siguen llevándose al mejor talento; el préstamo se vuelve una comisión menor para empleadores ricos.",
+          "options": {
+            "1": "Al menos el tesoro público recupera íntegramente el costo formativo para educar a nuevas promociones; mantengo ese equilibrio fiscal sin retener a nadie por la fuerza.",
+            "2": "Duplico el monto de cancelación para emigrantes y destino esa recaudación a salarios médicos rurales, aunque esto endeuda severamente a profesionales sin patrocinador corporativo.",
+            "3": "Si compradores extranjeros ricos pueden comprar la obligación cívica con dinero, el sistema falla; restrinjo la exención en efectivo y paso a servicio efectivo."
+          }
+        },
+        "D": {
+          "title": "¿Y Si Solo las Ciudades Ricas Pueden Becar Mientras las Provincias Pobres Siguen Vacías?",
+          "prompt": "En el esquema de becas locales, las ciudades industriales prósperas captan fácilmente estudiantes, pero las provincias rurales más necesitadas carecen de presupuesto para becar y la brecha regional se agrava.",
+          "options": {
+            "1": "Conservo los contratos locales voluntarios pero creo un fondo central de compensación para financiar las becas de provincias pobres manteniendo la contratación en manos locales.",
+            "2": "Sumo exenciones fiscales nacionales y vivienda subvencionada para quienes elijan provincias pobres, lo que presiona el presupuesto y no cubre todas las especialidades.",
+            "3": "Cuando la capacidad fiscal local es desigual, la brecha regional no se cierra sola; paso a un marco nacional equitativo y vinculante de servicio público."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Albert O. Hirschman",
+          "work": "Salida, Voz y Lealtad",
+          "tension": "Cómo la mayor facilidad de salida (exit) de miembros calificados debilita la capacidad interna de reforma (voz) y la lealtad comunitaria."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "Sobre la Libertad",
+          "tension": "Límite moral que resguarda la soberanía del individuo sobre su talento y proyecto de vida frente a reclamos colectivos."
+        },
+        {
+          "author": "Ibn Jaldún",
+          "work": "La Muqaddimah (Introducción a la Historia)",
+          "tension": "Vínculo entre la continuidad del conocimiento y los oficios especializados (umran) y la cohesión pública."
+        }
+      ]
+    }
+  },
+  "mirror_confrontations": {
+    "pair_01": {
+      "title": "Confrontación de Coherencia: Urgencia y Límite de la Ley",
+      "prompt": "En el caso del dique en noche de inundación y en la restricción informativa en noche de pánico tomaste direcciones opuestas sobre el mismo principio central (procedimiento legal escrito frente a intervención ejecutiva urgente). ¿Dónde sitúas el límite moral o institucional real entre ambos casos?",
+      "options": {
+        "1": "El peligro físico inmediato para la vida humana justifica flexibilizar el procedimiento, mientras que el ejecutivo nunca debe tocar la expresión ni las comunicaciones sin orden judicial.",
+        "2": "La propiedad privada y el procedimiento escrito son inviolables, mientras que un freno administrativo es más legítimo frente a crisis sistémicas como un pánico financiero en cadena.",
+        "3": "Honestamente reaccioné de modo intuitivo en cada escenario; pensándolo mejor, debería aplicar con mayor coherencia o los límites legales escritos o la discrecionalidad de urgencia en ambos."
+      }
+    },
+    "pair_02": {
+      "title": "Confrontación de Coherencia: Recursos Materiales y Ámbito Cultural",
+      "prompt": "En la gestión del agua del valle árido y en el currículo local de las escuelas públicas tomaste direcciones opuestas entre uniformidad central y autonomía local. ¿Cuál es el fundamento real de esa distinción?",
+      "options": {
+        "1": "Los recursos físicos y ecológicos como el agua exigen conocimiento práctico local, mientras que la educación y la ciudadanía común se fragmentan sin estándares nacionales.",
+        "2": "Los recursos naturales pertenecen a toda la nación y requieren resguardo central, mientras que la autonomía cultural y educativa de comunidades diversas es irrenunciable.",
+        "3": "Percibí el riesgo de manera distinta en cada ámbito; en realidad necesito apoyar mi postura sobre lo local en un principio más coherente para ambos."
+      }
+    },
+    "pair_03": {
+      "title": "Confrontación de Coherencia: ¿Es Más Estratégico el Alimento o los Datos?",
+      "prompt": "En la importación de grano barato y en la nube global de inteligencia artificial hospitalaria decidiste en direcciones opuestas entre apertura global y soberanía estratégica. ¿Dónde comienza para ti la verdadera soberanía?",
+      "options": {
+        "1": "Los datos médicos y genéticos suponen un riesgo de seguridad irreversible, mientras que en bienes de mercado como alimentos la competencia global y el menor precio son más racionales.",
+        "2": "La producción de alimentos es condición básica de supervivencia nacional y debe protegerse, mientras que en tecnología médica que salva vidas como el diagnóstico oncológico la cooperación global es indispensable.",
+        "3": "Oscilé entre el beneficio inmediato y la dependencia de largo plazo según el contexto; necesito definir un umbral estratégico común para ambos."
+      }
+    },
+    "pair_04": {
+      "title": "Confrontación de Coherencia: Orden Barrial y Cohesión Nacional",
+      "prompt": "En las normas de descanso de la plaza histórica y en el requisito de lengua común para nuevos residentes elegiste lados opuestos entre cohesión social y pluralismo. ¿Qué separa estos dos planos según tu criterio?",
+      "options": {
+        "1": "A escala nacional una comunidad política no se sostiene sin idioma común ni vínculo cívico, mientras que dentro de la misma sociedad los estilos de vida cotidianos deben ser libres.",
+        "2": "Es natural que los vecinos de un barrio acuerden normas concretas de tranquilidad, mientras que a nivel nacional no debe reprimirse el pluralismo cultural y lingüístico.",
+        "3": "Protegí la libertad más cercana a mi propia vida y exigí orden en el ámbito más lejano; notar esa tensión resulta revelador."
+      }
+    },
+    "pair_05": {
+      "title": "Confrontación de Coherencia: Derecho a la Vivienda y Patentes Médicas",
+      "prompt": "En los topes al alquiler y en la licencia obligatoria del fármaco para enfermedades raras adoptaste posturas opuestas sobre incentivos de mercado e intervención pública. ¿Dónde debe detenerse realmente el mercado?",
+      "options": {
+        "1": "En un medicamento de vida o muerte las reglas de mercado pueden suspenderse, mientras que en vivienda los topes destruyen la oferta y agravan la escasez.",
+        "2": "La vivienda es una necesidad básica diaria de todos y requiere límites públicos, mientras que los medicamentos de alto riesgo nunca se desarrollarían sin seguridad de patentes.",
+        "3": "Respondí de distinto modo ante los afectados de cada caso; mi frontera entre mercado y protección social se adapta según el contexto."
+      }
+    },
+    "pair_06": {
+      "title": "Confrontación de Coherencia: Coerción de Seguridad y Resguardo Económico",
+      "prompt": "En la red de datos ante desastres y en el fondo nacional obligatorio de pensiones tomaste direcciones opuestas entre capacidad coercitiva del Estado y autonomía individual. ¿Dónde empieza el derecho estatal a obligar a las personas?",
+      "options": {
+        "1": "El Estado puede obligar ante amenazas súbitas de seguridad como pandemias o terremotos, pero en el ahorro económico cotidiano cada persona debe decidir por sí misma.",
+        "2": "La solidaridad obligatoria es legítima frente a riesgos sociales permanentes como la vejez y la pobreza, pero el Estado nunca debe tocar por la fuerza la ubicación digital ni la privacidad.",
+        "3": "Mi confianza en el Estado cambia según el tipo de amenaza; mi temor a la vigilancia y mi temor a la pobreza pesan de forma distinta."
+      }
+    }
+  },
+  "dialectic_challenges": {
+    "devlet_kapasitesi_vs_ozerklik": {
+      "pos": {
+        "thinker": "Friedrich A. Hayek y John Locke",
+        "work": "Camino de Servidumbre / Segundo Tratado sobre el Gobierno Civil",
+        "thesis": "Ante cada dilema difícil cedes palanca al Estado y postergas el control para más adelante.",
+        "historical_case": "Las facultades de vigilancia aprobadas en EE. UU. en 2001 como medida temporal antiterrorista (Patriot Act) se prorrogaron más de veinte años; en varios países, las bases de ubicación creadas para pandemias siguieron abiertas para vigilancia ordinaria.",
+        "challenge": "Ningún poder extraordinario cedido en una crisis regresa en silencio cuando pasa la tormenta; las burocracias inventan nuevas urgencias. Diseñas el poder estatal suponiendo que en esa silla siempre habrá alguien razonable como tú, cuando la regla histórica es que acabará sentándose justo tu opuesto.",
+        "open_question": "Cuando un gobierno totalmente opuesto a tus valores herede las mismas facultades que acabas de aprobar, ¿qué candado concreto lo obligará a devolverlas?"
+      },
+      "neg": {
+        "thinker": "Thomas Hobbes y Karl Polanyi",
+        "work": "Leviatán / La Gran Transformación",
+        "thesis": "Sacas sistemáticamente al Estado de la sala confiando en que el consentimiento voluntario lo resolverá todo.",
+        "historical_case": "Cuando la Gran Bretaña del siglo XIX mantuvo al Estado fuera de horarios fabriles y saneamiento urbano, el vacío no lo llenaron ciudadanos iguales sino el trabajo infantil; en 2008, los mercados desregulados descargaron sus pérdidas sobre el contribuyente.",
+        "challenge": "Al expulsar al Estado de la sala no quedan individuos libres e iguales negociando en armonía; el mayor capital, el cacique local o el oportunista más rápido ocupa el vacío al instante. ¿Tu libertad protege a todos o sobre todo a quien ya tiene palanca?",
+        "open_question": "En un colapso sistémico donde el consentimiento voluntario falla y los vulnerables absorben el golpe, ¿cuánto daño humano concreto marca el límite de mantener fuera al Estado?"
+      }
+    },
+    "piyasa_vs_sosyal_koruma": {
+      "pos": {
+        "thinker": "Friedrich A. Hayek y Daron Acemoglu",
+        "work": "El Uso del Conocimiento en la Sociedad / Instituciones y Crecimiento",
+        "thesis": "Cada vez que un precio duele, recurres a topes, impuestos patrimoniales o gestión pública para frenar al mercado.",
+        "historical_case": "Décadas de control estricto de alquileres en Estocolmo protegieron a inquilinos antiguos, pero alargaron las listas de espera oficiales para jóvenes recién llegados a entre 9 y 20 años y consolidaron un mercado negro de subarriendo.",
+        "challenge": "Fijar un precio por decreto no construye ni un solo piso ni descubre un fármaco; solo cambia el racionamiento de precios por colas, favores y mercado negro. Al blindar hoy a quienes ya están dentro, dejas fuera de la puerta a la generación que llega en cinco años.",
+        "open_question": "Cuando tu tope congela la oferta nueva y deja sin opciones a los jóvenes recién llegados, ¿qué respuesta concreta les ofreces?"
+      },
+      "neg": {
+        "thinker": "Karl Polanyi e Ibn Taymiyya",
+        "work": "La Gran Transformación / Deberes Públicos en el Islam (Hisbah)",
+        "thesis": "Dejas los precios intactos confiando en que los incentivos de oferta equilibrarán todo con el tiempo.",
+        "historical_case": "Bajo monopolio de patentes en EE. UU., el precio de la insulina y medicamentos raros se triplicó en una década mientras pacientes racionaban dosis y morían; el 'equilibrio a largo plazo' del mercado llegó demasiado tarde.",
+        "challenge": "Decir que 'el mercado se equilibra a largo plazo' sirve para automóviles o teléfonos; un niño enfermo no puede esperar tres años a que venza una patente, y cuando una enfermera se va de la ciudad por el alquiler no vuelve. ¿La supervivencia de quién anotas como 'costo natural de transición'?",
+        "open_question": "En bienes esenciales sin opción real de salida (medicamentos, vivienda, alimento básico), ¿en qué precio exacto pierde legitimidad moral la señal del mercado?"
+      }
+    },
+    "kural_disiplini_vs_hakkaniyet": {
+      "pos": {
+        "thinker": "Hamilton, Madison y Al-Mawardi",
+        "work": "El Federalista / Las Ordenanzas de Gobierno",
+        "thesis": "Cuando el daño parece urgente, aceptas saltar el trámite escrito y confiar en la iniciativa ejecutiva.",
+        "historical_case": "El artículo 48 de la Constitución de Weimar nació estrictamente para crisis agudas; primero gobernantes moderados lo usaron para destrabar presupuestos, y en pocos años esa misma puerta sirvió para demoler todo el orden constitucional.",
+        "challenge": "Toda 'excepción bienintencionada' deja un precedente cargado en manos de tu sucesor. El procedimiento escrito no existe para tardes tranquilas, sino exactamente para emergencias de medianoche; una regla que se dobla cuando alguien grita urgencia deja de ser regla y pasa a ser sugerencia.",
+        "open_question": "Tras perforar hoy el trámite por una emergencia, ¿qué norma escrita podrás invocar mañana si un sucesor poco confiable declara una 'emergencia' en noche electoral?"
+      },
+      "neg": {
+        "thinker": "John Locke y Abu Hanifa (Istihsan)",
+        "work": "Segundo Tratado / Equidad Jurídica (Istihsan)",
+        "thesis": "Incluso ante daño agudo, te niegas a salir del trámite escrito, la orden judicial y el límite formal.",
+        "historical_case": "Durante el Gran Incendio de Londres de 1666, el alcalde Thomas Bloodworth dudó en derribar casas para abrir cortafuegos sin consentimiento formal de los propietarios; mientras se respetaba el trámite, ardió casi toda la ciudad.",
+        "challenge": "Puedes cumplir cada párrafo procesal al milímetro y mirar cómo arde una ciudad con el expediente impecable. Tanto la prerrogativa de Locke como el istihsan de Abu Hanifa señalan justo ese punto ciego: sacrificar a las personas que la ley debía proteger para mantener el papeleo intacto es fetichismo burocrático.",
+        "open_question": "La mañana siguiente a una tragedia evitable en la que tu expediente estuvo 100% en regla, ¿cómo defiendes esa decisión mirando a los ojos a las familias afectadas?"
+      }
+    },
+    "merkeziyet_vs_yerellik": {
+      "pos": {
+        "thinker": "James C. Scott y Elinor Ostrom",
+        "work": "Viendo Como un Estado / Gobernanza Policéntrica",
+        "thesis": "Para asegurar igualdad y estándares uniformes, retiras margen a actores locales y concentras control en el centro.",
+        "historical_case": "James C. Scott documentó cómo la aldeanización centralizada Ujamaa en Tanzania y la silvicultura uniforme prusiana lucían perfectas en mapas ministeriales, pero aplastaron el saber práctico local (metis) causando colapso agrícola y forestal.",
+        "challenge": "Los planes centrales siempre se ven justos en una hoja de cálculo porque borran la realidad del terreno. Cuando una sola capital decide cada valle y cada escuela, un solo error golpea a todo el país el mismo día; la diversidad local no es desorden, es seguro sistémico.",
+        "open_question": "Con toda la autoridad reunida en un solo centro, ¿qué impide que una sola política nacional equivocada golpee a todas las regiones al mismo tiempo?"
+      },
+      "neg": {
+        "thinker": "Alexis de Tocqueville e Ibn Jaldún",
+        "work": "La Democracia en América / La Muqaddimah",
+        "thesis": "Confías mucho más en pueblos, calles y consejos locales que en ministerios nacionales.",
+        "historical_case": "En Suiza, referencia mundial de democracia local directa, mayorías locales masculinas en Appenzell Innerrhoden bloquearon el voto femenino hasta que el Tribunal Supremo Federal impuso su cumplimiento desde el centro en 1990.",
+        "challenge": "Idealizar lo local es fácil desde lejos. Ser minoría en un distrito cerrado suele ser mucho más asfixiante que en un Estado amplio; sin un piso constitucional central, grandes propietarios y municipios ricos levantan sus propias pequeñas tiranías.",
+        "open_question": "Cuando una mayoría local vota recortar derechos de minorías o acaparar una cuenca compartida, ¿quién la frena si el centro quedó fuera?"
+      }
+    },
+    "butunluk_vs_cogulculuk": {
+      "pos": {
+        "thinker": "John Stuart Mill y La Constitución de Medina",
+        "work": "Sobre la Libertad / Pluralismo Constitucional",
+        "thesis": "Estrechas el margen para la diferencia en el espacio público en nombre del idioma común, el descanso y la cohesión.",
+        "historical_case": "A lo largo del siglo XX, los Estados que impusieron uniformidad lingüística y cultural coercitiva rara vez fabricaron unidad genuina; generaron redes informales cerradas y alienación duradera, mientras pactos como la Constitución de Medina perduraron dando espacio jurídico a grupos diversos.",
+        "challenge": "La conformidad impuesta luce ordenada por fuera mientras empuja el resentimiento bajo la alfombra. Si pides libertad en lo cercano a tu vida y 'orden común' en lo que te resulta ajeno, eso no es principio: es la comodidad de la mayoría hecha ley.",
+        "open_question": "Si tus requisitos obligatorios de integración empujan a miles de residentes a la informalidad y al rechazo silencioso, ¿es realmente más seguro el 'orden' que queda en el papel?"
+      },
+      "neg": {
+        "thinker": "Ibn Jaldún y Jean-Jacques Rousseau",
+        "work": "La Muqaddimah / El Contrato Social",
+        "thesis": "Mantienes el espacio público al máximo de pluralismo, rechazando exigencias comunes en favor de la autonomía grupal.",
+        "historical_case": "En varios enclaves urbanos europeos donde se debilitaron la escuela compartida y el idioma público común, el desempleo juvenil de segunda y tercera generación duplicó la media nacional, convirtiendo el 'vive y deja vivir' en una fractura social estable.",
+        "challenge": "Celebrar la diferencia absoluta suena generoso en un seminario; en la práctica, comunidades que no comparten idioma, aula ni debate público dejan de confiar lo suficiente para sostener impuestos o tribunales comunes. Sin piso compartido, el pluralismo se oxida en indiferencia mutua.",
+        "open_question": "Cuando desaparecen el idioma común, la escuela compartida y las normas públicas comunes, ¿qué vínculo concreto mantiene dispuestos a barrios desconectados a pagar impuestos unos por otros?"
+      }
+    },
+    "kuresel_aciklik_vs_egemenlik": {
+      "pos": {
+        "thinker": "Albert O. Hirschman y Montesquieu",
+        "work": "Salida, Voz y Lealtad / El Espíritu de las Leyes",
+        "thesis": "En grano, datos médicos, arbitraje y talento eliges control nacional y protección sobre apertura global.",
+        "historical_case": "Entre 1950 y 1980, economías de América Latina y Asia del Sur que levantaron altos muros arancelarios obligaron a los ciudadanos a pagar el doble por bienes atrasados mientras criaban monopolios locales conectados al poder en lugar de innovadores.",
+        "challenge": "La autosuficiencia suena orgullosa hasta que la factura llega a familias modestas y hospitales públicos. Cerrar la frontera pocas veces protege excelencia estratégica; más a menudo subsidia ineficiencia local y encarece la vida cotidiana.",
+        "open_question": "Si un sector blindado por soberanía sigue siendo más caro, más lento y menos capaz cinco años después, ¿cuántos años más harás pagar ese sobreprecio a la población?"
+      },
+      "neg": {
+        "thinker": "Dani Rodrik y Karl Polanyi",
+        "work": "Populismo y Globalización / La Gran Transformación",
+        "thesis": "Confías en la competencia global, la rapidez tecnológica extranjera y los tratados internacionales para mantener eficiencia y precios bajos.",
+        "historical_case": "En la escasez médica pandémica de 2020 y el choque de granos y energía de 2022, hasta los países más librecambistas impusieron vetos de exportación de la noche a la mañana; la 'cadena global eficiente' de tiempos calmos se rompió la primera semana de crisis.",
+        "challenge": "Apostar al mercado global es brillante cuando hace sol: es rápido y barato. La semana en que llega la tormenta geopolítica, cada proveedor alimenta primero a los suyos, obedece a sus tribunales y desconecta sus servidores; ese día decir 'el año pasado era 30% más barato' no salva a nadie.",
+        "open_question": "Cuando la comodidad global haya vaciado tu agricultura, tus servidores o tu capacidad clínica local, ¿cuál es tu plan B real la mañana en que un proveedor extranjero cierre la llave?"
+      }
+    }
+  }
+}

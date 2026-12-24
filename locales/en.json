@@ -1,0 +1,1751 @@
+{
+  "lang": "en",
+  "ui": {
+    "page_title": "Political Dilemma Lab: 6-axis branching decision test",
+    "brand_title": "Political Dilemma Lab",
+    "brand_subtitle": "20 Root Cases, 6 Mirror Pairs, Organon Logic Audit & Community Mirror",
+    "hero_badge": "Zero Personality Labels | 20 Root Cases, 106 Decision Nodes",
+    "hero_title": "Not to stamp a label on who you are, but to put the bill you just signed in front of you.",
+    "hero_desc": "This is neither a personality quiz (MBTI) nor an ideological compass. Every option stays strictly inside legitimate constitutional and economic policy trade-offs, with zero radical extremes. Each choice brings its hardest concrete cost; at the end, instead of a flattering badge, you face a cross-examination built from your own exact answers, real historical counter-examples, and anonymous comparison with other participants.",
+    "card1_title": "Adaptive Confrontation",
+    "card1_desc": "When you take opposite directions on the same principle across a mirror pair, a tailored synthesis screen opens right away.",
+    "card2_title": "Middle-Path Escape Lock",
+    "card2_desc": "Pick the middle option three follow-ups in a row and the next follow-up locks the center, requiring a clear stand.",
+    "card3_title": "Decision Psychology",
+    "card3_desc": "Tracks active decision time, pre-confirmation changes, and speed distribution to map your most intuitive and most conflicted axes.",
+    "btn_fast_title": "Start",
+    "btn_fast_badge": "12 Cases",
+    "btn_fast_desc": "Tests all 6 mirror pairs across all 6 axes with spaced ordering and the confrontation engine.",
+    "btn_full_title": "Full Pool",
+    "btn_full_badge": "20 Cases",
+    "btn_full_desc": "6 mirror pairs, 8 standalone cases, 80 follow-up branches, and full Socratic cross-examination dossier.",
+    "btn_upload_json": "Load Custom JSON Pool",
+    "privacy_note": "Your session runs locally in your browser; at the end, you may optionally contribute anonymous aggregate counters (no account, no IP stored) to compare with others.",
+    "step_case": "Case",
+    "step_followup": "Follow-Up Scene",
+    "step_confrontation": "Consistency Confrontation",
+    "progress_completed": "Completed Decisions",
+    "confirm_btn": "Confirm Decision",
+    "select_hint": "Select an option first, then confirm your decision.",
+    "followup_kicker": "What if it turned out like this?",
+    "lock_banner_title": "Middle-Path Escape Lock Active",
+    "lock_banner_desc": "You chose the middle option in 3 consecutive follow-ups. The center option is locked on this scene; decide clearly whether to hold your principle or step back.",
+    "locked_option_tag": "Disabled by Escape Lock",
+    "confrontation_kicker": "Mirror Pair Confrontation",
+    "confrontation_context_a": "Your Earlier Choice (Case A)",
+    "confrontation_context_b": "Your Recent Choice (Case B)",
+    "confrontation_question": "Where does the real line between these two decisions lie?",
+    "results_title": "Your Socratic Cross-Examination",
+    "results_subtitle": "No box telling you 'this is your type.' Instead: the exact bills you signed in this session, the concrete cases where you hesitated or reversed course, and real historical evidence aimed at your blind spots.",
+    "section_axes": "9. Balance Map (Diagnostic Reference, Not an Identity Label)",
+    "section_telemetry": "10. Decision Psychology Telemetry",
+    "section_mirrors": "8. Mirror Pairs: Same Principle, Different Context",
+    "section_synthesis": "Your Confrontation Syntheses",
+    "section_reading": "Thinkers Grounding Your Decisions",
+    "metric_fastest_axis": "Fastest (Most Intuitive) Axis",
+    "metric_slowest_axis": "Longest Hesitation (Inner Conflict)",
+    "metric_resilience": "Principle Resilience Rate",
+    "metric_total_time": "Total Active Decision Time",
+    "metric_changes": "Pre-Confirm Selection Changes",
+    "metric_speed_dist": "Decision Speed Distribution",
+    "metric_hovers_secondary": "Desktop Option Hover Count (Secondary)",
+    "metric_locks_triggered": "Escape Locks Triggered",
+    "speed_fast": "Fast (<8s)",
+    "speed_mid": "Balanced (8-20s)",
+    "speed_slow": "Deliberate (>20s)",
+    "resilience_hold": "Held",
+    "resilience_mid": "Middle Path",
+    "resilience_retreat": "Stepped Back",
+    "mirror_aligned": "Principled Alignment",
+    "mirror_mild": "Mild Contextual Flex",
+    "mirror_tension": "Contextual Tension (Confronted)",
+    "mirror_col_a": "Case A (First Half)",
+    "mirror_col_b": "Case B (Second Half)",
+    "btn_copy_summary": "Copy Cross-Examination Notes",
+    "btn_export_json": "Download Telemetry JSON",
+    "btn_restart": "Start New Session",
+    "copied_toast": "Summary copied to clipboard.",
+    "upload_ok": "Custom data package loaded.",
+    "upload_err": "Invalid JSON file.",
+    "paused_badge": "Off-tab time excluded",
+    "winsor_note": "Single-node durations are capped at 90s; time spent away from the tab is paused.",
+    "nav_home": "Home",
+    "nav_reset": "Reset",
+    "reset_confirm_msg": "Your current session will be reset. Continue?",
+    "reset_confirm_yes": "Yes, Reset",
+    "reset_confirm_no": "Cancel",
+    "resume_title": "Resume Where I Left Off",
+    "resume_desc": "An unfinished session was saved on this device.",
+    "resume_btn": "Resume",
+    "resume_discard": "Discard",
+    "radar_title": "6-Axis Profile Map",
+    "radar_hint": "Outer ring is +100%, dashed middle ring is 0%, center is -100%. Percentages reflect directional consistency across legitimate trade-offs, never extremism.",
+    "section_case_analyses": "Sources and Case Analyses (Expand / Collapse)",
+    "sources_label": "Verified Sources",
+    "fu_summary_retreat": "Stepped back in follow-up",
+    "fu_summary_mid": "Chose middle path in follow-up",
+    "fu_summary_hold": "Held principle in follow-up",
+    "conflict_note": "Inner conflict index: active time + weighted pre-confirm changes",
+    "scope_note": "Legitimate Policy Scope: No option in this lab endorses radical or rights-violating extremes. Outputs are not a personality badge, but a concrete audit of your trade-offs and breaking points within legitimate governance.",
+    "section_dialectic_brief": "1. Your Concrete Decision Footprint",
+    "section_receipts": "2. No-Escape Receipts: Cross-Examination From Your Own Answers",
+    "section_trigger_matrix": "4. Which Kind of Pressure Broke Your Principle?",
+    "section_adversaries": "5. Concrete Historical Counter-Examples (Steelman)",
+    "section_open_questions": "6. Three Concrete Questions Left on the Table",
+    "section_detroit": "7. How Did Others Decide? (Community Flow Mirror)",
+    "card_hardest_line": "Your Fastest Reflex",
+    "card_deepest_tension": "Your Hardest Inner Conflict",
+    "card_breaking_point": "Trigger That Broke You Most",
+    "receipt_hesitation_title": "The Case Where You Hesitated Longest",
+    "receipt_retreat_title": "A Concrete Moment You Reversed Course",
+    "receipt_hold_title": "The Heaviest Cost You Stood Behind",
+    "receipt_no_retreat": "You never explicitly stepped back in any follow-up scene. Two possibilities remain: either your principles are genuinely steel, or paying a cost on a screen felt far easier than paying it in real life.",
+    "receipt_no_hold": "You never held firm to your initial choice all the way through; whenever the concrete price arrived, you either retreated or took cover in a middle path.",
+    "adversary_lead": "No vague textbook platitudes. Below are real historical counter-examples aimed directly at the exact decisions you made in this session:",
+    "adversary_cases_prefix": "Triggered directly by the stance you took in",
+    "historical_case_label": "Historical / Empirical Record",
+    "open_q_lead": "Three concrete questions shaped directly by your own choices in this session:",
+    "trigger_labels": {
+      "emsal_tuzagi": "Precedent Trap (When Power Passes to Someone Else)",
+      "bedel_yuzlesmesi": "Direct Cost Confrontation (Tangible Loss)",
+      "cikis_ve_sapma": "Exit and Evasion (Gaming / Loopholes)",
+      "taraf_degisimi": "Role Reversal (When Your Opponents Take Power)"
+    },
+    "trigger_empty": "This pressure type was not triggered in your session.",
+    "detroit_desc": "Optionally add your choices to anonymous aggregate counters and compare how many participants chose the same root option and how many stepped back under follow-up pressure.",
+    "detroit_demo_badge": "Awaiting Telemetry Endpoint (Ready to Connect)",
+    "detroit_live_badge": "Live Anonymous Community Data",
+    "detroit_optin_title": "Join the Anonymous Community Mirror (Optional)",
+    "detroit_optin_note": "No account or IP address is stored; only aggregate option counters increment by +1. All demographic fields are optional; groups below 30 participants are hidden.",
+    "detroit_btn_submit": "Add Anonymously & Compare",
+    "detroit_submitted": "Anonymous contribution recorded.",
+    "detroit_api_missing": "Community telemetry server (Cloudflare Worker URL) is not connected yet; showing your local decision flow. Once connected, live global and demographic percentages appear automatically.",
+    "detroit_filter_all": "All Participants",
+    "detroit_min_n_note": "This demographic slice has fewer than 30 responses so far; showing overall totals to avoid misleading percentages.",
+    "detroit_you_picked": "Your choice",
+    "detroit_followup_stat": "Follow-up outcome",
+    "demo_country": "Country / Region",
+    "demo_gender": "Gender",
+    "demo_age": "Age Bracket",
+    "demo_culture": "Cultural / Faith Background (Optional)",
+    "demo_skip": "Prefer not to say",
+    "demo_countries": {
+      "TR": "Turkey",
+      "US": "United States",
+      "EU": "Europe",
+      "UK": "United Kingdom",
+      "LATAM": "Latin America",
+      "MENA": "Middle East / N. Africa",
+      "OTHER": "Other"
+    },
+    "demo_genders": {
+      "F": "Woman",
+      "M": "Man",
+      "O": "Other"
+    },
+    "demo_ages": {
+      "18-24": "18-24",
+      "25-34": "25-34",
+      "35-49": "35-49",
+      "50+": "50+"
+    },
+    "demo_cultures": {
+      "MUSLIM": "Muslim",
+      "CHRISTIAN": "Christian",
+      "SECULAR": "Secular / Non-religious",
+      "OTHER": "Other"
+    },
+    "section_organon": "3. Logic Audit (Classical Aristotelian Organon Check)",
+    "organon_lead": "This section audits not your political leaning, but your mode of reasoning under classical logic principles (Identity, Non-Contradiction, Conceptual Boundary, and Premise Revision).",
+    "org_noncontradiction": "Non-Contradiction vs. Conceptual Boundary (Distinguo)",
+    "org_identity": "Principle of Identity (Does the Rule Change When the Ruler Changes?)",
+    "org_modus_tollens": "Premise-Consequence Consistency (Modus Tollens)",
+    "org_epistemic": "Epistemic Mode (Fast Intuition vs. Tested Premise)",
+    "org_nc_clean": "Across all mirror pairs, you avoided taking opposite stances on the same principle. Your criterion stayed invariant across domains.",
+    "org_nc_distinguo": "You moved in opposite directions across mirror pairs, but in confrontation you drew an explicit conceptual boundary (distinguo). That is not a formal contradiction; it narrows the scope of the rule.",
+    "org_nc_contradiction": "You split across mirror pairs and acknowledged reacting intuitively rather than applying a consistent boundary. This flags a genuine contradiction.",
+    "org_id_clean": "Even when authority passed to an untrusted actor or opponent (precedent trap and role reversal), you stood by the same rule. The principle of identity held.",
+    "org_id_special_pleading": "When power shifted to an opponent or your own precedent was abused, you stepped back. That signals special pleading: trusting the actor rather than the rule itself.",
+    "org_id_na": "No precedent-trap or role-reversal trigger fired in this session.",
+    "org_mt_universal": "Even under steep real-world costs, you held your universal initial premise intact across most cases.",
+    "org_mt_qualified": "When costs sharpened, you converted universal principles into narrow, conditional exceptions (qualified premises).",
+    "org_mt_revised": "When confronted with the necessary consequence of your choice, you frequently retracted the initial premise (Modus Tollens), showing that first instincts outpaced cost calculation.",
+    "org_ep_fast": "Your choices were rapid and intuitive (under 8s average). Speed feels decisive, yet often rests on unexamined priors rather than stress-tested reasoning.",
+    "org_ep_deliberate": "Your choices showed active deliberation, comparing options and weighing trade-offs before confirming (dialectical scrutiny).",
+    "org_ep_balanced": "You moved rapidly on intuitive axes while hesitating deeply on conflicted ones, separating settled reflexes from genuinely contested principles.",
+    "landing_lede": "Decide 12 short dilemmas with concrete costs; it takes about 5 to 7 minutes and needs no setup.",
+    "more_label": "More",
+    "resume_restart_btn": "Start over",
+    "overwrite_warn": "A new session replaces the saved session.",
+    "session_replaced_toast": "New session started; the previous saved session was removed.",
+    "upload_ok_warn": "Data loaded; an incomplete mirror pair was skipped.",
+    "acc_organon": "Socratic audit",
+    "acc_receipts": "Concrete receipts",
+    "acc_adversaries": "Historical counterexamples",
+    "acc_triggers": "Pressure matrix",
+    "acc_mirrors": "All mirror pairs",
+    "acc_detroit": "Community mirror",
+    "acc_method": "How it is calculated",
+    "acc_sources": "Sources and case analyses",
+    "section_conflicts": "Contradictions",
+    "results_lede_axis": "Your clearest leaning is {axis} ({pct}).",
+    "results_lede_resilience": "You held your ground under concrete cost in {rate}% of follow-ups.",
+    "hero_kicker": "Decision Laboratory / 6 Axes / 106 Nodes",
+    "hero_title_em": "bill",
+    "dial_label": "Six-axis dial. Drag or use the arrow keys to turn through the six axes.",
+    "dial_hint": "Drag to turn",
+    "last_result_title": "Your last result is saved",
+    "last_result_desc": "The last session on this device is finished. Open its cross-examination again, or start a new session.",
+    "last_result_btn": "View your last result"
+  },
+  "axes": {
+    "devlet_kapasitesi_vs_ozerklik": {
+      "name": "State Capacity vs. Individual Autonomy",
+      "pos": "Strong Public Intervention",
+      "neg": "Individual and Civic Autonomy"
+    },
+    "piyasa_vs_sosyal_koruma": {
+      "name": "Social Protection vs. Market Dynamics",
+      "pos": "Social Protection and Redistribution",
+      "neg": "Market Mechanism and Freedom"
+    },
+    "kural_disiplini_vs_hakkaniyet": {
+      "name": "Rule Discipline vs. Situational Equity",
+      "pos": "Flexible Equity and Context",
+      "neg": "Strict Law and Procedural Discipline"
+    },
+    "merkeziyet_vs_yerellik": {
+      "name": "Centralization vs. Local Autonomy",
+      "pos": "Central Uniformity and Standards",
+      "neg": "Local Self-Rule and Polycentricity"
+    },
+    "butunluk_vs_cogulculuk": {
+      "name": "Social Cohesion vs. Pluralism",
+      "pos": "Shared Order and Cohesion",
+      "neg": "Pluralism and Right to Difference"
+    },
+    "kuresel_aciklik_vs_egemenlik": {
+      "name": "National Sovereignty vs. Global Openness",
+      "pos": "Strategic Sovereignty and Protection",
+      "neg": "Global Integration and Openness"
+    }
+  },
+  "domains": {
+    "yargi_ve_kriz": "Judiciary and Crisis Governance",
+    "ifade_ve_duzen": "Free Expression and Public Order",
+    "yerel_yonetim": "Local Governance and Resources",
+    "egitim_ve_kultur": "Education, Culture, and Public Space",
+    "ekonomi_ve_barinma": "Economy, Labor, and Housing",
+    "iklim_ve_enerji": "Climate and Energy Transition",
+    "dis_politika_ve_goc": "Trade, Borders, and Migration",
+    "teknoloji_ve_mahremiyet": "Technology, Data, and Privacy"
+  },
+  "cases": {
+    "vaka_01": {
+      "title": "Flood Night Spillway Without a Tender",
+      "vignette": "After torrential rain, deep cracks appear in an aging flood levee protecting a town of forty thousand residents. Engineers warn that unless heavy reinforcement and a relief spillway are dug within 48 hours, the lower neighborhoods will be submerged. Yet statutory procurement, expropriation, and environmental clearance take at least three weeks even on an expedited track, and the new channel must cut across two farmers' titled fields. As mayor, you lack legal authority to deploy heavy machinery without judicial and procurement approval, but if you issue a de facto order, crews will start tonight.",
+      "mirror_principle": "Whether written legal procedure and property or judicial boundaries may be bent by executive order for urgent public necessity and harm prevention (maslahah/istihsan).",
+      "result_insight": "This case measures whether you prioritize fidelity to written legal procedure or exceptional executive equity when human lives are immediately at stake. Compared against its paired speech-and-order case, it reveals in which domain you are more willing to bend formal rules.",
+      "options": {
+        "A": "Issue a midnight de facto order to cut the channel, compensate the farmers above market value from the municipal budget afterward, and accept the risk of an abuse-of-office investigation.",
+        "B": "Refuse to seize private property without a court order and statutory permit; instead, evacuate the lower neighborhoods with police and volunteers and leave property losses to insurance and disaster funds.",
+        "C": "Attempt to sign a high-value emergency easement with the farmers before a notary tonight; if they refuse, cancel the channel and defend the town with sandbags alone.",
+        "D": "Decline to act alone and convene an emergency session with the municipal council, bar association representative, and agricultural chamber to issue a joint intervention record, sharing legitimacy even though the 12-hour delay raises flood risk."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Someone Else Uses Your Precedent?",
+          "prompt": "Six months later, a neighboring mayor you deeply distrust cites your flood-night order as precedent and demolishes a foundation's historic garden without a court order, claiming an 'urgent traffic crisis.' Do you still defend executive authority to bypass procedure in emergencies?",
+          "options": {
+            "1": "Yes, local executives must be able to take responsibility during crises and answer to courts afterward; I will not lock the rule completely.",
+            "2": "I would enact a narrow statutory exception limited strictly to life-threatening natural disasters, even though boundary disputes over what counts as a disaster may still stall future emergency action.",
+            "3": "I step back; once an exception door opens, it gets abused, so I would strictly prohibit intervention without judicial authorization."
+          }
+        },
+        "B": {
+          "title": "What If a Resident Dies During the Evacuation?",
+          "prompt": "Because the two fields were not entered, the lower neighborhood flooded and an elderly resident died in the chaotic nighttime evacuation. The next morning, grieving families gather outside city hall accusing you of trading a life for two land titles. Do you still stand by your choice?",
+          "options": {
+            "1": "Yes, it is a painful tragedy, but if the rule of law is broken during crises, no one's property or rights remain safe the next day.",
+            "2": "I would push to add a 4-hour emergency duty-judge approval mechanism to procurement and expropriation law, even though rushed rulings on incomplete evidence weaken property protections.",
+            "3": "I was wrong; when human life is directly imperiled on this scale, written procedure had to give way and the channel should have been opened."
+          }
+        },
+        "C": {
+          "title": "What If a Farmer Exploits the Crisis?",
+          "prompt": "At the midnight notary table, knowing the waters are rising, one farmer demands twenty times the market value of the field, nearly the town's entire annual budget. If talks stall, the spillway will not be dug.",
+          "options": {
+            "1": "I will neither enter property without consent nor pay an extortionate sum; we will do our best with sandbags and evacuation.",
+            "2": "I refuse the extortionate price but record a compulsory temporary requisition at independent appraisal value and open the channel, knowing this triggers years of litigation and property insecurity.",
+            "3": "I will not surrender to crisis profiteering; I end negotiations immediately and issue a de facto intervention order in the public interest."
+          }
+        },
+        "D": {
+          "title": "What If the Joint Council Splits After 12 Hours?",
+          "prompt": "The emergency session with the municipal council, bar association, and agricultural chamber debates until dawn, but members fearing legal liability refuse to sign the joint record. Waters are rising and only 18 hours remain.",
+          "options": {
+            "1": "Legitimacy flows from collective will; if the institutions will not sign, I will not break the law alone and will execute the evacuation plan.",
+            "2": "Even without signatures, I publish the meeting minutes and use limited authority for a minimal temporary channel, though a narrower cut may fail to stop the flood and still exposes me to prosecution.",
+            "3": "When deliberation deadlocks, leadership must act; I close the session, assume full personal liability, and send in the excavators."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "John Locke",
+          "work": "Second Treatise of Government",
+          "tension": "Executive prerogative invoked for the public good when strict application of law would prevent tearing down an innocent house to stop a fire."
+        },
+        {
+          "author": "Mohammad Akram Nadwi (Abu Hanifah)",
+          "work": "Abu Hanifah: His Life, Legal Method and Legacy",
+          "tension": "Invoking juristic equity (istihsan) to protect the broader purpose of law when strict analogy produces manifest injustice or severe harm."
+        },
+        {
+          "author": "Hamilton, Madison & Jay",
+          "work": "The Federalist Papers",
+          "tension": "Under the separation of powers, no branch may de facto assume another branch's constitutional jurisdiction on grounds of urgency."
+        }
+      ]
+    },
+    "vaka_02": {
+      "title": "Panic Night Broadcast Restriction Without a Court Order",
+      "vignette": "In a mid-sized city, unverified audio clips claiming a local bank is about to collapse go viral on social media. Long queues form outside branches; bank executives report that liquidity is sound, but if the run continues, cascading insolvencies will hit when markets open in the morning. Prosecutors and the competent duty court need at least 24 hours to examine the evidence. As head of the telecommunications authority, you hold the technical power to throttle local news networks and social feeds overnight without waiting for a judicial order.",
+      "mirror_principle": "Whether written legal procedure and property or judicial boundaries may be bent by executive order for urgent public necessity and harm prevention (maslahah/istihsan).",
+      "result_insight": "If you found bending written procedure acceptable during the flood yet rejected it here, or vice versa, you can see how your threshold for rule-bending shifts between physical emergencies and communication freedom. Holding the same stance in both cases reflects a consistent legal reflex even under crisis pressure.",
+      "options": {
+        "A": "Impose a 12-hour administrative access restriction to prevent a morning financial collapse and submit the order for judicial review the next day, accepting the risk of setting an executive censorship precedent.",
+        "B": "Refuse to touch any broadcast or network without a court order; rely on an official central bank liquidity guarantee and accept a panic-driven bank failure as the cost of protecting speech and due process.",
+        "C": "Leave networks open, but impose a one-day cash withdrawal cap and temporary transaction pause on the bank, intervening in financial mechanics rather than information flow.",
+        "D": "Avoid access blocks and instead convene major platforms and local journalists for an emergency verification briefing requesting voluntary labeling, avoiding administrative arbitrariness even if spread is not fully stopped."
+      },
+      "followups": {
+        "A": {
+          "title": "What If the Same Power Is Used on Election Night?",
+          "prompt": "A year later, on a pivotal election night, the incumbent executive invokes the exact administrative throttling mechanism you established, slowing independent news outlets for 12 hours on grounds of 'preventing ballot panic.' Do you still defend administrative restriction without a court order?",
+          "options": {
+            "1": "Yes, in extraordinary moments like financial collapse or civil turmoil, an executive emergency brake cannot be eliminated entirely; courts should punish abuse afterward.",
+            "2": "I would decouple the power from political content and require a dual-key sign-off by the Central Bank and the chief justice, even though midnight coordination delays could render crisis intervention ineffective.",
+            "3": "I was wrong; any censorship switch handed to the executive eventually turns political, so I would strictly ban network intervention without a court order."
+          }
+        },
+        "B": {
+          "title": "What If the Clips Prove Fake and the Bank Collapses?",
+          "prompt": "When markets open in the morning, the run cannot be contained; the bank fails, freezing the savings of forty thousand shopkeepers and retirees. A week later, investigators prove the audio clips were AI-generated by a foreign speculative group. Would you still stand down?",
+          "options": {
+            "1": "Yes, it is a heavy price, but granting warrantless access-blocking power would hold society's entire right to information hostage in the long run.",
+            "2": "I still would not touch the network, but I would mandate an automatic 24-hour Central Bank circuit breaker and deposit guarantee, imposing a massive liquidity and inflation cost on the public treasury.",
+            "3": "Waiting passively in the face of organized digital sabotage at this scale was naive; I accept a temporary brake for verified fabricated crisis broadcasts."
+          }
+        },
+        "C": {
+          "title": "What If the Withdrawal Cap Spreads Panic to Other Banks?",
+          "prompt": "Your daily cash withdrawal cap goes viral online as 'the state is seizing deposits,' and long queues immediately form outside three other solvent banks in the city.",
+          "options": {
+            "1": "I still will not touch speech; I transparently reinforce the financial measure with a temporary system-wide liquidity shield across all banks.",
+            "2": "I lift the withdrawal cap immediately and pump unlimited cash from the Central Bank vault to extinguish panic in the market, even though emergency monetary expansion fuels inflation and burdens taxpayers.",
+            "3": "If financial safeguards fail to contain the run, I have no choice but to temporarily halt the fabricated broadcast without waiting for a court."
+          }
+        },
+        "D": {
+          "title": "What If Major Platforms Refuse the Briefing?",
+          "prompt": "Two global social media platforms decline the briefing, stating they will not label content without a formal court order; the unverified clips continue to be shared a hundred thousand times an hour.",
+          "options": {
+            "1": "I still will not cross the legal boundary; I counter the panic with transparent public broadcasting, SMS alerts, and local journalism.",
+            "2": "I propose a fast-track 2-hour duty-court labeling statute strictly for financial panics, even though rushed judicial review increases error rates and triggers legal friction with platforms.",
+            "3": "Irresponsible foreign platforms cannot be allowed to sink a city; I impose temporary bandwidth throttling without waiting for the court process."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Al-Mawardi",
+          "work": "The Ordinances of Government (Al-Ahkam al-Sultaniyyah)",
+          "tension": "Judicial independence from executive pressure and interest networks as the foundational requirement of legal security."
+        },
+        {
+          "author": "Peer-Reviewed Legal History Study",
+          "work": "Scholars and Political Authority in Islamic Legal History: The Case of Abu Hanifah",
+          "tension": "Protecting the autonomy of law and conscience against arbitrary acts of political authority."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "On Liberty",
+          "tension": "How authoritative homogenization of speech and information erodes truth-seeking and public accountability over time."
+        }
+      ]
+    },
+    "vaka_03": {
+      "title": "Ancient Water Turns in an Arid Valley",
+      "vignette": "In an agricultural valley shared by seven villages, irrigation has been allocated for eighty years without written contracts through a customary rotation set by village councils and traditional water committees. After three years of drought, the large city downstream faces drinking-water cuts, while smallholders complain that large landowners bend the rotation to their own advantage. The national water and agriculture authority wants to install digital meters on every well and manage supply centrally via national quotas; village delegates argue that software in the capital cannot read soil moisture or microclimates.",
+      "mirror_principle": "The balance between local autonomy and living practical custom (metis / amal) versus central uniformity, oversight, and standardized equality.",
+      "result_insight": "This scenario measures whether you trust central standards and transparency or local practical knowledge and self-governing communities in natural resource management. Paired with the school curriculum case, it reveals whether your preference for localism shifts between material resources and cultural domains.",
+      "options": {
+        "A": "Deploy the central authority's digital meters and national quota system directly, breaking local powerbrokers' arbitrary hold over water and securing the downstream city's drinking supply.",
+        "B": "Entrust water governance to an elected water union formed by the seven villages, limiting the central administration strictly to monitoring the minimum annual outflow leaving the valley.",
+        "C": "Issue tradable annual water-right certificates to every farmer so that more efficient producers can sell surplus allocations, curbing waste through market pricing.",
+        "D": "Preserve the traditional rotation schedule, but require every village to publish its distribution roster transparently and grant smallholders access to independent arbitration."
+      },
+      "followups": {
+        "A": {
+          "title": "What If the Central Software Dries Out the First Summer Harvest?",
+          "prompt": "The central authority's quota software fails to account for a sudden heatwave and the sandy soil of two villages; emergency irrigation requests stall in bureaucracy for ten days, and half the valley's orchards wither.",
+          "options": {
+            "1": "Calibration errors can happen in year one; I update the software with local sensor feeds, but I will not give up central oversight.",
+            "2": "I keep the annual total quota centralized while delegating weekly irrigation schedules to local village operators, though split authority invites mutual blame-shifting during crises.",
+            "3": "Land cannot be governed by remote formulas; I cancel the central quota and return water management directly to the valley union."
+          }
+        },
+        "B": {
+          "title": "What If Large Landowners Capture the Elected Water Union?",
+          "prompt": "In the seven-village water union elections, the three largest landowners and their allies win control. Within two years, smallholders' water share drops by twenty-five percent and complaints return to square one.",
+          "options": {
+            "1": "Local democracy matures from within; I wait for smallholders to organize and vote the leadership out in the next election rather than imposing central interim management.",
+            "2": "I keep the union open but mandate fixed smallholder board quotas and open data disclosure, which slows decision-making and leaves formal quotas vulnerable to informal circumvention.",
+            "3": "If local patronage monopolies keep reproducing themselves, autonomy is failing justice; I transfer water allocation directly to the central national quota."
+          }
+        },
+        "C": {
+          "title": "What If a Major Beverage Corporation Buys Half the Water Rights?",
+          "prompt": "Market trading does cut waste, but indebted smallholders sell their water certificates to a giant national bottling and agribusiness firm. Half the valley's water is now held by a single company and local farming is collapsing.",
+          "options": {
+            "1": "Certificate trading moved water to its highest economic value; I will not block property transfers and view farmers shifting to other sectors as natural.",
+            "2": "I preserve the market mechanism but impose an antitrust cap barring any single buyer from holding more than ten percent of valley water, even though policing shell-company workarounds requires heavy bureaucracy.",
+            "3": "Water is not an ordinary market commodity; I abolish tradable certificates and return water to public and local stewardship."
+          }
+        },
+        "D": {
+          "title": "What If the Downstream City Runs Dry in a Severe Drought?",
+          "prompt": "The transparent rotation restores peace among the villages, but during an extreme summer drought the villages draw the entire flow to save their crops, leaving the downstream city of half a million without tap water for three weeks.",
+          "options": {
+            "1": "I will not forcibly confiscate agricultural water that sustains the villages; the city must secure its own supply through new reservoirs and recycling investments.",
+            "2": "I preserve the traditional rotation in normal years but enforce a binding minimum drinking-water outflow during drought alerts, which causes village crops to burn at peak drought and sparks fierce local resistance.",
+            "3": "A basin-scale crisis cannot be managed by village custom alone; I place the entire water supply under a centralized national basin plan."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "James C. Scott",
+          "work": "Seeing Like a State",
+          "tension": "How centralized, one-size-fits-all administrative formulas fail to replace grounded local practical knowledge (metis) in practice."
+        },
+        {
+          "author": "Malik ibn Anas",
+          "work": "Al-Muwatta",
+          "tension": "The principle that surplus water may not be withheld from those in need, alongside equitable sharing through neighborhood custom."
+        },
+        {
+          "author": "Elinor Ostrom",
+          "work": "Beyond Markets and States: Polycentric Governance",
+          "tension": "Managing common-pool resources through local norms and polycentric cooperation rather than pure state monopoly or full privatization."
+        }
+      ]
+    },
+    "vaka_04": {
+      "title": "Local Curriculum Share in Public Schools",
+      "vignette": "In a country with diverse cultural and socioeconomic regions, the national education authority is debating whether to devolve thirty percent of high school history, civics, and elective culture curricula to regional education boards and parent-teacher associations. Local advocates argue this will strengthen students' ties to their communities and foster educational innovation. Opponents warn it will erode scientific standards and shared civic identity while widening regional gaps on national exams.",
+      "mirror_principle": "The balance between local autonomy and living practical custom (metis / amal) versus central uniformity, oversight, and standardized equality.",
+      "result_insight": "If you defended local autonomy in the water valley yet demanded central uniformity in education, or vice versa, it clarifies whether you support localism for technical efficiency or cultural pluralism. This pairing shows where your concern for shared civic cohesion carries the most weight.",
+      "options": {
+        "A": "Maintain a single uniform national curriculum across the country, placing equal civic and scientific grounding for every child ahead of regional diversity.",
+        "B": "Approve the thirty percent local curriculum autonomy, keeping core mathematics and science centralized while leaving history and culture courses to regional boards.",
+        "C": "Give authority neither to the central education authority nor to regional boards; issue publicly funded education vouchers so families can choose directly among accredited schools offering different curricula.",
+        "D": "Permit local electives, but enact a binding constitutional framework below which no region may fall regarding fundamental rights, critical inquiry, and scientific method."
+      },
+      "followups": {
+        "A": {
+          "title": "What If a Government Opposed to Your Worldview Rewrites the Central Curriculum?",
+          "prompt": "Four years later, a political movement completely opposed to your core values and understanding of science and history wins power and rewrites the uniform national curriculum along its own ideological lines. Do you still defend single-center control over all schools?",
+          "options": {
+            "1": "Yes, the remedy is not fragmenting the curriculum, but insulating the central curriculum through constitutional safeguards and independent academic boards.",
+            "2": "I narrow the central core strictly to mathematics, science, and language while opening history and culture to electives, though this split weakens shared civic vocabulary and leaves exam disputes unresolved.",
+            "3": "Concentrating this much power in one center proved dangerous; I now support genuine curriculum autonomy for families and local boards."
+          }
+        },
+        "B": {
+          "title": "What If Two Regional Boards Drop Core Science and Equality Topics?",
+          "prompt": "Two years after devolution, two regional boards respond to local majorities by removing evolutionary biology and women's rights history from the elective track; minority families in those regions worry about their children's future.",
+          "options": {
+            "1": "Local autonomy sometimes yields outcomes we dislike; instead of central bans, I wait for civil society and parents in those regions to push back and strike a balance.",
+            "2": "I keep autonomy intact but add a binding constitutional floor for scientific standards and human rights, even though interpreting that floor breeds annual lawsuits and bureaucratic gridlock.",
+            "3": "Children's fundamental right to education cannot be left to local majorities; I restore a fully centralized, uniform curriculum."
+          }
+        },
+        "C": {
+          "title": "What If School Vouchers Segment Society into Ideological and Class Enclaves?",
+          "prompt": "Five years into the voucher system, every income and ideological group has retreated into its own private schools; children from different backgrounds no longer meet in the same classroom, and public schools in poorer districts lose their qualified teachers.",
+          "options": {
+            "1": "Families' freedom to choose the best school for their child matters more than keeping everyone together in underperforming state schools.",
+            "2": "I retain vouchers but double their value for low-income families and mandate mixed-income school quotas, which inflates public education spending and invites private schools to dodge quotas through indirect screening.",
+            "3": "When education is marketized, shared citizenship fractures; I abolish vouchers and redirect all funding to strengthening public schools."
+          }
+        },
+        "D": {
+          "title": "What If Interpreting the 'Constitutional Framework' Sparks a Deadlock?",
+          "prompt": "Local history courses drafted by three regions are vetoed by national education inspectors as 'contrary to the constitutional framework'; the regions sue, accusing the center of using the framework as a pretext to nullify autonomy.",
+          "options": {
+            "1": "I will not leave the dispute to politics; I uphold the framework's boundaries through binding rulings by an independent high court and academic panel.",
+            "2": "I narrow the framework strictly to banning overt violence and discrimination, leaving gray areas to regional boards, even though this means tolerating weaker scientific quality in some regions.",
+            "3": "Endless courtroom battles are paralyzing education; I revoke local curriculum devolution and return to a uniform national curriculum across the country."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Ibn Khaldun",
+          "work": "The Muqaddimah",
+          "tension": "Shared life and common values as the cohesive bond (asabiyyah) underpinning social solidarity and political stability."
+        },
+        {
+          "author": "Peer-Reviewed Historical Study",
+          "work": "State Authority and Scholarly Autonomy After the Mihnah: Ahmad ibn Hanbal",
+          "tension": "Boundaries of conscience, reason, and civic autonomy against state efforts to impose a single official ideology."
+        },
+        {
+          "author": "Friedrich A. Hayek",
+          "work": "The Road to Serfdom",
+          "tension": "The danger that a single centralized plan or imposed value system breeds intolerance toward dissenting thought."
+        }
+      ]
+    },
+    "vaka_05": {
+      "title": "AI and Automation Waves in a Port City",
+      "vignette": "In a major export-oriented industrial port city, logistics operators are awaiting approval to transition to fully autonomous cranes, warehouse robots, and AI-driven customs scheduling. Within five years, the shift will cut consumer prices by twenty percent and boost global competitiveness, but it will eliminate eighteen percent of existing warehouse, driving, and mid-level planning jobs within three years. City leaders and economic policymakers must decide who bears the pace and cost of this transition.",
+      "mirror_principle": null,
+      "result_insight": "This case reveals which institutional mechanism you trust in the classic tension between technological productivity gains and labor protection. Whether you entrust automation to market speed, redistribution, or public-labor co-governance directly defines your economic axis.",
+      "options": {
+        "A": "Place no restrictions on automation; use higher corporate tax revenues from productivity gains to fund two years of portable income support and free retraining for displaced workers.",
+        "B": "Impose a progressive automation tax on every autonomous system that causes layoffs and require binding union sign-off on the rollout timetable of new technologies.",
+        "C": "Refuse to hand autonomous port infrastructure solely to private firms; establish a municipal public equity stake and distribute a share of automation profits as a dividend to all city residents.",
+        "D": "Impose neither taxes nor veto barriers on the transition; keep the labor market flexible and trust cheaper logistics and growing exports to open new service sectors over time."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Most Workers Over 45 Cannot Transition Through Retraining?",
+          "prompt": "Two years on, automation boosts profits as promised, but sixty percent of displaced drivers and warehouse workers over 45 fail to land jobs after software or maintenance courses, and their two-year income support is about to expire.",
+          "options": {
+            "1": "Halting technology is not the answer; I extend income support and open new transition tracks in local care, environmental, and civic services.",
+            "2": "I require firms to contribute to an early-retirement fund for older workers and phase in rollouts gradually, though this raises the city's investment costs and slows new technology inflows.",
+            "3": "Retraining cannot offset the social devastation of rapid disruption; I impose direct pace quotas and taxes on future automation waves."
+          }
+        },
+        "B": {
+          "title": "What If Global Shipping Lines Shift to a Neighbor's Autonomous Port?",
+          "prompt": "The automation tax and union veto delay modernization by five years; global shipping lines migrate to a faster, cheaper autonomous port in a neighboring country. Export volume drops thirty percent and half the port workforce is now at risk.",
+          "options": {
+            "1": "I will not let global competition crush labor without rules; I channel national trade to our own port through customs and national maritime and port incentives.",
+            "2": "I drop the union veto in favor of a profit-sharing joint modernization compact, though complex profit-sharing negotiations delay investment and cannot save every displaced role.",
+            "3": "Once competitiveness is lost, there are no jobs left to protect; I repeal the automation tax and rapidly convert the port to autonomous operations."
+          }
+        },
+        "C": {
+          "title": "What If the Municipal Equity Venture Becomes Politicized and Loses Money?",
+          "prompt": "Within three years, political patronage and slow procurement bloat maintenance costs at the city's autonomous port venture; not only is there no dividend left to distribute, the deficit is draining the municipal budget.",
+          "options": {
+            "1": "The flaw is governance, not public ownership; I insulate the venture from city politics and convert it into an independently audited public trust with worker board representation.",
+            "2": "I hand operations to a private operator under a performance contract while retaining municipal equity, though clashes between private profit and municipal employment goals can push service fees upward.",
+            "3": "Public entities cannot run cutting-edge technology efficiently; I sell the municipal stake and return to regular taxation and social protection."
+          }
+        },
+        "D": {
+          "title": "What If Displaced Districts Erupt in Social Decay and Political Radicalization?",
+          "prompt": "Three years later, exports hit record highs, yet long-term unemployment surges to thirty percent in two districts housing former port workers; families unable to pay rent leave the city and street protests turn militant.",
+          "options": {
+            "1": "Every industrial revolution brings painful transitions; instead of intervening in the market, I deregulate further to attract new enterprises and let employment recover organically.",
+            "2": "I keep automation unrestricted but levy a special share of rising port profits for portable income and retraining in those two districts, even though higher surtaxes may drive some carriers to rival ports.",
+            "3": "When growth accrues solely to capital, society tears apart; I levy additional taxes on large firms and build a robust social safety net."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoglu",
+          "work": "Institutions, Technology and Prosperity (Nobel Lecture)",
+          "tension": "How institutional choices determine whether technology merely depresses wages or complements human labor."
+        },
+        {
+          "author": "Karl Marx",
+          "work": "Capital, Volume 1",
+          "tension": "How organized mechanization turns human labor into an appendage of an objective production apparatus and erodes workers' bargaining power."
+        },
+        {
+          "author": "Ibn Taymiyyah",
+          "work": "Public Duties in Islam: The Institution of the Hisbah",
+          "tension": "Public oversight protecting both buyers and sellers in the marketplace and fair corrective intervention against monopolistic concentration."
+        }
+      ]
+    },
+    "vaka_06": {
+      "title": "Carbon Tax and Just Transition in a Coal Basin",
+      "vignette": "In a coal basin sustaining forty thousand miners and local suppliers, three major thermal power plants supply a significant share of the nation's electricity. The national environment and energy authority plans to shut the plants within five years and enact a steep carbon tax to meet international climate targets and cut pollution-related respiratory illness. Rapid closure will plunge basin towns into severe unemployment and mass out-migration; delaying closure for fifteen years will escalate both public health costs and carbon border tariffs on national exports.",
+      "mirror_principle": null,
+      "result_insight": "This case tests whether you rely on central political will, market pricing, or local pacing when a long-term public good like climate transition collides directly with regional livelihoods.",
+      "options": {
+        "A": "Enact a steep, rising carbon tax by central statute immediately and mandate full plant closure within five years, placing climate targets and national public health ahead of the basin's short-term economic shock.",
+        "B": "Close the plants within five years, but channel all carbon-tax revenue into a centralized just-transition fund guaranteeing ten years of wages for miners and building new public industrial plants, accepting a wider fiscal deficit.",
+        "C": "Refuse to impose a central closure schedule and allow basin municipalities and unions to phase their own transition over twelve years, accepting delayed climate targets and higher carbon tariffs on exports.",
+        "D": "Avoid statutory closure bans and rely solely on market-based carbon pricing paired with tax credits for clean energy investment, accepting that pollution may persist indefinitely depending on market profitability."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Three Basin Towns Turn into Ghost Towns Within Two Years?",
+          "prompt": "Once the firm closure schedule is announced, banks cut credit to local businesses, home values plunge by half, fifteen thousand families begin leaving, and remaining miners blockade the highway.",
+          "options": {
+            "1": "Even when transition hurts, I will not retreat from climate and health targets; I hold the schedule and offer only limited relocation rent assistance.",
+            "2": "I extend closure from five to eight years and grant the basin a special tax exemption, though this delay misses emissions targets and imposes serious revenue losses on the treasury.",
+            "3": "A green transition cannot be built by pushing an entire region into social collapse; I revoke the central closure schedule and hand the decision to the basin's local council."
+          }
+        },
+        "B": {
+          "title": "What If the Public Industrial Plants Lose Money and Inflate National Power Bills?",
+          "prompt": "After three years, the public facilities built by the just-transition fund underperform; covering the ten-year wage guarantee and operating losses now requires a fifteen percent energy surtax on every household nationwide.",
+          "options": {
+            "1": "The cost of a just transition cannot fall solely on forty thousand miners; I spread the energy surtax nationwide and keep the public facilities running.",
+            "2": "I close the loss-making public plants and cap the wage guarantee at five years, triggering fierce union clashes and leaving hundreds of workers without support early.",
+            "3": "State-led industrialization saddles the entire public with heavy taxes; I wind down the public fund and leave the transition to market-based carbon pricing."
+          }
+        },
+        "C": {
+          "title": "What If Exporters Suffer Massive Losses Under Carbon Border Tariffs?",
+          "prompt": "With the basin phase-out stretched to twelve years, the nation's largest trading partner imposes steep carbon border tariffs on all industrial exports, endangering a hundred thousand factory jobs in other regions.",
+          "options": {
+            "1": "I will not sacrifice our own region's livelihood to external trade pressure; I support exporters with domestic relief while preserving the local closure timeline.",
+            "2": "I create a special clean-energy certificate quota for export sectors while pressuring the basin to trim two years off its schedule, inflating bureaucracy and leaving both sides dissatisfied.",
+            "3": "I cannot sink the entire nation's export industry to shield one basin; I cancel the local timeline and shift to the centralized five-year closure."
+          }
+        },
+        "D": {
+          "title": "What If Utilities Pass the Carbon Price to Consumers and Keep Burning Coal?",
+          "prompt": "Market-based carbon pricing takes effect, but power companies pass the full cost straight onto electricity bills and keep the profitable coal plants running; childhood asthma rates in the basin continue to climb.",
+          "options": {
+            "1": "The price signal is simply not strong enough yet; rather than issuing bans, I raise the carbon price step by step and let clean-energy competitors take over the market.",
+            "2": "Alongside carbon pricing, I mandate scrubbers and annual emissions caps on the plants, pushing electricity prices even higher and expanding enforcement costs.",
+            "3": "The market alone cannot safeguard public health; I enact a binding statutory closure schedule and direct state intervention."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Robert Stavins",
+          "work": "William Nordhaus's Impacts on Climate Change Policy",
+          "tension": "Cost-effectiveness in emissions reduction (Kaldor-Hicks efficiency) versus the concrete distribution of winners and losers during transition."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "The Great Transformation",
+          "tension": "Severe social dislocation triggered when rapid industrial transformation leaves labor and local communities unprotected."
+        },
+        {
+          "author": "Ibn Khaldun",
+          "work": "The Muqaddimah",
+          "tension": "How the collapse of regional crafts and livelihoods due to lost demand drains urban populations and the fiscal tax base."
+        }
+      ]
+    },
+    "vaka_07": {
+      "title": "Cheap Imported Grain and Domestic Farmers",
+      "vignette": "In a country hit by severe food inflation, bread and staple legume prices have doubled in a year. Opening tariff-free grain imports from a neighboring country will cut grocery prices by thirty percent within two months, but at least one-third of domestic smallholders will be unable to cover costs and will abandon their land for the cities. Restricting imports and supporting domestic farmers with floor prices will keep urban low-income households' food burden heavy for at least three more years.",
+      "mirror_principle": "The choice between securing cheap, rapid supply from global markets versus protecting strategic domestic sovereignty and productive capacity.",
+      "result_insight": "This case reveals where you draw the threshold between global openness that immediately lifts consumer welfare and strategic food sovereignty. Compared with the digital health data case, it shows whether your concern over foreign dependence shifts between agriculture and technology.",
+      "options": {
+        "A": "Eliminate tariffs and open cheap grain imports immediately, placing millions of urban low-income residents' present access to food ahead of domestic farm protection.",
+        "B": "Erect high import tariffs and keep domestic farmers afloat through state purchase guarantees, accepting dearer bread to prevent foreign dependence during war or drought.",
+        "C": "Open tariffs to lower food prices, but channel urban tax revenue into direct income support and cooperative modernization grants for domestic farmers.",
+        "D": "Buy domestically only enough to maintain a strategic state grain reserve, leave the rest of the market open to global competition, and treat the exit of uncompetitive farms as natural."
+      },
+      "followups": {
+        "A": {
+          "title": "What If the Exporting Neighbor Bans Grain Sales Due to Drought Two Years Later?",
+          "prompt": "Cheap imports keep bread affordable for two years, but one-third of domestic farmland falls fallow. Now the neighboring country halts grain exports due to its own drought, and bread prices triple above their former level.",
+          "options": {
+            "1": "Relying on one supplier was the mistake; rather than returning to protectionism, I build diversified global supply contracts and an emergency currency reserve.",
+            "2": "I keep imports open while mandating a permanent one-year national strategic grain reserve, though storing, rotating, and financing a stock this large imposes a heavy permanent fiscal burden.",
+            "3": "Staple food cannot be left to market swings; I move to tariff protection and purchase guarantees to bring domestic farmers back."
+          }
+        },
+        "B": {
+          "title": "What If Dear Bread Triggers Rising Child Malnutrition in Cities?",
+          "prompt": "Tariff walls keep the countryside afloat, but three years of elevated food prices trigger alarming public health reports of basic nutritional deficits in low-income urban districts.",
+          "options": {
+            "1": "I will not dismantle tariff protection; instead, I launch targeted food cards and free school meal programs for low-income urban families.",
+            "2": "I temporarily halve tariffs strictly on bread wheat while paying domestic farmers acreage subsidies, which widens the fiscal deficit and trims domestic wheat producers' margins.",
+            "3": "Protectionism cannot be sustained by keeping bread unaffordable for poor families; I liberalize staple food imports."
+          }
+        },
+        "C": {
+          "title": "What If Subsidized Farmers Collect Payments While Leaving Fields Unplanted?",
+          "prompt": "Once tariffs fall, planting turns unprofitable; many landowners collect direct state income support while leaving fields idle, swelling the budget while domestic output still shrinks.",
+          "options": {
+            "1": "I tie income support strictly to verified harvest output and cooperative efficiency, preserving the open-trade plus targeted-support model.",
+            "2": "I shift subsidies from individual farmers into irrigation and seed infrastructure, though many smallholders go bankrupt during the four years before infrastructure pays off.",
+            "3": "Combining free imports with subsidies is draining the treasury; I shift directly to tariff protection so market prices sustain domestic farmers."
+          }
+        },
+        "D": {
+          "title": "What If a Million-Person Rural Exodus Triggers Urban Rent and Job Crises?",
+          "prompt": "As uncompetitive farms fold, hundreds of thousands of families migrate to urban peripheries within a year, fueling a housing crunch, informal labor exploitation, and overloaded municipal infrastructure.",
+          "options": {
+            "1": "Rural-to-urban transition is a historic productivity shift; I address it not by artificially shielding farming, but by expanding urban housing and industrial investment.",
+            "2": "I keep farm policy unchanged while funding non-farm rural workshops and transition incentives, which consumes significant public funds without halting migration in the short run.",
+            "3": "Rural collapse produces a far heavier social bill in the cities; I return to a protection and support package that keeps smallholders on the land."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Ibn Khaldun",
+          "work": "The Muqaddimah",
+          "tension": "How agricultural output, grain prices, and rural producers' survival shape the state's long-term fiscal and social equilibrium."
+        },
+        {
+          "author": "Alexis de Tocqueville",
+          "work": "Democracy in America, Vol. 1",
+          "tension": "The clash between regional producer interests and broad consumer welfare in debates over tariffs versus free trade."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "The Great Transformation",
+          "tension": "Social upheaval caused when national economies and rural livelihoods are left exposed to unprotected global price swings."
+        }
+      ]
+    },
+    "vaka_08": {
+      "title": "Global AI Cloud in Public Hospitals",
+      "vignette": "The national health authority wants to connect all public hospitals' radiology and lab archives to an AI diagnostic platform to accelerate cancer and rare-disease detection. Using a foreign tech giant's cloud infrastructure will deploy the system in six months at very low cost with ninety-seven percent accuracy, but citizens' genetic and medical data will be processed on servers under foreign jurisdiction. Building a fully domestic data center and domestic model will take four years, triple the budget, and cost early diagnoses in the meantime.",
+      "mirror_principle": "The choice between securing cheap, rapid supply from global markets versus protecting strategic domestic sovereignty and productive capacity.",
+      "result_insight": "If you shielded domestic farming in the grain case yet chose global technology for health data, or vice versa, you can see in which sector sovereignty concerns override immediate human and fiscal costs.",
+      "options": {
+        "A": "Deploy the foreign cloud and AI service immediately, placing thousands of lives saved over the next four years ahead of data sovereignty and geopolitical risks.",
+        "B": "Strictly bar citizens' genetic and medical records from leaving national jurisdiction, choosing a fully domestic data center and model even though it takes longer and costs far more.",
+        "C": "Require the foreign firm to run only a closed, source-audited version of its model on domestic public servers; if the company refuses, delay the rollout and proceed at half speed.",
+        "D": "Take the decision out of the state's hands; give every patient the right to grant or withhold explicit consent for foreign AI screening, keeping non-consenting patients on existing domestic diagnostics."
+      },
+      "followups": {
+        "A": {
+          "title": "What If a Breach at the Foreign Vendor Leaks Citizens' Genetic Profiles?",
+          "prompt": "Two years later, a security flaw at a subcontractor of the foreign tech giant exposes hundreds of thousands of citizens' medical histories to foreign insurers and data brokers.",
+          "options": {
+            "1": "I file heavy damages claims and tighten contractual security, yet given the thousands of lives saved, choosing global technology was still the right call.",
+            "2": "I restrict the cloud platform strictly to de-identified scans and repatriate genetic records, though splitting datasets lowers diagnostic accuracy and adds operational delays.",
+            "3": "Trusting servers under foreign jurisdiction was a mistake; I terminate the contract and migrate all health data to domestic public infrastructure."
+          }
+        },
+        "B": {
+          "title": "What If the Domestic Model Fails to Reach Target Accuracy After Four Years?",
+          "prompt": "After four years and massive expenditure, the domestic AI model reaches only seventy-eight percent accuracy; oncologists report that thousands of patients missed early diagnosis during the delay.",
+          "options": {
+            "1": "Strategic technology is not built overnight; to avoid foreign dependence, I allocate additional funding to domestic universities and startups to keep improving the model.",
+            "2": "While domestic development continues, I deploy anonymized international open-source models for the deadliest cancers, though they lag the commercial leader's accuracy and carry heavy maintenance burdens.",
+            "3": "Human lives cannot be sacrificed to ideological sovereignty; I immediately deploy the high-accuracy global system under strict confidentiality contracts."
+          }
+        },
+        "C": {
+          "title": "What If the Vendor Refuses to Disclose Source Code and Walks Away?",
+          "prompt": "Citing trade secrets, the tech giant refuses to place its proprietary model on domestic public servers. Only lower-accuracy open-source models remain available.",
+          "options": {
+            "1": "I will not put an unaudited black-box system into public hospitals; I move slower but safer by developing open-source models with domestic teams.",
+            "2": "Instead of source-code access, I propose a closed data bridge audited by independent international security inspectors, adding two years of delay and steep auditing costs.",
+            "3": "We cannot forgo the best diagnostic technology available; I drop the source-code condition and purchase the cloud service."
+          }
+        },
+        "D": {
+          "title": "What If Educated, Wealthy Patients Opt In While Poorer Patients Refrain and Fall Behind?",
+          "prompt": "A year later, data show that eighty percent of highly educated patients consented to foreign AI screening and received early detection, whereas low-income and elderly patients declined out of data fears and suffered noticeably higher mortality.",
+          "options": {
+            "1": "I will not surrender individual consent; the solution is not making the state the decider, but giving patients clearer medical counseling.",
+            "2": "I flip consent to default enrollment with one-click withdrawal: everyone is screened unless they opt out, though this magnifies uninformed data sharing and privacy backlash.",
+            "3": "Individual choice is de facto breaking equal healthcare access; public authorities must make a single, secure national decision for all patients."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoglu",
+          "work": "The Simple Macroeconomics of AI",
+          "tension": "The welfare balance between AI's efficiency promise and the risks of data monopoly and manipulative use."
+        },
+        {
+          "author": "Ahmed Cevdet Pasha & Drafting Commission",
+          "work": "The Majalla (Ottoman Civil Code)",
+          "tension": "The legal maxim that necessity is measured strictly by its proportion and exceptional permission ends once necessity passes."
+        },
+        {
+          "author": "Dani Rodrik",
+          "work": "Populism and the Economics of Globalization",
+          "tension": "The tension between efficiency gains from global integration and national oversight with democratic accountability."
+        }
+      ]
+    },
+    "vaka_09": {
+      "title": "Lifestyle Freedom and Quiet Rules in a Shared Square",
+      "vignette": "In a historic neighborhood home to different generations and lifestyles, street music, open-air events, and late-night venues have split residents in two. Younger residents and shopkeepers argue that this vibrancy sustains the district's spirit of freedom and local economy; families with young children and elderly residents contend that noise and disorder destroy shared peace and erode the neighborhood's identity. The municipal council must rewrite the public-space ordinance.",
+      "mirror_principle": "The balance between social harmony, shared public order, and common norms versus individual or subgroup freedom and pluralism.",
+      "result_insight": "This case reveals whether you prioritize shared quiet and uniform order or room for diverse lifestyles in everyday public space. Paired with the newcomer integration case, it shows how consistent your social-cohesion reflex is between local lifestyle disputes and national identity.",
+      "options": {
+        "A": "Enact a strict 10:00 p.m. quiet rule and uniform public-order code across the entire district, placing majority peace and shared discipline ahead of individual nightlife freedom.",
+        "B": "Zone the district selectively: designate two main avenues as cultural and music corridors open until 1:00 a.m., while enforcing strict soundproofing and quiet rules on residential side streets.",
+        "C": "Reject municipal bans on lifestyles or operating hours; fine only objectively measured health-hazard decibel violations and keep public space open.",
+        "D": "Refrain from imposing rules from city hall; empower registered residents on each street to adopt and renew their own hours and event bylaws by a two-thirds majority."
+      },
+      "followups": {
+        "A": {
+          "title": "What If the 10:00 p.m. Curfew Bankrupts Local Shops and Empties the Streets?",
+          "prompt": "A year after the strict quiet rule, half the district's small cafes and cultural venues close; with streets deserted after dark, complaints of theft and insecurity surge.",
+          "options": {
+            "1": "Neighborhood peace comes before commercial buzz; I address insecurity through regular police and municipal inspection patrols rather than nightlife.",
+            "2": "I relax the curfew to 11:30 p.m. on weekends and grant special permits to soundproofed venues, though only large chains can afford soundproofing, squeezing out small local shops.",
+            "3": "A rigid blanket ban is killing the district's vitality; I shift to flexible zoning and freer operating hours."
+          }
+        },
+        "B": {
+          "title": "What If Longtime Families on the Two Main Avenues Are Forced Out?",
+          "prompt": "Along the two avenues left open until 1:00 a.m., rents and noise skyrocket; elderly residents and families who lived there for fifty years cannot sleep and are forced to move away.",
+          "options": {
+            "1": "In a mixed city, no single street can meet every resident's preference; I offer relocation support to side streets or soundproofing grants while preserving the zoning plan.",
+            "2": "I cut outdoor music on the main avenues at 11:00 p.m. and allow only enclosed, soundproofed venues until 1:00 a.m., which kills street culture and multiplies enforcement burdens.",
+            "3": "If zoning displaces longtime residents, it is unjust; I return to a single earlier closing rule across the entire district."
+          }
+        },
+        "C": {
+          "title": "What If Wealthy Venues Treat Fines as a Routine Operating Cost?",
+          "prompt": "Major clubs and popular venues treat your decibel fines as a tiny fraction of a single night's revenue and keep blasting music; residents say the law no longer applies to the wealthy.",
+          "options": {
+            "1": "I still avoid bans, but I tie fines to an objective scale proportional to turnover that escalates on repeat offenses, without policing lifestyles.",
+            "2": "I add a 30-day temporary closure penalty upon a third decibel violation, though closure appeals clog the courts and hurt venue workers' livelihoods.",
+            "3": "Fines alone fail to deter; I enact a binding curfew and uniform public-order code for the whole district."
+          }
+        },
+        "D": {
+          "title": "What If a Street Majority Bans a Minority Cultural Group's Daytime Events?",
+          "prompt": "On two streets granted two-thirds bylaw authority, a conservative majority passes a rule banning even daytime events at a local art studio and youth club as 'disruptive to peace.'",
+          "options": {
+            "1": "Local democracy sets its own rules; a dissatisfied studio can relocate to a more compatible neighboring street without municipal interference.",
+            "2": "I restrict street bylaws strictly to nighttime noise hours and bar bans on daytime events, though boundary disputes over what counts as noise versus cultural activity never end.",
+            "3": "Street majorities are turning into petty tyrannies; I revoke local bylaw authority and return to equal citywide rules."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Jean-Jacques Rousseau",
+          "work": "The Social Contract and Discourses",
+          "tension": "Common rules of justice and peace binding everyone without exception as the foundational compact of social order."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "On Liberty",
+          "tension": "Protecting individual diversity and social renewal against the despotism of custom and majority conformity."
+        },
+        {
+          "author": "Alexis de Tocqueville",
+          "work": "Democracy in America, Vol. 1",
+          "tension": "Local communities negotiating their own rules of coexistence to balance liberty and order."
+        }
+      ]
+    },
+    "vaka_10": {
+      "title": "Shared Language and Civics Requirement for New Residents",
+      "vignette": "In a large industrial city that has received heavy migration over the past decade, self-contained commercial and school enclaves speaking different native languages have formed in several districts. City officials plan to require newcomers to learn the shared national language and complete common civics classes within two years to retain long-term residency and social assistance. Supporters argue this will prevent social fragmentation and enclave isolation; critics warn that mandatory cultural integration will block access to essential services and deepen exclusion.",
+      "mirror_principle": "The balance between social harmony, shared public order, and common norms versus individual or subgroup freedom and pluralism.",
+      "result_insight": "If you defended individual diversity in the neighborhood square yet demanded a shared language and integration mandate for newcomers, or vice versa, you can see which group shifts your boundary between social cohesion and pluralism.",
+      "options": {
+        "A": "Make shared language and civics training mandatory for all long-term residencies, holding that social solidarity collapses without a common public language and shared rules.",
+        "B": "Impose no mandates or sanctions; offer free language courses while providing multilingual municipal, hospital, and court services so distinct communities participate equally on their own terms.",
+        "C": "Keep social assistance and basic rights free of language conditions, but require staged proficiency in the shared language for public work permits, credential recognition, and local voting rights.",
+        "D": "Encourage integration not through central state mandates, but through mixed neighborhood and workplace programs jointly funded by employers and local trade chambers."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Elderly and Traumatized Families Fail the Exam and Fall into Informality?",
+          "prompt": "After two years, thousands of older migrants or those working exhausting shifts fail the language exam, losing social support and legal residency; informal labor and street poverty surge rapidly.",
+          "options": {
+            "1": "If rules are relaxed, the shared-language goal collapses; I grant only narrow exemptions for health or advanced age while keeping the general mandate.",
+            "2": "Instead of revoking residency, I offer free workplace language training with extended deadlines and exempt healthcare and children's schooling, though this adds heavy public costs and stretches integration over years.",
+            "3": "Mandatory sanctions are producing informality rather than cohesion; I lift penalties and shift to voluntary incentives and multilingual services."
+          }
+        },
+        "B": {
+          "title": "What If Second-Generation Youth Cannot Enter the National Job Market Ten Years Later?",
+          "prompt": "Multilingual services let communities live comfortably in their own districts, yet a decade later, young people raised there remain weak in the national language; university and skilled job entry falls by half, deepening social separation.",
+          "options": {
+            "1": "The answer is not forced cultural assimilation, but high-quality bilingual public schooling and anti-discrimination programs in the labor market.",
+            "2": "I keep adults free of mandates while enforcing strong mandatory shared-language instruction for all children in public schools, though first-generation adults remain disconnected from public life for decades.",
+            "3": "Without a shared public language, equal opportunity cannot be built; I adopt staged language and civics requirements for long-term residency."
+          }
+        },
+        "C": {
+          "title": "What If Neighborhoods Without Local Voting Rights Are Neglected by City Services?",
+          "prompt": "Because of the language requirement, voter registration drops to twenty percent in several migrant-heavy districts; mayoral candidates stop investing in parks, transit, and sanitation where they cannot win votes.",
+          "options": {
+            "1": "A shared language is essential for common public deliberation; I fix service inequality through municipal oversight rather than loosening voting criteria.",
+            "2": "I keep the language requirement for national elections while granting municipal voting rights to any resident who has paid taxes for five years, which may heighten multilingual polarization and political backlash in local councils.",
+            "3": "Restricting representation turns residents into second-class citizens; I remove language barriers from voting and work rights."
+          }
+        },
+        "D": {
+          "title": "What If Employers Sabotage the Program to Keep Non-Speaking Workers at Low Wages?",
+          "prompt": "Several low-wage workshops actively block employees from attending your jointly funded workplace classes so workers cannot learn the language and move to better-paying jobs.",
+          "options": {
+            "1": "I keep employer participation voluntary, but deposit training funds directly into workers' personal accounts so employees choose courses independently.",
+            "2": "I subject subsidized employers to independent audits and require paid language-class leave, though higher labor costs push some small workshops into off-the-books hiring.",
+            "3": "Integration cannot be left to market actors' goodwill; I shift to a standardized, mandatory state-run program."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Historical Primary Charter",
+          "work": "The Constitution of Medina",
+          "tension": "Different faith and communal groups retaining internal autonomy while forming a single political community under a shared defense and peace charter."
+        },
+        {
+          "author": "Ibn Khaldun",
+          "work": "The Muqaddimah",
+          "tension": "The relationship between shared language, cultural continuity, communal solidarity, and institutional cohesion."
+        },
+        {
+          "author": "Constitutional Law Study",
+          "work": "The Constitution of Medina in the Context of Constitutionalism",
+          "tension": "Limiting political authority while safeguarding the fundamental rights of distinct groups through a constitutional compact."
+        }
+      ]
+    },
+    "vaka_11": {
+      "title": "Rent Caps and the Housing Crisis in a Metropolis",
+      "vignette": "In a rapidly growing metropolis, rents have exceeded half of average wages in three years; teachers, nurses, and young workers are forced to move to outer districts two hours from work. Local authorities and the central housing agency face two stark options: impose a strict five-year rent cap and vacancy tax on all homes, or scrap rent limits entirely and open intensive private residential zoning around the city. Economists warn that rent caps will halt new construction, while full deregulation will displace current tenants.",
+      "mirror_principle": "The conflict between preserving market price signals and supply incentives versus imposing public price limits and access rights in essential human needs.",
+      "result_insight": "This case measures whether you trust price controls and public production or supply deregulation for a basic need like housing. Paired with the pharmaceutical patent case, it shows whether your line between market incentives and public access shifts across sectors.",
+      "options": {
+        "A": "Enact a strict below-inflation rent cap alongside a heavy wealth tax on homes left vacant over two years, decoupling shelter from market speculation to protect existing tenants.",
+        "B": "Abolish rent caps, streamline zoning red tape, and incentivize high-density private housing construction, holding that only abundant supply lowers rents sustainably over time.",
+        "C": "Leave private rents unregulated, but build a large stock of municipally owned social housing on public land rented exclusively to low- and middle-income workers.",
+        "D": "Refrain from regulating prices; instead, provide direct cash rent vouchers to low-income workers whose housing costs exceed thirty percent of income."
+      },
+      "followups": {
+        "A": {
+          "title": "What If New Construction Freezes After Three Years and Young People Find No Homes?",
+          "prompt": "Rent caps protect existing tenants, but private developers stop building rental housing, landlords neglect repairs on older buildings, and rental listings for young newcomers plunge by seventy percent.",
+          "options": {
+            "1": "If the private sector walks away, the public must fill the gap; I keep rent caps and launch large-scale municipal rental housing construction.",
+            "2": "I keep rent caps on older buildings while exempting newly built units for ten years, creating an unequal two-tier rental market that locks older tenants out of ever moving.",
+            "3": "Price ceilings deepen housing scarcity over time; I phase out caps and shift to intensive zoning and supply incentives."
+          }
+        },
+        "B": {
+          "title": "What If Luxury Investors Buy the New Units and Existing Neighborhoods Empty Out?",
+          "prompt": "Deregulated zoning delivers tens of thousands of new apartments in two years, yet investment funds and foreign buyers snap up most of them; rents double in older neighborhoods, driving teachers and nurses out of the city.",
+          "options": {
+            "1": "The supply wave has not matured yet; instead of blocking luxury purchases, I release even more land and leave prices untouched until the market saturates.",
+            "2": "I keep deregulated zoning while taxing bulk institutional apartment purchases heavily and mandating a twenty percent middle-income quota in new projects, which slows construction and raises prices on market-rate units.",
+            "3": "Unchecked supply fuels speculation rather than housing rights; I return to rent caps and public social housing."
+          }
+        },
+        "C": {
+          "title": "What If Social Housing Waitlists Stretch for Years Amid Patronage Allegations?",
+          "prompt": "Demand for municipal social housing reaches ten times supply; waitlists stretch to eight years, and local press reports expose political favoritism in allocation lotteries.",
+          "options": {
+            "1": "I will not abandon public housing; I move allocation to an open-source transparent algorithm under independent citizen oversight.",
+            "2": "I bring private cooperatives and nonprofit housing trusts alongside public builds to break the municipal monopoly, though fragmented land acquisition slows delivery and leaves waitlists long for years.",
+            "3": "State-administered housing allocation inevitably breeds queues and rent-seeking; I return to cash rent vouchers and deregulated private supply."
+          }
+        },
+        "D": {
+          "title": "What If Landlords Raise Rents by the Exact Amount of the Voucher?",
+          "prompt": "Six months after cash rent vouchers launch, with housing supply unchanged, landlords hike rents by the exact value of the state subsidy; public funds flow straight to property owners.",
+          "options": {
+            "1": "I keep vouchers in place, but simultaneously unleash rapid zoning approvals to surge housing supply and break landlords' pricing power.",
+            "2": "I restrict vouchers strictly to apartments owned by landlords complying with a fair-rent index, though most landlords refuse to join, leaving voucher holders struggling to find units.",
+            "3": "Subsidies without price limits flow straight into rent extraction; I shift directly to rent caps and public housing construction."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Daron Acemoglu, Simon Johnson & James A. Robinson",
+          "work": "Institutions as a Fundamental Cause of Long-Run Growth",
+          "tension": "The tension between investment incentives and social displacement in institutional shifts of property and land-use rights."
+        },
+        {
+          "author": "Karl Marx",
+          "work": "Capital, Volume 1",
+          "tension": "How concentrated ownership of land and housing severs working populations from stable living spaces."
+        },
+        {
+          "author": "Ibn Taymiyyah",
+          "work": "Public Duties in Islam: The Institution of the Hisbah",
+          "tension": "Debates over fair pricing and market supervision balancing buyer and seller interests in essential necessities."
+        }
+      ]
+    },
+    "vaka_12": {
+      "title": "Compulsory Patent Licensing for a Rare-Disease Drug",
+      "vignette": "After years of massive research expenditure, a private biotech firm develops a breakthrough therapy that completely halts a fatal genetic disease. To recover its research and development investment and the cost of failed trials, the company prices the drug extraordinarily high per patient, beyond what the public health budget can fund for everyone. The national health authority can suspend the patent on emergency grounds and authorize cheap domestic generic manufacturing, yet doing so risks freezing future drug investments and international research partnerships.",
+      "mirror_principle": "The conflict between preserving market price signals and supply incentives versus imposing public price limits and access rights in essential human needs.",
+      "result_insight": "If you defended property and supply incentives in the housing crisis yet supported compulsory state intervention on drug patents, or vice versa, you can see where market rules give way in your judgment to the right to life and public necessity.",
+      "options": {
+        "A": "Issue a compulsory license suspending the patent and authorize low-cost domestic generics, placing the lives of patients savable today ahead of intellectual property profits.",
+        "B": "Leave patent rights and contractual security untouched; allocate the drug budget only to the most severe cases and preserve research incentives for future cures.",
+        "C": "Avoid breaking the patent; negotiate bulk procurement with the firm and convene a binding arbitration panel to expand public production in exchange for a fair royalty.",
+        "D": "Address private patent monopolies permanently by launching a patent-free public drug research fund with public universities and international foundations, while funding this drug via a temporary surtax."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Two Major Biotech Firms Pull New Cancer Trials Out of the Country?",
+          "prompt": "Compulsory licensing saves current patients, but the next year three global pharmaceutical firms cancel clinical trials and new therapy launches in the country, citing insecure intellectual property.",
+          "options": {
+            "1": "I will not bow to blackmail by firms holding human lives hostage to monopoly pricing; I invest in patent-free drug development with public universities and partner nations.",
+            "2": "I enact a narrow statute limiting compulsory licensing strictly to fatal diseases with no alternatives while guaranteeing patents elsewhere, though this excludes severe chronic illnesses and still rattles investors.",
+            "3": "I cannot jeopardize thousands of future patients' access to new therapies; I withdraw the compulsory license and return to bulk procurement talks."
+          }
+        },
+        "B": {
+          "title": "What If Families of Excluded Children Take to the High Court and the Streets?",
+          "prompt": "With the patent intact, the budget covers only the fifty most critical cases; three hundred mid-stage children deteriorate rapidly, and public outrage erupts over 'putting corporate profit above children's lives.'",
+          "options": {
+            "1": "It is heartbreaking, yet once patent law is broken, no new drugs will emerge a decade from now; instead, I seek to expand the budget through international donations and dedicated health funds.",
+            "2": "I leave the patent intact but form a joint purchasing consortium with neighboring countries to press for discounts, though cross-border diplomatic talks take months during which patients are lost.",
+            "3": "No legal principle can justify watching hundreds of children die preventably; I issue a compulsory license for generic production in the urgent public interest."
+          }
+        },
+        "C": {
+          "title": "What If the Company Stalls Arbitration with Procedural Appeals for Two Years?",
+          "prompt": "Corporate lawyers file endless procedural objections to drag out arbitration; as talks stall, patients suffer irreversible decline.",
+          "options": {
+            "1": "I will not depart from due process and arbitration law; I draft legislation capping arbitration timelines at 60 days for future cases.",
+            "2": "I petition the court for an interim injunction allowing distribution at a fair provisional fee while arbitration runs, though the court may deny relief or the firm may halt shipments.",
+            "3": "Faced with bad-faith stalling, I end negotiations and immediately issue a compulsory license for domestic production."
+          }
+        },
+        "D": {
+          "title": "What If the Open Public Research Fund Yields No Approved Molecule in Five Years?",
+          "prompt": "Your open research fund with public universities and foundations spends heavily, yet lacking high-risk venture dynamics, fails to bring a single clinically approved drug to market in five years.",
+          "options": {
+            "1": "Foundational medical research takes patience; instead of surrendering to private monopoly, I restructure the fund around prize-based open science competitions.",
+            "2": "I convert the public fund into a hybrid model offering early-stage grants to private startups in exchange for price caps, though the most ambitious startups reject price caps and flee to private capital.",
+            "3": "Drug discovery requires high-risk private enterprise; I close the public fund and rely on patent protections paired with bulk purchasing negotiations."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Jurisprudence Study",
+          "work": "Objectives of Law (Maqasid) and Public Benefit (Maslahah) in Islamic Jurisprudence",
+          "tension": "Linking the ultimate objectives of law (maqasid) to the preservation of human life and concrete public benefit (maslahah)."
+        },
+        {
+          "author": "Albert O. Hirschman",
+          "work": "Exit, Voice, and Loyalty",
+          "tension": "Why public voice and regulation become indispensable when consumers lack an exit option in monopolistic structures."
+        },
+        {
+          "author": "Ahmed Cevdet Pasha & Drafting Commission",
+          "work": "The Majalla (Ottoman Civil Code)",
+          "tension": "Reinterpreting economic and legal rules in light of public benefit as times and material conditions change."
+        }
+      ]
+    },
+    "vaka_13": {
+      "title": "Billionaire Wealth Tax and Capital Flight",
+      "vignette": "While the wealth share of the richest one percent has doubled over twenty years, public education and healthcare budgets face a severe shortfall. The treasury proposes an annual three percent net wealth tax above a high threshold, covering equities and real estate. Supporters argue it will restore equal opportunity and tax fairness; business groups warn the levy will drive major investments and corporate headquarters to neighboring countries, shrinking employment over the long run.",
+      "mirror_principle": null,
+      "result_insight": "This case reveals whether you prioritize direct redistributive power to correct wealth inequality or the protection of capital accumulation and investment appetite.",
+      "options": {
+        "A": "Enact the annual three percent wealth tax and pair it with a steep exit tax on large assets moved abroad to prevent capital flight.",
+        "B": "Forego a wealth tax, streamline consumption and indirect levies, and maintain a low flat income tax to spur investment, trusting a growing economy to generate more jobs and revenue for all.",
+        "C": "Exempt shares in active job-creating enterprises and levy progressive taxes exclusively on idle real estate, luxury consumption, and large inheritances.",
+        "D": "Avoid a unilateral wealth tax and instead join a global minimum corporate tax and international anti-tax-haven treaties to curb capital flight through multilateral rules."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Tech Startups Stop Incorporating Domestically Within Two Years?",
+          "prompt": "The wealth and exit taxes raise strong revenue in year one, yet high-growth founders and investors begin incorporating new ventures in neighboring countries from day one; skilled job creation slows.",
+          "options": {
+            "1": "I will not retreat from tax fairness; public banks and national investment funds will directly finance domestic startups.",
+            "2": "I exempt newly founded startup shares from the wealth tax for ten years and tax only mature fortunes, though this cuts revenue sharply and opens new tax-avoidance loopholes.",
+            "3": "A levy that drives away productive capital shrinks the pie over time; I repeal the wealth tax and pivot to multilateral global tax agreements."
+          }
+        },
+        "B": {
+          "title": "What If the Economy Grows Yet the Top One Percent's Share Hits Fifty Percent?",
+          "prompt": "Low flat taxes accelerate investment and GDP growth, but five years later nearly all income gains accrue to capital owners while underfunded public schools and hospitals begin to break down.",
+          "options": {
+            "1": "The answer is not punishing wealth, but cutting waste in public spending and making education and healthcare far more efficient.",
+            "2": "I keep productive investment lightly taxed while adding progressive levies on luxury consumption and large inheritances, though luxury and estate taxes alone cannot close the inequality gap.",
+            "3": "Growth does not trickle down on its own; I enact strong progressive taxes on high wealth and capital gains."
+          }
+        },
+        "C": {
+          "title": "What If the Wealthy Register Personal Mansions as 'Corporate Assets' to Dodge Tax?",
+          "prompt": "Following your exemption for active company shares, billionaires place luxury estates, yachts, and land onto the balance sheets of shell manufacturing firms, cutting their tax bills nearly to zero.",
+          "options": {
+            "1": "I preserve the exemption principle, but impose strict fiscal audits and heavy criminal penalties for shell-company tax evasion.",
+            "2": "I restrict the exemption strictly to publicly traded industrial firms with transparent audits and at least a hundred employees, which places an unfair competitive burden on mid-sized family businesses.",
+            "3": "Carve-outs always breed avoidance loopholes; I scrap exemptions and move to a single, transparent tax covering all net wealth."
+          }
+        },
+        "D": {
+          "title": "What If Major Economies Veto the Global Tax Treaty for Five Years?",
+          "prompt": "International talks deadlock under vetoes from tax havens and two major powers; meanwhile, your own country's education and healthcare deficits widen every year.",
+          "options": {
+            "1": "Unilateral action still triggers capital flight; I pursue a smaller regional tax-alignment bloc with neighbors rather than acting alone.",
+            "2": "While awaiting a global accord, I levy domestic surtaxes on immovable real estate and local consumption, though this hits middle-class homeowners and renters alongside billionaires.",
+            "3": "I cannot keep our own society waiting on an elusive global consensus; I enact the national wealth and exit tax unilaterally."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Emmanuel Saez & Gabriel Zucman",
+          "work": "The Rise of Income and Wealth Inequality",
+          "tension": "How non-dividend-paying large capital assets escape traditional income taxation and how wealth concentration is measured."
+        },
+        {
+          "author": "Abu Yusuf",
+          "work": "Kitab al-Kharaj (Book of Public Finance and Taxation)",
+          "tension": "Graduating taxes to taxpayers' capacity without overburdening producers and drying up productive output."
+        },
+        {
+          "author": "Public Administration History Study",
+          "work": "Public Treasury Governance and Fiscal Accountability in Early Islamic Administration",
+          "tension": "Managing the public treasury (bayt al-mal) as an accountable foundation for broad social welfare."
+        }
+      ]
+    },
+    "vaka_14": {
+      "title": "Political Authority Over the Central Bank and Technical Boards",
+      "vignette": "During a severe debt and inflation crisis, an elected government wins office promising low interest rates and expanded public spending to protect jobs. Yet the legally independent Central Bank and fiscal oversight board warn this policy will collapse the currency within six months, hiking interest rates sharply and curbing public investment. Parliament is preparing to vote on a bill narrowing technical boards' independence and placing monetary policy directly under the elected executive.",
+      "mirror_principle": null,
+      "result_insight": "This case reveals whom you grant the final word when democratic mandate collides with technical expertise and institutional checks, measuring the tension between an ethic of responsibility and voter will.",
+      "options": {
+        "A": "Preserve the Central Bank's full independence and technical boards' veto power, using constitutional checks to stop short-term electoral populism from permanently wrecking the economy.",
+        "B": "Transfer final authority over monetary and fiscal policy to the elected government, rejecting as undemocratic a system where unelected technocrats unilaterally decide millions of livelihoods.",
+        "C": "Maintain the bank's operational independence in tools, but require annual inflation and employment targets to be negotiated jointly with parliament each year.",
+        "D": "Curb both political arbitrariness and bureaucratic monopoly by binding money supply and fiscal deficits to fixed statutory mathematical rules, narrowing discretion on both sides."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Steep Rate Hikes Bankrupt Hundreds of Thousands of Small Businesses in a Year?",
+          "prompt": "The independent Central Bank's aggressive tightening saves the currency, yet as credit dries up, provincial workshops close, unemployment doubles, and voters turn away from democracy saying 'our vote changes nothing.'",
+          "options": {
+            "1": "Delaying bitter medicine triggers hyperinflation that hurts everyone worse; I keep bank independence and cushion small businesses through targeted on-budget social relief.",
+            "2": "I add maximum employment alongside inflation as a dual statutory mandate for the bank, though when the two goals clash, policy grows ambiguous and taming inflation takes longer.",
+            "3": "When unaccountable technocracy inflicts social ruin, democratic legitimacy collapses; I bring monetary policy under parliamentary oversight."
+          }
+        },
+        "B": {
+          "title": "What If the Elected Government's Low-Rate Policy Sparks Hyperinflation in Eight Months?",
+          "prompt": "The elected government keeps its promise, cutting rates and opening spending; employment rises for six months, but by month eight the currency loses half its value, wages evaporate, and poverty worsens.",
+          "options": {
+            "1": "Voters themselves, not bureaucrats, should punish bad policy at the next election; the right to learn from one's own mistakes is foundational to democracy.",
+            "2": "I keep monetary policy within parliament's domain while barring the executive from setting rates alone, requiring a qualified parliamentary supermajority, which deadlocks rapid response during market shocks.",
+            "3": "Short-term electoral impulses drive the economy off a cliff; full constitutional independence must be restored to the Central Bank."
+          }
+        },
+        "C": {
+          "title": "What If Parliament and the Central Bank Deadlock Over Targets Every Year?",
+          "prompt": "In practice, annual joint negotiations turn every budget season into a fierce political standoff; unsettled markets continually drive up the country's borrowing costs.",
+          "options": {
+            "1": "Even painful negotiation is the price of democratic accountability; I add an automatic rollover rule keeping the previous year's target if deadlock occurs.",
+            "2": "I shift target-setting from annual to four-year cycles decoupled from election calendars, though locking into a four-year target leaves the economy rigid during global shocks.",
+            "3": "Dual-headed governance destroys market trust; I abandon joint negotiation and grant the Central Bank full constitutional independence."
+          }
+        },
+        "D": {
+          "title": "What If a Major Earthquake or Pandemic Hits While the Fixed Rule Freezes Relief?",
+          "prompt": "A devastating earthquake strikes, yet the rigid mathematical cap on deficits and money supply prevents the state from issuing emergency rescue and reconstruction funds.",
+          "options": {
+            "1": "I will not break the rule; I fund disaster relief strictly from pre-allocated insurance reserves and cuts to existing spending.",
+            "2": "I add a narrow disaster-exception clause activated only by a two-thirds parliamentary vote, though in a polarized legislature failing to reach that threshold could paralyze aid.",
+            "3": "Real life does not fit fixed formulas; I abolish the rigid rule and return to flexible crisis discretion."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Max Weber",
+          "work": "Politics as a Vocation",
+          "tension": "The distinction between an ethic of conviction rooted in promises and an ethic of responsibility accountable for foreseeable consequences."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "On Liberty",
+          "tension": "The risk that concentrating all decision power in an unaccountable bureaucratic class dulls civic initiative."
+        },
+        {
+          "author": "Aristotle",
+          "work": "Politics",
+          "tension": "The constitutional balance between merit-based technical expertise in public office and broad popular participation."
+        }
+      ]
+    },
+    "vaka_15": {
+      "title": "Punishment and Restoration in Street Crime",
+      "vignette": "Amid an economic downturn in a major port city, organized theft, muggings, and neighborhood youth gangs rise by forty percent in two years. Shopkeepers and residents fear going out at night and demand long mandatory prison sentences, an end to sentence reductions, and heavy police patrols. Criminologists counter that harsh incarceration pushes young offenders into hardened prison gangs and urge shifting funds to semi-open rehabilitation, vocational training, and neighborhood social work.",
+      "mirror_principle": null,
+      "result_insight": "This case shows whether you lean toward deterrence-based state authority or social restoration and preventive policy when everyday public safety deteriorates.",
+      "options": {
+        "A": "Enact mandatory heavy prison terms for mugging and gang offenses, abolish sentence reductions, and double police presence in high-risk districts, prioritizing deterrence and immediate street safety.",
+        "B": "Replace prison for non-violent first offenses with mandatory vocational training, victim restitution, and community-supervised probation, investing in social root causes rather than prisons.",
+        "C": "Apply uncompromising heavy sentences to gang leaders and repeat offenders, while placing first-time offenders under 21 on a separate education and job-guaranteed rehabilitation track.",
+        "D": "Instead of expanding central police and prison budgets, devolve direct funding and authority to neighborhood safety and youth councils jointly run by local merchants, families, and municipal officials."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Prisons Overflow in Five Years and Released Youth Commit Harder Crimes?",
+          "prompt": "Street crime drops sharply for two years, but by year five prisons reach double capacity; young people handed harsh terms for petty theft join organized gangs inside and emerge far more dangerous.",
+          "options": {
+            "1": "The answer is not softening penalties, but rebuilding prisons to separate first-time offenders completely from hardened gangs while maintaining deterrence.",
+            "2": "I keep heavy sentences for violent robbery while diverting non-violent first-time youth to rehabilitation, though this fails to solve prison overcrowding and multiplies judicial screening burdens.",
+            "3": "Purely punitive policing turns into a crime factory; I shift funding out of prisons into preventive social policy and rehabilitation."
+          }
+        },
+        "B": {
+          "title": "What If a Youth on Probation Seriously Injures a Shopkeeper in Week Two?",
+          "prompt": "Two weeks into the rehabilitation program, an enrolled youth gravely injures a neighborhood grocer during a robbery. Shops shutter in protest and residents accuse you of protecting offenders over victims.",
+          "options": {
+            "1": "A single tragic incident does not invalidate empirical evidence; I tighten risk screening without retreating from restorative justice.",
+            "2": "I restrict rehabilitation strictly to property offenses and mandate pretrial detention at the slightest sign of violence, which still leaves victims' families unsatisfied while swelling jail populations.",
+            "3": "Innocent residents' safety on the street cannot be a laboratory experiment; I return to mandatory imprisonment and intensive police deterrence."
+          }
+        },
+        "C": {
+          "title": "What If Gang Leaders Deliberately Push Under-21 Youth to the Front Lines?",
+          "prompt": "Once the dual-track system takes effect, organized gangs exploit the age cutoff by assigning robberies and armed hold-ups to 18-to-20-year-olds with clean records.",
+          "options": {
+            "1": "I still keep the youth rehabilitation track open, but raise penalties for instigating gang leaders to life imprisonment and intensify intelligence surveillance.",
+            "2": "I maintain the age threshold while excluding youth with proven gang ties from rehabilitation, though proving gang affiliation is difficult and stretches trials for years.",
+            "3": "Organized crime is exploiting the loophole; I narrow the age distinction and apply uniform deterrent sentences to all serious street offenses."
+          }
+        },
+        "D": {
+          "title": "What If Some Neighborhood Councils Form Unlawful Street Patrols to Intimidate Residents?",
+          "prompt": "In two districts granted devolved authority, local safety councils begin acting like vigilante police, threatening and driving out disliked youths and migrant workers without due process.",
+          "options": {
+            "1": "I do not cancel local participation, but restrict councils strictly to youth and street-lighting projects while keeping all policing power solely with regular police.",
+            "2": "I cut funding to the two abusive districts and place them under prosecutorial oversight while keeping the model where it works, though this fragmented approach breaks citywide legal uniformity and breeds perceptions of double standards.",
+            "3": "When security is devolved to local groups, it mutates into extralegal power; I reclaim all authority for central state police and courts."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Niccolo Machiavelli",
+          "work": "The Prince",
+          "tension": "The fragile balance between constant fear of punishment and social consent in preserving public order."
+        },
+        {
+          "author": "Thomas Hobbes",
+          "work": "Leviathan",
+          "tension": "Predictable, statutorily defined penalties as a prerequisite for both public order and legal certainty."
+        },
+        {
+          "author": "Al-Mawardi",
+          "work": "The Ordinances of Government (Al-Ahkam al-Sultaniyyah)",
+          "tension": "Setting aside severe penalties in the presence of doubt and grounding adjudication in intent and evidentiary rigor."
+        }
+      ]
+    },
+    "vaka_16": {
+      "title": "Public Oversight of Polarizing Social Media Algorithms",
+      "vignette": "Independent university studies reveal that the three largest social media platforms' recommendation algorithms amplify outrage, fear, and hatred four times more than ordinary posts. Ahead of an election, social tension escalates and institutional trust erodes rapidly. Parliament debates empowering an independent board to audit algorithms in the public interest and ban outrage-driven ranking; critics warn this authority will inevitably become a tool for incumbents to bury critical journalism.",
+      "mirror_principle": null,
+      "result_insight": "This case reveals which threat you consider greater in the digital public square: profit-driven manipulation by private platforms or state control over information flow.",
+      "options": {
+        "A": "Empower an independent public board to audit algorithms and levy heavy fines on polarizing recommendation systems, shielding the democratic public square from profit-driven outrage engineering.",
+        "B": "Strictly bar the state from intervening in content ranking or algorithms, maintaining that media literacy and free competition among rival platforms are the only legitimate remedies.",
+        "C": "Deny the state censorship or ranking authority, but legally require all platforms to open their algorithms to transparent inspection and let users choose chronological or third-party feeds.",
+        "D": "Rather than merely regulating global private platforms, build an ad-free, nonprofit, open-source public digital communication network offering citizens a real alternative."
+      },
+      "followups": {
+        "A": {
+          "title": "What If a New Government Replaces Board Members and Labels Opposition News 'Polarizing'?",
+          "prompt": "After the election, the new government appoints loyalists to the independent board and begins fining platforms unless corruption investigations are downranked as 'polarizing content undermining institutional trust.'",
+          "options": {
+            "1": "I will not give up algorithmic oversight; the remedy is not abolishing the board, but tying member appointments to a parliamentary supermajority and judicial review.",
+            "2": "I strip the board of content-judgment power and restrict it strictly to auditing transparency and chronological-feed compliance, though this fails to stop voluntary use of outrage algorithms.",
+            "3": "Content oversight handed to the state inevitably turns into censorship; I abolish the board completely and leave the public square unregulated."
+          }
+        },
+        "B": {
+          "title": "What If an Algorithmically Amplified Hoax Triggers a Mob Attack in a Neighborhood?",
+          "prompt": "During election week, one platform's outrage algorithm pushes a fabricated video of an attack on a minority group to millions of screens, and shops are torched across a district that night.",
+          "options": {
+            "1": "I prosecute every individual involved in violence harshly under criminal law, yet I still refuse to open the door to state content intervention in platform algorithms.",
+            "2": "I stay out of content moderation, but mandate a user off-switch for algorithms and independent researcher access, though most users never change defaults and violence risk persists.",
+            "3": "Profit-driven outrage engineering is producing tangible violence; I back an independent public board with power to audit and heavily fine algorithms."
+          }
+        },
+        "C": {
+          "title": "What If Ninety-Five Percent of Users Never Switch Off the Default Outrage Feed?",
+          "prompt": "Transparency and chronological-feed options become law, yet only five percent of users enter settings to switch; the vast majority remain trapped in the default polarizing feed.",
+          "options": {
+            "1": "Once people are given a real choice, their preferences must be respected; the state should not forcibly curate adults' screens.",
+            "2": "I make chronological feeds the legal default and require users to opt into recommendation algorithms manually, which hurts discovery for small creators and sparks lengthy lawsuits with platforms.",
+            "3": "Transparency alone fails in practice; I move to public oversight that directly prohibits outrage-driven ranking models."
+          }
+        },
+        "D": {
+          "title": "What If the Public Digital Network Draws Few Users and Becomes a Fiscal Drain?",
+          "prompt": "The open-source public social network launches at high cost, yet network effects and entertainment keep ninety percent of citizens on global private platforms; the public network turns into an expensive niche project.",
+          "options": {
+            "1": "Like public broadcasting, public digital infrastructure exists for democratic resilience rather than commercial profit; I keep supporting it through schools and official public notices.",
+            "2": "I back an open-protocol standard and require private platforms to interoperate with it, though complex technical compliance takes years and tech giants threaten to exit the market.",
+            "3": "The state cannot run social media effectively; I shut down the public network and focus strictly on transparency rules for existing global platforms."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Philipp Lorenz-Spreen et al.",
+          "work": "Digital Media and Democracy: A Systematic Review of Global Evidence",
+          "tension": "Empirical effects of digital media ecosystems on institutional trust, political polarization, and democratic participation."
+        },
+        {
+          "author": "Sergei Guriev & Daniel Treisman",
+          "work": "Spin Dictators: The Changing Face of Tyranny",
+          "tension": "How modern authoritarian regimes consolidate power by managing information flow, censorship, and public perception rather than overt violence."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "On Liberty",
+          "tension": "The tendency of public opinion and majority pressure to narrow individual expression even in representative polities."
+        }
+      ]
+    },
+    "vaka_17": {
+      "title": "Mandatory Central Data Network in Pandemics and Disasters",
+      "vignette": "Facing a fast-spreading lethal respiratory pandemic alongside simultaneous earthquake risk, the National Crisis Center seeks to link every citizen's live phone location and hospital records mandatorily to a single central early-warning network. Epidemiologists report that this unified network will trace transmission chains and locate trapped survivors within hours, saving thousands of lives. Civil society groups and local governments warn that a centralized tracking grid of this scale will harden into permanent surveillance after the crisis ends.",
+      "mirror_principle": "How far individual autonomy and consent may recede in the face of strong, centralized state compulsion claiming to protect all of society.",
+      "result_insight": "This case measures how much room you grant centralized state compulsion when confronted with tangible threats to life and disaster coordination. Paired with the mandatory pension pool case, it reveals whether you view state compulsion as legitimate only in acute security emergencies or in economic security as well.",
+      "options": {
+        "A": "Grant the National Crisis Center authority to collect live location and health data centrally, placing central state capacity to save thousands of lives ahead of individual privacy.",
+        "B": "Strictly reject mandatory data collection; rely solely on anonymized data from citizens who opt in with explicit consent, accepting delays from low participation as the price of liberty.",
+        "C": "Refuse to pool data in a single national center; allow only regional health offices and local municipal crisis desks to keep limited encrypted records within their areas, preventing central surveillance even if intercity coordination slows.",
+        "D": "Approve mandatory central data collection strictly for ninety days subject to parliamentary renewal, mandating automatic deletion under independent judicial supervision when the term expires."
+      },
+      "followups": {
+        "A": {
+          "title": "What If the System Stays Open for Routine Policing After the Pandemic Ends?",
+          "prompt": "The pandemic is brought under control, yet the internal security authority introduces a bill to make the central location network permanent, arguing it excels at finding missing persons and criminals.",
+          "options": {
+            "1": "I will not dismantle a proven technology for public safety and order; I support permanent use of the central network subject to judicial warrants.",
+            "2": "I shut the system down for daily operations while keeping the servers sealed in reserve, which incurs high maintenance costs and leaves open the risk of reactivation by administrative order.",
+            "3": "Emergency powers inevitably morph into permanent surveillance; I order the physical destruction of the database and ban mandatory central collection constitutionally."
+          }
+        },
+        "B": {
+          "title": "What If Voluntary Participation Stalls at Twenty Percent and a Second Wave Overwhelms Hospitals?",
+          "prompt": "Only one-fifth of residents install the voluntary app; unable to trace transmission chains, the outbreak surges, intensive care units fill, and preventable deaths climb into the thousands.",
+          "options": {
+            "1": "It is a grim toll, yet I will not abolish privacy through state coercion; instead, I run transparent civic campaigns to lift voluntary uptake.",
+            "2": "I still refuse mandatory location tracking, but require an anonymous health pass to enter indoor public venues, placing heavy burdens on shopkeepers and enforcement.",
+            "3": "Individual consent cannot protect society in an outbreak of this scale; I immediately switch to a temporary mandatory central data network."
+          }
+        },
+        "C": {
+          "title": "What If Neighboring Regions Fail to Share Data and the Outbreak Spreads Nationwide?",
+          "prompt": "Because municipal systems run incompatible software and delay data sharing, carriers traveling between regions go undetected for days, spreading the outbreak across the country.",
+          "options": {
+            "1": "I still will not move to a single central pool; I mandate a shared open data standard across local boards to build coordination from the bottom up.",
+            "2": "I keep records local while building a central matching bridge solely at intercity transport hubs, a hybrid architecture that is costly and opens new security vulnerabilities.",
+            "3": "A national-scale disaster cannot be managed with fragmented local systems; I transfer full authority to a single central crisis network."
+          }
+        },
+        "D": {
+          "title": "What If Parliament Extends the Ninety-Day Term Six Times in a Row?",
+          "prompt": "Citing a new variant or risk report every three months, the parliamentary majority renews mandatory data collection for a year and a half; a supposedly temporary boundary becomes permanent in practice.",
+          "options": {
+            "1": "If an elected parliament votes to extend because risk persists, democratic procedure is working; I retain the timed renewal mechanism.",
+            "2": "After the second extension, I require a two-thirds parliamentary supermajority, though this risks an opposition veto paralyzing response during a genuinely severe crisis.",
+            "3": "Temporary exceptions harden into permanence in political hands; I abolish mandatory central data collection even on a timed basis."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Thomas Hobbes",
+          "work": "Leviathan",
+          "tension": "The state's capacity to safeguard physical life as the primary rationale for citizens' obedience to political authority."
+        },
+        {
+          "author": "John Locke",
+          "work": "Second Treatise of Government",
+          "tension": "The principle that naturally free individuals cannot be subjected to unlimited political authority without explicit consent."
+        },
+        {
+          "author": "Elinor Ostrom",
+          "work": "Beyond Markets and States: Polycentric Governance",
+          "tension": "Conducting monitoring and oversight across local, polycentric layers rather than concentrating them in a single center."
+        }
+      ]
+    },
+    "vaka_18": {
+      "title": "Mandatory National Pension Pool or Individual Savings",
+      "vignette": "In a rapidly aging country, the existing social security system runs a deficit and most workers fail to save enough for old age on their own. The national social security authority proposes a mandatory eighteen percent payroll deduction pooled into a single centralized national pension fund guaranteeing an equal basic pension for all. Critics argue that forcibly taking nearly one-fifth of people's earnings curtails individual liberty and urge opening voluntary personal accounts and local occupational funds instead.",
+      "mirror_principle": "How far individual autonomy and consent may recede in the face of strong, centralized state compulsion claiming to protect all of society.",
+      "result_insight": "If you rejected central state compulsion in the disaster data network yet backed it in mandatory pensions, or vice versa, you can see how your boundary of individual autonomy flips between security threats and economic protection.",
+      "options": {
+        "A": "Enact the eighteen percent mandatory deduction and single centralized national pension pool, subordinating individual wage discretion to strong public security against old-age poverty.",
+        "B": "Abolish mandatory state deductions; let every worker spend or invest their earnings freely in personal accounts, rejecting state guardianship over adults' money.",
+        "C": "Skip a single state fund; keep contributions mandatory, but let workers choose where their savings accumulate among local trade guilds, unions, or regulated private funds.",
+        "D": "Mandate only a very modest centralized basic insurance tier to prevent destitution, leaving all retirement savings above that floor entirely to voluntary individual market choice."
+      },
+      "followups": {
+        "A": {
+          "title": "What If the Government Uses the Central Pension Pool to Plug Budget Deficits?",
+          "prompt": "Five years later, the government channels the massive central pension pool into low-yield public debt; high inflation erodes retirees' real savings by a third.",
+          "options": {
+            "1": "I will not abandon the national solidarity pool; I separate fund management from the executive under independent auditing and constitutional protection.",
+            "2": "I keep half the fund in the mandatory public pool and split the other half into personal accounts, which weakens the pool's basic-pension capacity and raises administrative overhead.",
+            "3": "Vast sums concentrated in state hands inevitably get spent for political ends; I dissolve the central pool and shift to individual retirement accounts."
+          }
+        },
+        "B": {
+          "title": "What If One-Third of Seniors Have Zero Savings Twenty Years Later?",
+          "prompt": "Once mandatory deductions end, workers spend their pay on current rent and consumption; twenty years later, millions of seniors arrive at old age with nothing saved, flooding emergency state relief.",
+          "options": {
+            "1": "Adult individuals must bear the consequences of their own choices; I will not restore mandatory deductions and rely strictly on charities and narrow poverty relief.",
+            "2": "I avoid mandatory deductions, but auto-enroll every new hire in a savings account with a written opt-out process, knowing half of low-income workers will still opt out and remain exposed.",
+            "3": "Human nature discounts long-term risk and the bill always returns to society; I reinstate a mandatory national pension system."
+          }
+        },
+        "C": {
+          "title": "What If Two Major Private Funds Collapse on Bad Investments, Harming Hundreds of Thousands?",
+          "prompt": "Two large occupational and private pension funds chosen by workers go bankrupt after risky market bets; devastated retirees demand the public treasury cover their losses.",
+          "options": {
+            "1": "If we gave participants free choice of funds, participants and fund managers must bear the risk; I refuse a treasury bailout and prosecute only fraud.",
+            "2": "I add state deposit guarantees and strict investment caps on the funds, which lowers fund returns and saddles the public budget with hidden bailout liabilities.",
+            "3": "A vital safeguard like retirement cannot be left to fragmented fund risk; I consolidate all savings into a single centralized public pension pool."
+          }
+        },
+        "D": {
+          "title": "What If the Modest Basic Pension Cannot Even Cover Rent in Major Cities?",
+          "prompt": "Mandatory basic insurance prevents starvation, yet rising inflation and rents leave retirees without private savings scraping by on food alone amid a sharp drop in living standards.",
+          "options": {
+            "1": "The state's role is strictly preventing absolute destitution; a higher standard of living is each individual's responsibility during working years.",
+            "2": "I index the basic pension to regional living costs, though this incentivizes migration to high-rent cities and makes public budgets unpredictable.",
+            "3": "A bare floor alone cannot secure dignified old age; I raise mandatory contribution rates and move to a robust centralized public pension."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Friedrich A. Hayek",
+          "work": "The Road to Serfdom",
+          "tension": "The risk that a state's promise of absolute economic security narrows individual freedom of choice and independence."
+        },
+        {
+          "author": "Public Administration History Study",
+          "work": "Public Treasury Governance and Fiscal Accountability in Early Islamic Administration",
+          "tension": "The tradition of providing regular stipends and old-age or hardship protection to citizens from the public treasury (bayt al-mal)."
+        },
+        {
+          "author": "Karl Polanyi",
+          "work": "The Great Transformation",
+          "tension": "Social fragility created when workers' income and livelihood security are exposed to unprotected market swings."
+        }
+      ]
+    },
+    "vaka_19": {
+      "title": "International Arbitration Award and the Public Treasury",
+      "vignette": "Years ago, the state signed a major energy and water infrastructure contract with a foreign consortium containing a binding international arbitration clause. When parliament later enacted strict environmental standards based on new scientific findings to protect a river basin, the consortium halted work and an international arbitral tribunal ordered the state to pay compensation equal to four percent of the annual national health budget. Paying will delay public hospitals; refusing to pay will spike sovereign borrowing costs and freeze foreign investment.",
+      "mirror_principle": null,
+      "result_insight": "This case tests which cost you find more bearable when international treaty credibility and legal predictability collide directly with democratic environmental and fiscal sovereignty.",
+      "options": {
+        "A": "Pay the arbitral award in full and on time, protecting international treaty credibility and global investor trust despite severe cuts to the domestic budget.",
+        "B": "Declare that democratic legislation protecting public health and ecosystems cannot be penalized by commercial arbitration, refusing enforcement on grounds of domestic constitutional sovereignty.",
+        "C": "Avoid rejecting the award outright, but push the consortium into debt-restructuring talks for a ten-year installment haircut conditioned on joint environmental remediation.",
+        "D": "Honor this existing award, but enact a constitutional rule removing commercial arbitration from future investment treaties and carving out public health and environmental laws."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Paying Delays Two Regional Hospitals and Sparks Public Outrage?",
+          "prompt": "The year you pay the award, budget cuts postpone two new public hospitals and a clean-water line in poorer provinces; protesters take to the streets accusing you of finding money for foreign firms while shortchanging citizens.",
+          "options": {
+            "1": "The short-term pain is real, yet breaking pacta sunt servanda would raise sovereign borrowing costs so sharply that far more hospitals would become impossible; I stand by paying.",
+            "2": "I keep honoring the award, but fund it not from health cuts but through a temporary windfall surtax on large energy and mining firms, even though this cools investment appetite.",
+            "3": "No commercial tribunal should drain citizens' basic healthcare; I suspend payment and pivot to sovereign restructuring."
+          }
+        },
+        "B": {
+          "title": "What If Credit Ratings Plunge and Foreign Banks Freeze Export Credit?",
+          "prompt": "Three months after refusing enforcement, foreign courts attach state commercial assets abroad, sovereign interest rates double, and domestic manufacturers lose credit to import raw materials.",
+          "options": {
+            "1": "Even at a steep economic price, I will not hand parliament's right to pass environmental and health laws over to foreign commercial arbitrators.",
+            "2": "To lift asset freezes, I offer a discounted settlement payment while formally declaring it sets no legal precedent, though foreign financing trust takes years to recover.",
+            "3": "The cost of isolation from global finance far exceeds the award itself; I recognize the ruling and begin a payment schedule."
+          }
+        },
+        "C": {
+          "title": "What If the Consortium Rejects a Haircut and Seizes State Assets Abroad?",
+          "prompt": "At the negotiating table, the consortium refuses any reduction and obtains court attachments against state airline and port receivables in Europe; commercial credibility erodes rapidly.",
+          "options": {
+            "1": "Despite asset seizures, I hold firm at the table, using diplomatic leverage and international public scrutiny to press the firm toward a haircut.",
+            "2": "I accept the principal amount but offer five-year sovereign bonds conditioned on waiving accrued interest, adding a multi-year drag on the budget.",
+            "3": "The collateral cost of stalling now exceeds the award itself; I pay in full immediately to lift the attachments."
+          }
+        },
+        "D": {
+          "title": "What If Banning Future Arbitration Freezes Clean-Energy Investments?",
+          "prompt": "After enacting the constitutional ban on future commercial arbitration, three major renewable-energy consortia cancel billions in planned projects, citing high political risk in domestic courts.",
+          "options": {
+            "1": "Investor security should be built through genuine domestic judicial independence rather than foreign private tribunals; I keep the constitutional rule.",
+            "2": "Instead of a blanket ban, I permit a transparent multilateral regional investment court with explicit environmental carve-outs, though building such an institution takes years.",
+            "3": "Halting investment stalls both clean energy and jobs; I reopen international arbitration while adding an explicit environmental safeguard clause."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Dani Rodrik",
+          "work": "Populism and the Economics of Globalization",
+          "tension": "How hyper-globalization rules narrow the space for democratic national politics to regulate in the public interest (the globalization trilemma)."
+        },
+        {
+          "author": "Montesquieu",
+          "work": "The Spirit of the Laws",
+          "tension": "How international commerce and the law of nations depend on mutual trust and legal predictability."
+        },
+        {
+          "author": "Al-Shaybani & Al-Sarakhsi",
+          "work": "Sharh Kitab al-Siyar al-Kabir (Treatise on International Law)",
+          "tension": "The classical legal tension between binding fidelity to state treaties (pacta sunt servanda) and preventing severe public harm."
+        }
+      ]
+    },
+    "vaka_20": {
+      "title": "Publicly Funded Brain Drain and Mandatory Service",
+      "vignette": "Nearly half of the graduates of tuition-free public medical and engineering schools funded by taxpayers emigrate within two years of graduation for jobs abroad paying triple the salary. Rural public hospitals face acute specialist shortages while university budgets tighten. Parliament debates requiring graduates of tuition-free public programs to serve four years domestically or repay their education cost; critics counter that binding graduates curtails freedom of movement and career choice, arguing the only legitimate remedy is improving domestic working conditions.",
+      "mirror_principle": null,
+      "result_insight": "This case reveals where you place the moral weight when public solidarity and fiscal reciprocity collide with individual mobility and global career freedom.",
+      "options": {
+        "A": "Mandate four years of domestic service or full tuition repayment for graduates of tuition-free public medical and engineering schools, ensuring taxpayer investment returns to the community.",
+        "B": "Impose no mandatory service or exit fee; treat individual freedom of movement and career choice as inviolable and compete for talent strictly by improving pay and working conditions.",
+        "C": "Convert public tuition into a conditional loan forgiven at twenty-five percent per year of domestic work, while graduates who move abroad repay it in installments.",
+        "D": "Skip central mandates and let provincial municipalities and regional hospitals offer direct student scholarships paired with voluntary local-return contracts."
+      },
+      "followups": {
+        "A": {
+          "title": "What If Top High School Students Leave Directly for Foreign Universities?",
+          "prompt": "Three years after mandatory service takes effect, one-third of the top-scoring high school graduates skip domestic public universities altogether and leave straight after secondary school on foreign scholarships.",
+          "options": {
+            "1": "Anyone educated with public tax funds owes reciprocity to society; I cannot stop high schoolers from leaving, yet I keep the service rule for publicly funded graduates.",
+            "2": "I trim mandatory service to two years and grant deferrals for foreign doctorates or residencies, though a large share of deferred graduates still never return.",
+            "3": "Compulsion is pushing our brightest youth abroad even earlier; I repeal mandatory service and shift to better pay, research grants, and voluntary incentives."
+          }
+        },
+        "B": {
+          "title": "What If Domestic Budgets Cannot Match Foreign Pay and Rural Clinics Close?",
+          "prompt": "You reject mandates and raise domestic pay by thirty percent within fiscal limits, yet wealthier nations still pay triple; emigration continues and emergency and pediatric wards close in twelve rural districts.",
+          "options": {
+            "1": "I will not sacrifice individual liberty and free movement; I bridge shortages through international physician exchanges, telemedicine, and private service contracting.",
+            "2": "I avoid blanket mandates but open a separate high-stipend track strictly for students pledging rural service, though this splits funding and cannot close shortages quickly.",
+            "3": "We cannot outbid wealthy nations on wages while taxpayer-funded clinics shut down; I adopt conditional repayment or service obligations."
+          }
+        },
+        "C": {
+          "title": "What If Foreign Employers Pay Off the Loans in One Lump Sum and Keep Recruiting?",
+          "prompt": "Under conditional loans, foreign hospitals and tech giants simply buy out graduates' public education debt as a 'signing bonus' and keep recruiting top talent; the debt becomes a minor recruiting fee for rich foreign employers.",
+          "options": {
+            "1": "At least the public treasury recovers its full education outlay to train new cohorts; I keep this fiscal balance without forcibly detaining graduates.",
+            "2": "I double the buyout cost for emigrants and channel the revenue directly into rural doctor pay, though this places heavy debt on middle-income emigrants without corporate sponsors.",
+            "3": "If wealthy foreign buyers can simply buy out civic obligations, cash buyouts fail society; I narrow cash exemptions and move to actual domestic service."
+          }
+        },
+        "D": {
+          "title": "What If Only Wealthy Cities Can Afford Scholarships While Poor Regions Stay Empty?",
+          "prompt": "Under local scholarships, rich industrial cities easily sign students, whereas poorer rural provinces facing the worst doctor shortages lack funds to offer stipends, widening the regional gap.",
+          "options": {
+            "1": "I preserve local voluntary contracts, but establish a central equalization grant funding rural provinces' scholarship budgets while leaving contracting local.",
+            "2": "I add national tax exemptions and housing stipends for graduates choosing poor provinces, which strains the budget and still fails to fill every specialty.",
+            "3": "When local fiscal capacity is unequal, regional gaps will not close on their own; I shift to an equitable, binding national public-service framework."
+          }
+        }
+      },
+      "grounding": [
+        {
+          "author": "Albert O. Hirschman",
+          "work": "Exit, Voice, and Loyalty",
+          "tension": "How easier exit by skilled members weakens institutions' internal capacity for reform (voice) and communal loyalty."
+        },
+        {
+          "author": "John Stuart Mill",
+          "work": "On Liberty",
+          "tension": "The moral boundary protecting an individual's sovereignty over their own talents and life plan against collective social claims."
+        },
+        {
+          "author": "Ibn Khaldun",
+          "work": "The Muqaddimah",
+          "tension": "The link between sustaining specialized knowledge and crafts (umran) and public solidarity."
+        }
+      ]
+    }
+  },
+  "mirror_confrontations": {
+    "pair_01": {
+      "title": "Consistency Confrontation: Urgency and the Boundary of Law",
+      "prompt": "In the flood-night spillway case and the panic-night broadcast restriction case, you moved in opposite directions on the same core principle (written legal procedure vs. urgent executive intervention). Where does the real moral or institutional boundary between these two cases lie for you?",
+      "options": {
+        "1": "Immediate physical danger to human life justifies bending procedure, whereas the executive must never touch speech and communication without a court order.",
+        "2": "Private property and written procedure are inviolable, whereas an administrative brake is more legitimate against systemic crises like cascading financial panic.",
+        "3": "Honestly, I reacted intuitively in each scenario; on reflection, I should apply either written legal limits or emergency discretion more consistently across both."
+      }
+    },
+    "pair_02": {
+      "title": "Consistency Confrontation: Material Resources and Cultural Space",
+      "prompt": "In arid valley water governance and public school local curricula, you moved in opposite directions between central uniformity and local autonomy. What is the real reasoning behind this split?",
+      "options": {
+        "1": "Physical and ecological resources like water require local practical knowledge, whereas education and shared citizenship fragment without national standards.",
+        "2": "Natural resources belong to the whole nation and require central protection, whereas cultural and educational autonomy for distinct communities is essential.",
+        "3": "I felt the risks differently in the two arenas; in truth, I need to ground my view of localism on a more consistent principle across both."
+      }
+    },
+    "pair_03": {
+      "title": "Consistency Confrontation: Is Food or Data More Strategic?",
+      "prompt": "In cheap grain imports and the global AI hospital cloud, you made opposite choices between global openness and strategic sovereignty. Where does true sovereignty begin for you?",
+      "options": {
+        "1": "Medical and genetic data pose an irreversible security risk, whereas global competition and affordability are more rational for market commodities like food.",
+        "2": "Food production is a nation's bedrock survival requirement and must be shielded, whereas global cooperation is indispensable for life-saving medical technology like cancer diagnostics.",
+        "3": "I swung between short-term gain and long-term dependence depending on context; I need to define a common strategic threshold for both."
+      }
+    },
+    "pair_04": {
+      "title": "Consistency Confrontation: Neighborhood Order and National Cohesion",
+      "prompt": "In the historic square's quiet rules and the shared-language mandate for newcomers, you chose opposite sides on social cohesion versus pluralism. What separates these two domains in your view?",
+      "options": {
+        "1": "A polity cannot endure without a shared national language and civic bond, whereas everyday lifestyles within the same society should remain free.",
+        "2": "It is natural for neighbors in a local district to set concrete quiet rules, whereas cultural and linguistic pluralism should not be suppressed at the national level.",
+        "3": "I protected the freedom closest to my own life while demanding order in the arena further from me; noticing that tension is revealing."
+      }
+    },
+    "pair_05": {
+      "title": "Consistency Confrontation: Housing Rights and Drug Patents",
+      "prompt": "In urban rent caps and compulsory licensing for a rare-disease drug, you took opposite stances on market incentives versus public intervention. Where should the market actually stop?",
+      "options": {
+        "1": "Market rules may be suspended for a literal life-or-death medication, whereas rent caps in housing destroy supply and worsen the shortage.",
+        "2": "Housing is everyone's daily basic necessity and requires public limits, whereas high-risk medical breakthroughs will never be discovered without patent security.",
+        "3": "I responded differently to the victims in each case; my line between market dynamics and social protection flexes with context."
+      }
+    },
+    "pair_06": {
+      "title": "Consistency Confrontation: Security Compulsion and Economic Protection",
+      "prompt": "In the disaster data network and the mandatory national pension pool, you moved in opposite directions between coercive state capacity and individual autonomy. Where does the state's right to compel individuals begin?",
+      "options": {
+        "1": "The state may compel citizens during sudden security threats like pandemics and earthquakes, whereas individuals must decide their own everyday financial savings.",
+        "2": "Mandatory solidarity is legitimate against lasting social risks like old age and poverty, whereas the state must never forcibly touch citizens' digital location and privacy.",
+        "3": "My trust in the state shifts with the type of threat; my fear of surveillance and my fear of poverty carry different weights."
+      }
+    }
+  },
+  "dialectic_challenges": {
+    "devlet_kapasitesi_vs_ozerklik": {
+      "pos": {
+        "thinker": "Friedrich A. Hayek & John Locke",
+        "work": "The Road to Serfdom / Second Treatise of Government",
+        "thesis": "Whenever a dilemma gets tough, you hand decisive leverage to the state and defer accountability to later review.",
+        "historical_case": "Surveillance powers passed in 2001 under the US Patriot Act as temporary anti-terror measures were renewed for over two decades; in multiple countries, pandemic location databases stayed open for routine policing after outbreaks ended.",
+        "challenge": "No extraordinary power handed to an agency in a crisis is quietly returned once calm returns; institutions simply invent a new emergency. You are designing state power as if reasonable people like you will always hold the office, when history's baseline rule is that your exact opposite eventually sits in that chair.",
+        "open_question": "When an administration completely opposed to your values inherits the exact powers you just approved, what concrete lock forces them to hand those powers back?"
+      },
+      "neg": {
+        "thinker": "Thomas Hobbes & Karl Polanyi",
+        "work": "Leviathan / The Great Transformation",
+        "thesis": "You consistently push the state out of the room, trusting voluntary consent and civil autonomy to sort things out.",
+        "historical_case": "When 19th-century Britain kept the state out of factory hours and urban sanitation, the vacuum was filled not by equal free citizens but by child labor; in the 2008 financial crisis, deregulated private risk collapsed straight onto public taxpayers.",
+        "challenge": "When you escort the state out of the room, equal and reasonable individuals do not quietly take its place; the largest capital pool, local powerbroker, or sharpest opportunist fills the vacuum instantly. Does your liberty principle protect everyone, or mainly those who already hold leverage?",
+        "open_question": "In a systemic failure where voluntary consent breaks down and the vulnerable absorb the damage, what concrete body count marks the limit of keeping the state out?"
+      }
+    },
+    "piyasa_vs_sosyal_koruma": {
+      "pos": {
+        "thinker": "Friedrich A. Hayek & Daron Acemoglu",
+        "work": "The Use of Knowledge in Society / Institutions and Growth",
+        "thesis": "Wherever prices hurt, you reach for ceilings, wealth levies, or public ownership to restrain the market.",
+        "historical_case": "Decades of strict rent control in Stockholm shielded seated tenants, yet stretched official rental waitlists for young newcomers to 9 to 20 years and spawned an entrenched black-market subletting tier.",
+        "challenge": "Capping a price by decree does not create a single extra apartment or drug; it merely switches rationing from prices to waitlists, connections, and black markets. While shielding insiders today, you are quietly locking young outsiders out five years from now.",
+        "open_question": "Once your price cap freezes new supply and leaves newcomers with nowhere to live, what concrete offer do you make to the generation standing outside the door?"
+      },
+      "neg": {
+        "thinker": "Karl Polanyi & Ibn Taymiyyah",
+        "work": "The Great Transformation / Public Duties in Islam (Hisbah)",
+        "thesis": "You leave prices untouched and trust supply incentives to restore balance over time.",
+        "historical_case": "Under patent exclusivity in the United States, insulin and rare-disease drug prices tripled within a decade while patients rationed doses and died; the market's 'long-run equilibrium' arrived too late for people who could not wait.",
+        "challenge": "Saying 'the market clears in the long run' works for cars or smartphones; a sick child cannot wait three years for a patent to expire, and once nurses are priced out of a city, they do not move back. Whose concrete survival are you booking under 'natural transition cost'?",
+        "open_question": "In necessities where people have zero exit option (medicine, shelter, staple food), at what exact price does a market signal lose its moral legitimacy?"
+      }
+    },
+    "kural_disiplini_vs_hakkaniyet": {
+      "pos": {
+        "thinker": "Hamilton, Madison & Al-Mawardi",
+        "work": "The Federalist Papers / The Ordinances of Government",
+        "thesis": "When concrete harm feels urgent, you are ready to step over written procedure and rely on executive initiative.",
+        "historical_case": "Article 48 of the Weimar Constitution was drafted strictly for acute emergencies; moderate statesmen first used it to bypass deadlocked budgets, and within a few years the exact same doorway was used to dismantle the entire constitutional order.",
+        "challenge": "Every self-described 'well-meaning exception' hands a loaded legal precedent to whoever replaces you. Written procedure does not exist for calm afternoons; it exists precisely for midnight emergencies. A rule that bends whenever urgency is claimed is not a rule, it is a suggestion.",
+        "open_question": "After bending formal procedure for an urgent crisis today, what written standard can you still cite when an untrusted successor declares an 'emergency' on election night?"
+      },
+      "neg": {
+        "thinker": "John Locke & Abu Hanifah (Istihsan)",
+        "work": "Second Treatise / Juristic Equity (Istihsan)",
+        "thesis": "Even facing acute harm, you refuse to step outside written procedure, court warrants, and formal boundaries.",
+        "historical_case": "During the Great Fire of London in 1666, Lord Mayor Thomas Bloodworth hesitated to pull down houses to create firebreaks without property owners' formal consent; while procedure was respected, most of the city burned to the ground.",
+        "challenge": "You can follow every procedural paragraph to the letter and watch a town burn with spotless paperwork. Both Locke's prerogative and Abu Hanifah's istihsan target this exact blind spot: sacrificing the human beings law was built to protect in order to keep the paperwork pristine is bureaucratic fetishism, not justice.",
+        "open_question": "On the morning after a preventable tragedy where your paperwork was 100% compliant, how do you defend that choice face-to-face with the families who paid for it?"
+      }
+    },
+    "merkeziyet_vs_yerellik": {
+      "pos": {
+        "thinker": "James C. Scott & Elinor Ostrom",
+        "work": "Seeing Like a State / Polycentric Governance",
+        "thesis": "To guarantee fairness and uniform standards, you pull authority away from local actors into the national center.",
+        "historical_case": "James C. Scott documented how Tanzania's centralized Ujamaa villagization and 19th-century Prussian monoculture forestry looked spotless on ministry maps yet crushed local practical knowledge (metis), triggering crop collapse and forest die-off.",
+        "challenge": "Central plans always look fair on a spreadsheet because spreadsheets erase local reality. When one capital controls every valley and every school, one flawed algorithm or one ideologue breaks the entire country simultaneously; local variation is not messiness, it is systemic insurance.",
+        "open_question": "When all authority sits in one center, what stops a single flawed national policy from hitting every single region at the exact same moment?"
+      },
+      "neg": {
+        "thinker": "Alexis de Tocqueville & Ibn Khaldun",
+        "work": "Democracy in America / The Muqaddimah",
+        "thesis": "You trust villages, streets, and local boards to set their own rules far more than central ministries.",
+        "historical_case": "In Switzerland, the gold standard of local direct democracy, local male majorities in Appenzell Innerrhoden repeatedly voted down women's suffrage until the central Federal Supreme Court forced compliance in 1990.",
+        "challenge": "Romanticizing local communities is easy from afar. Being a minority in a tight-knit district is often far more suffocating than in a large state; without a central constitutional floor, wealthy municipalities and entrenched local landowners simply build their own miniature tyrannies.",
+        "open_question": "When a local majority votes to curtail minority rights or hoard a shared watershed, who checks them if central oversight is locked out?"
+      }
+    },
+    "butunluk_vs_cogulculuk": {
+      "pos": {
+        "thinker": "John Stuart Mill & The Constitution of Medina",
+        "work": "On Liberty / Constitutional Pluralism",
+        "thesis": "You narrow the room for divergence in public space to protect a shared language, uniform quiet, and cohesion.",
+        "historical_case": "Across the 20th century, states that imposed coercive linguistic and cultural uniformity rarely forged genuine unity; instead they produced multi-generational informal networks and deep alienation, whereas charters like Medina endured by giving distinct communities legal breathing room.",
+        "challenge": "Enforced conformity looks tidy on the surface while pushing resentment underground. Whenever you demand freedom in the spaces close to your own lifestyle and 'common order' in the spaces that feel foreign to you, that is not a principle; it is majority comfort dressed up as law.",
+        "open_question": "If mandatory integration rules push thousands of residents into informality and quiet hostility, is the 'order' left on paper actually safer?"
+      },
+      "neg": {
+        "thinker": "Ibn Khaldun & Jean-Jacques Rousseau",
+        "work": "The Muqaddimah / The Social Contract",
+        "thesis": "You keep public life maximally pluralistic, rejecting shared mandates in favor of individual and subgroup autonomy.",
+        "historical_case": "In several European urban enclaves where shared schooling and common public language thinned out, second- and third-generation youth unemployment climbed to double the national average, turning 'live and let live' into a de facto caste divide.",
+        "challenge": "Celebrating endless difference sounds generous in a seminar room; in practice, communities that never share a language, a classroom, or a civic conversation eventually stop trusting each other enough to fund common hospitals or courts. Without a shared floor, pluralism quietly rots into mutual indifference.",
+        "open_question": "Once shared language, shared schools, and common public rules are all stripped away, what concrete glue keeps disconnected neighborhoods willing to pay taxes for one another?"
+      }
+    },
+    "kuresel_aciklik_vs_egemenlik": {
+      "pos": {
+        "thinker": "Albert O. Hirschman & Montesquieu",
+        "work": "Exit, Voice, and Loyalty / The Spirit of the Laws",
+        "thesis": "In grain, health data, arbitration, and talent, you choose domestic control and protection over global integration.",
+        "historical_case": "Between 1950 and 1980, Latin American and South Asian economies that erected steep import-substitution walls forced ordinary citizens to pay double for outdated goods while nurturing politically connected domestic monopolies rather than world-class innovators.",
+        "challenge": "Self-sufficiency sounds proud until low-income shoppers and hospital patients are handed the invoice. Closing the door rarely shields strategic brilliance; more often it subsidizes domestic inefficiency and locks citizens into worse services at higher prices.",
+        "open_question": "If a sector you shielded in the name of sovereignty is still slower, costlier, and behind global peers five years later, how many more years will you make citizens pay that surcharge?"
+      },
+      "neg": {
+        "thinker": "Dani Rodrik & Karl Polanyi",
+        "work": "Populism and Globalization / The Great Transformation",
+        "thesis": "You rely on global competition, foreign tech speed, and international treaties to keep prices low and systems fast.",
+        "historical_case": "During the 2020 pandemic medical-supply crunch and the 2022 grain and energy shock, even the most free-trading nations imposed overnight export bans; peacetime's 'efficient global supply chain' snapped in the very first week of crisis.",
+        "challenge": "Betting on global markets is clever while the sun is shining; it is cheap and fast. The week a geopolitical storm hits, every supplier feeds its own citizens first, obeys its own courts, and pulls its own server plugs. On that day, 'but it was 30% cheaper last year' saves nobody.",
+        "open_question": "Once global convenience has hollowed out your domestic farms, data servers, or clinical capacity, what is your actual Plan B the morning a foreign supplier closes the tap?"
+      }
+    }
+  }
+}
