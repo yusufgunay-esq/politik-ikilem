@@ -1,0 +1,16 @@
+{
+  "name": "politik-ikilem",
+  "private": true,
+  "version": "7.0.0",
+  "description": "Static site, no build step. Tests: node:test for the measurement core, Playwright for the shipped page.",
+  "scripts": {
+    "build": "node node_modules/esbuild/bin/esbuild src/sahne.js --bundle --minify --format=iife --legal-comments=inline --outfile=assets/sahne.js",
+    "test": "node --test tests/olcum.test.js && node tests/e2e.js",
+    "serve": "node tests/serve.js 8000"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.10",
+    "playwright": "^1.65.0",
+    "three": "^0.187.0"
+  }
+}

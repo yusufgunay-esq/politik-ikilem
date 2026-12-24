@@ -1,19 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Political Dilemma Lab">
-  <rect width="64" height="64" fill="#f4efe5"/>
-  <circle cx="32" cy="32" r="23" fill="none" stroke="#1b1713" stroke-width="2.4"/>
-  <g stroke="#1b1713" stroke-width="1.6" stroke-linecap="round">
-    <line x1="32" y1="21" x2="32" y2="12"/>
-    <line x1="32" y1="43" x2="32" y2="52"/>
-    <line x1="21" y1="32" x2="12" y2="32"/>
-    <line x1="43" y1="32" x2="52" y2="32"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#1b130d"/>
+  <g stroke="#e0b25c" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="1.8" d="M16 6v19M5 10l22-3"/>
+    <path stroke-width="1" d="M5 10l-3 9M5 10l3 9M27 7l-3 9M27 7l3 9"/>
   </g>
-  <g fill="#1b1713">
-    <circle cx="32" cy="21" r="2.4"/>
-    <circle cx="32" cy="43" r="2.4"/>
-    <circle cx="21" cy="32" r="2.4"/>
-    <circle cx="43" cy="32" r="2.4"/>
-  </g>
-  <circle cx="32" cy="32" r="11" fill="#f4efe5" stroke="#1b1713" stroke-width="1.6"/>
-  <line x1="32" y1="32" x2="32" y2="10" stroke="#96382b" stroke-width="2.6" stroke-linecap="round"/>
-  <circle cx="32" cy="32" r="3.2" fill="#96382b"/>
+  <path fill="#e0b25c" d="M1 19h8a4 3 0 0 1-8 0zM23 16h8a4 3 0 0 1-8 0zM9 27c0-2 3-3 7-3s7 1 7 3z"/>
+  <circle cx="16" cy="6" r="2" fill="#e0b25c"/>
 </svg>

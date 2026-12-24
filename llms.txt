@@ -1,29 +1,18 @@
-# Political Dilemma Lab
+# Political Dilemma
 
-> Six-axis, branching, open-source political dilemma test in Turkish, English, and Spanish. The participant makes choices at concrete costs across 106 decision nodes (20 root cases, 80 branching follow-up scenes, 6 mirror pairs) and receives Socratic cross-examination, an Organon logic audit, and historical counter-examples instead of an ideology or personality label. Session data stays in the browser; anonymous aggregate telemetry is opt-in only.
+> Open-source web instrument in Turkish, English and Spanish that asks how much a political principle weighs: 12 forced-choice dilemmas in 6 mirrored pairs. After each decision up to three costs of different kinds arrive (a number, one named person, the decision maker's own stake) and are dropped onto a balance. The result shows which kind of cost makes the participant let go most often and whether a principle got the same weight in both twin cases. Answers stay in the browser. Not a validated psychometric scale.
 
 ## Links
 
 - [Live site](https://yusufgunay-esq.github.io/politik-ikilem/)
+- [Method, limitations and references](https://yusufgunay-esq.github.io/politik-ikilem/yontem.html)
 - [GitHub repository](https://github.com/yusufgunay-esq/politik-ikilem)
-- [Data schema: data/cases_core.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/data/cases_core.json)
-- [English locale: locales/en.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/locales/en.json)
-- [Turkish locale: locales/tr.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/locales/tr.json)
-- [Spanish locale: locales/es.json](https://raw.githubusercontent.com/yusufgunay-esq/politik-ikilem/main/locales/es.json)
-- [README](https://github.com/yusufgunay-esq/politik-ikilem/blob/main/README.md)
-- [Sitemap](https://yusufgunay-esq.github.io/politik-ikilem/sitemap.xml)
 
-## Six decision axes
+## Six principles
 
-- State Capacity vs. Individual Autonomy
-- Social Protection vs. Market Dynamics
-- Rule Discipline vs. Situational Equity
-- Centralization vs. Local Autonomy
-- Social Cohesion vs. Pluralism
-- National Sovereignty vs. Global Openness
-
-## Languages
-
-- [English (default)](https://yusufgunay-esq.github.io/politik-ikilem/)
-- [Turkish](https://yusufgunay-esq.github.io/politik-ikilem/?lang=tr)
-- [Spanish](https://yusufgunay-esq.github.io/politik-ikilem/?lang=es)
+- Rule or outcome
+- Privacy or security
+- Tolerance or peace
+- Local choice or common standard
+- Protection or free market
+- International law or national will
